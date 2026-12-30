@@ -1,0 +1,5985 @@
+{
+ "checkedOn": "2026-12-28",
+ "source": "TVmaze (https://www.tvmaze.com), CC BY-SA 4.0",
+ "universes": [
+  {
+   "id": "yellowstone",
+   "name": "Yellowstone",
+   "description": {
+    "fr": "La famille Dutton défend son ranch du Montana, de la conquête de l'Ouest à aujourd'hui.",
+    "en": "The Dutton family defends its Montana ranch, from the conquest of the West to today.",
+    "es": "La familia Dutton defiende su rancho de Montana, desde la conquista del Oeste hasta hoy."
+   },
+   "notes": [
+    "The Madison exclue (les sources divergent)."
+   ],
+   "shows": [
+    {
+     "tvmazeId": 53327,
+     "title": "1883",
+     "releaseOrder": 2,
+     "storyOrder": 1,
+     "level": "recommended",
+     "description": {
+      "fr": "Les premiers Dutton traversent l'Ouest pour trouver leur terre.",
+      "en": "The first Duttons cross the West to find their land.",
+      "es": "Los primeros Dutton cruzan el Oeste en busca de su tierra."
+     },
+     "colors": [
+      "4A3A22",
+      "6E5630",
+      "A8854A",
+      "7A5C30"
+     ]
+    },
+    {
+     "tvmazeId": 60550,
+     "title": "1923",
+     "releaseOrder": 3,
+     "storyOrder": 2,
+     "level": "recommended",
+     "description": {
+      "fr": "La génération suivante protège le ranch en des temps difficiles.",
+      "en": "The next generation protects the ranch in hard times.",
+      "es": "La siguiente generación protege el rancho en tiempos difíciles."
+     },
+     "colors": [
+      "1C2735",
+      "2C3E55",
+      "5A7390",
+      "34465C"
+     ]
+    },
+    {
+     "tvmazeId": 27848,
+     "title": "Yellowstone",
+     "releaseOrder": 1,
+     "storyOrder": 3,
+     "level": "essential",
+     "description": {
+      "fr": "John Dutton se bat pour garder le plus grand ranch du Montana.",
+      "en": "John Dutton fights to keep the largest ranch in Montana.",
+      "es": "John Dutton lucha por conservar el mayor rancho de Montana."
+     },
+     "colors": [
+      "2A1815",
+      "4A2A20",
+      "B07C2C",
+      "6E4A1C"
+     ]
+    },
+    {
+     "tvmazeId": 84526,
+     "title": "Marshals",
+     "releaseOrder": 4,
+     "storyOrder": 4,
+     "level": "optional",
+     "description": {
+      "fr": "Kayce Dutton rejoint les marshals fédéraux.",
+      "en": "Kayce Dutton joins the US Marshals.",
+      "es": "Kayce Dutton se une a los marshals federales."
+     },
+     "colors": [
+      "0F2A30",
+      "1C4650",
+      "4A8088",
+      "244C55"
+     ]
+    },
+    {
+     "tvmazeId": 84539,
+     "title": "Dutton Ranch",
+     "releaseOrder": 5,
+     "storyOrder": 5,
+     "level": "recommended",
+     "description": {
+      "fr": "Beth et Rip recommencent leur vie sur un nouveau ranch.",
+      "en": "Beth and Rip start over on a new ranch.",
+      "es": "Beth y Rip empiezan de nuevo en otro rancho."
+     },
+     "colors": [
+      "35140F",
+      "62251A",
+      "A9502F",
+      "6A2C1C"
+     ]
+    }
+   ],
+   "genre": "drama",
+   "color": "F0BC55",
+   "heroImage": "https://static.tvmaze.com/uploads/images/original_untouched/203/508524.jpg",
+   "heroVisibleHeight": 0.68
+  },
+  {
+   "id": "dexter",
+   "name": "Dexter",
+   "description": {
+    "fr": "Un expert de la police scientifique de Miami mène en secret une vie de tueur.",
+    "en": "A Miami forensics expert secretly leads the life of a killer.",
+    "es": "Un experto de la policía científica de Miami lleva en secreto una vida de asesino."
+   },
+   "notes": [
+    "Original Sin est un préquel : à voir de préférence après la série d'origine."
+   ],
+   "shows": [
+    {
+     "tvmazeId": 67316,
+     "title": "Dexter: Original Sin",
+     "releaseOrder": 3,
+     "storyOrder": 1,
+     "level": "recommended",
+     "description": {
+      "fr": "La jeunesse de Dexter et l'apprentissage du « code ».",
+      "en": "Dexter's youth and how he learned the “code”.",
+      "es": "La juventud de Dexter y el aprendizaje del «código»."
+     }
+    },
+    {
+     "tvmazeId": 161,
+     "title": "Dexter",
+     "releaseOrder": 1,
+     "storyOrder": 2,
+     "level": "essential",
+     "description": {
+      "fr": "La double vie de Dexter à Miami.",
+      "en": "Dexter's double life in Miami.",
+      "es": "La doble vida de Dexter en Miami."
+     }
+    },
+    {
+     "tvmazeId": 58846,
+     "title": "Dexter: New Blood",
+     "releaseOrder": 2,
+     "storyOrder": 3,
+     "level": "essential",
+     "description": {
+      "fr": "Des années plus tard, Dexter vit sous un autre nom.",
+      "en": "Years later, Dexter lives under another name.",
+      "es": "Años después, Dexter vive con otro nombre."
+     }
+    },
+    {
+     "tvmazeId": 78665,
+     "title": "Dexter: Resurrection",
+     "releaseOrder": 4,
+     "storyOrder": 4,
+     "level": "recommended",
+     "description": {
+      "fr": "La suite de New Blood, à New York.",
+      "en": "The sequel to New Blood, in New York.",
+      "es": "La continuación de New Blood, en Nueva York."
+     }
+    }
+   ],
+   "genre": "investigation",
+   "color": "F0605A",
+   "heroImage": "https://static.tvmaze.com/uploads/images/original_untouched/498/1246067.jpg",
+   "heroVisibleHeight": 0.75
+  },
+  {
+   "id": "star-trek",
+   "name": "Star Trek",
+   "description": {
+    "fr": "Les équipages de Starfleet explorent la galaxie sur plusieurs siècles.",
+    "en": "Starfleet crews explore the galaxy across several centuries.",
+    "es": "Las tripulaciones de la Flota Estelar exploran la galaxia a lo largo de varios siglos."
+   },
+   "notes": [
+    "Discovery commence avant la série d'origine puis se poursuit dans un futur lointain.",
+    "Les films de 2009 à 2016 se passent dans une réalité parallèle : ils sont placés à la fin.",
+    "Un film situé au milieu d'une série est placé juste après elle.",
+    "Formats courts non inclus."
+   ],
+   "shows": [
+    {
+     "tvmazeId": 714,
+     "title": "Star Trek: Enterprise",
+     "releaseOrder": 15,
+     "storyOrder": 1,
+     "level": "optional",
+     "description": {
+      "fr": "Les débuts de l'exploration, avant la Fédération.",
+      "en": "The early days of exploration, before the Federation.",
+      "es": "Los inicios de la exploración, antes de la Federación."
+     }
+    },
+    {
+     "tvmazeId": 7480,
+     "title": "Star Trek: Discovery",
+     "releaseOrder": 20,
+     "storyOrder": 2,
+     "level": "optional",
+     "description": {
+      "fr": "Un vaisseau expérimental et un grand saut dans le temps.",
+      "en": "An experimental ship and a big leap through time.",
+      "es": "Una nave experimental y un gran salto en el tiempo."
+     }
+    },
+    {
+     "tvmazeId": 48090,
+     "title": "Star Trek: Strange New Worlds",
+     "releaseOrder": 24,
+     "storyOrder": 3,
+     "level": "recommended",
+     "description": {
+      "fr": "Le capitaine Pike à bord de l'Enterprise.",
+      "en": "Captain Pike aboard the Enterprise.",
+      "es": "El capitán Pike a bordo de la Enterprise."
+     }
+    },
+    {
+     "tvmazeId": 490,
+     "title": "Star Trek",
+     "releaseOrder": 1,
+     "storyOrder": 4,
+     "level": "essential",
+     "description": {
+      "fr": "La série d'origine avec Kirk et Spock.",
+      "en": "The original series with Kirk and Spock.",
+      "es": "La serie original con Kirk y Spock."
+     }
+    },
+    {
+     "tvmazeId": 3513,
+     "title": "Star Trek: The Animated Series",
+     "releaseOrder": 2,
+     "storyOrder": 5,
+     "level": "optional",
+     "description": {
+      "fr": "La suite animée de la série d'origine.",
+      "en": "The animated sequel to the original series.",
+      "es": "La continuación animada de la serie original."
+     }
+    },
+    {
+     "type": "movie",
+     "id": "star-trek-star-trek-the-motion-picture-1979",
+     "tvmazeId": null,
+     "title": "Star Trek: The Motion Picture",
+     "year": 1979,
+     "level": "recommended",
+     "storyOrder": 6,
+     "releaseOrder": 3
+    },
+    {
+     "type": "movie",
+     "id": "star-trek-star-trek-ii-the-wrath-of-khan-1982",
+     "tvmazeId": null,
+     "title": "Star Trek II: The Wrath of Khan",
+     "year": 1982,
+     "level": "essential",
+     "storyOrder": 7,
+     "releaseOrder": 4
+    },
+    {
+     "type": "movie",
+     "id": "star-trek-star-trek-iii-the-search-for-spock-1984",
+     "tvmazeId": null,
+     "title": "Star Trek III: The Search for Spock",
+     "year": 1984,
+     "level": "essential",
+     "storyOrder": 8,
+     "releaseOrder": 5
+    },
+    {
+     "type": "movie",
+     "id": "star-trek-star-trek-iv-the-voyage-home-1986",
+     "tvmazeId": null,
+     "title": "Star Trek IV: The Voyage Home",
+     "year": 1986,
+     "level": "essential",
+     "storyOrder": 9,
+     "releaseOrder": 6
+    },
+    {
+     "type": "movie",
+     "id": "star-trek-star-trek-v-the-final-frontier-1989",
+     "tvmazeId": null,
+     "title": "Star Trek V: The Final Frontier",
+     "year": 1989,
+     "level": "optional",
+     "storyOrder": 10,
+     "releaseOrder": 8
+    },
+    {
+     "type": "movie",
+     "id": "star-trek-star-trek-vi-the-undiscovered-country-1991",
+     "tvmazeId": null,
+     "title": "Star Trek VI: The Undiscovered Country",
+     "year": 1991,
+     "level": "recommended",
+     "storyOrder": 11,
+     "releaseOrder": 9
+    },
+    {
+     "type": "movie",
+     "id": "star-trek-star-trek-section-31-2025",
+     "tvmazeId": null,
+     "title": "Star Trek: Section 31",
+     "year": 2025,
+     "level": "optional",
+     "storyOrder": 12,
+     "releaseOrder": 25
+    },
+    {
+     "tvmazeId": 491,
+     "title": "Star Trek: The Next Generation",
+     "releaseOrder": 7,
+     "storyOrder": 13,
+     "level": "essential",
+     "description": {
+      "fr": "Un siècle plus tard, l'équipage du capitaine Picard.",
+      "en": "A century later, Captain Picard's crew.",
+      "es": "Un siglo después, la tripulación del capitán Picard."
+     }
+    },
+    {
+     "type": "movie",
+     "id": "star-trek-star-trek-generations-1994",
+     "tvmazeId": null,
+     "title": "Star Trek Generations",
+     "year": 1994,
+     "level": "recommended",
+     "storyOrder": 14,
+     "releaseOrder": 11
+    },
+    {
+     "tvmazeId": 493,
+     "title": "Star Trek: Deep Space Nine",
+     "releaseOrder": 10,
+     "storyOrder": 15,
+     "level": "recommended",
+     "description": {
+      "fr": "La vie d'une station spatiale au carrefour des conflits.",
+      "en": "Life on a space station at the crossroads of conflicts.",
+      "es": "La vida en una estación espacial en la encrucijada de los conflictos."
+     }
+    },
+    {
+     "type": "movie",
+     "id": "star-trek-star-trek-first-contact-1996",
+     "tvmazeId": null,
+     "title": "Star Trek: First Contact",
+     "year": 1996,
+     "level": "essential",
+     "storyOrder": 16,
+     "releaseOrder": 13
+    },
+    {
+     "type": "movie",
+     "id": "star-trek-star-trek-insurrection-1998",
+     "tvmazeId": null,
+     "title": "Star Trek: Insurrection",
+     "year": 1998,
+     "level": "optional",
+     "storyOrder": 17,
+     "releaseOrder": 14
+    },
+    {
+     "tvmazeId": 492,
+     "title": "Star Trek: Voyager",
+     "releaseOrder": 12,
+     "storyOrder": 18,
+     "level": "recommended",
+     "description": {
+      "fr": "Un vaisseau perdu à l'autre bout de la galaxie.",
+      "en": "A ship lost on the other side of the galaxy.",
+      "es": "Una nave perdida en el otro extremo de la galaxia."
+     }
+    },
+    {
+     "type": "movie",
+     "id": "star-trek-star-trek-nemesis-2002",
+     "tvmazeId": null,
+     "title": "Star Trek: Nemesis",
+     "year": 2002,
+     "level": "recommended",
+     "storyOrder": 19,
+     "releaseOrder": 16
+    },
+    {
+     "tvmazeId": 39323,
+     "title": "Star Trek: Lower Decks",
+     "releaseOrder": 22,
+     "storyOrder": 20,
+     "level": "optional",
+     "description": {
+      "fr": "Comédie animée chez les officiers subalternes.",
+      "en": "An animated comedy about the junior officers.",
+      "es": "Comedia animada sobre los oficiales subalternos."
+     }
+    },
+    {
+     "tvmazeId": 49333,
+     "title": "Star Trek: Prodigy",
+     "releaseOrder": 23,
+     "storyOrder": 21,
+     "level": "optional",
+     "description": {
+      "fr": "De jeunes héros animés découvrent Starfleet.",
+      "en": "Young animated heroes discover Starfleet.",
+      "es": "Jóvenes héroes animados descubren la Flota Estelar."
+     }
+    },
+    {
+     "tvmazeId": 42193,
+     "title": "Star Trek: Picard",
+     "releaseOrder": 21,
+     "storyOrder": 22,
+     "level": "recommended",
+     "description": {
+      "fr": "Picard reprend du service des années après.",
+      "en": "Picard returns to duty years later.",
+      "es": "Picard vuelve al servicio años después."
+     }
+    },
+    {
+     "tvmazeId": 60302,
+     "title": "Star Trek: Starfleet Academy",
+     "releaseOrder": 26,
+     "storyOrder": 23,
+     "level": "optional",
+     "description": {
+      "fr": "De jeunes cadets dans un futur lointain.",
+      "en": "Young cadets in a distant future.",
+      "es": "Jóvenes cadetes en un futuro lejano."
+     }
+    },
+    {
+     "type": "movie",
+     "id": "star-trek-star-trek-2009-2009",
+     "tvmazeId": null,
+     "title": "Star Trek (2009)",
+     "year": 2009,
+     "level": "optional",
+     "storyOrder": 24,
+     "releaseOrder": 17
+    },
+    {
+     "type": "movie",
+     "id": "star-trek-star-trek-into-darkness-2013",
+     "tvmazeId": null,
+     "title": "Star Trek Into Darkness",
+     "year": 2013,
+     "level": "optional",
+     "storyOrder": 25,
+     "releaseOrder": 18
+    },
+    {
+     "type": "movie",
+     "id": "star-trek-star-trek-beyond-2016",
+     "tvmazeId": null,
+     "title": "Star Trek Beyond",
+     "year": 2016,
+     "level": "optional",
+     "storyOrder": 26,
+     "releaseOrder": 19
+    }
+   ],
+   "genre": "worlds",
+   "color": "5AA9F0",
+   "heroImage": "https://static.tvmaze.com/uploads/images/original_untouched/496/1242166.jpg",
+   "heroVisibleHeight": 0.66
+  },
+  {
+   "id": "ncis",
+   "name": "NCIS",
+   "description": {
+    "fr": "Les enquêteurs de la marine américaine, d'une équipe à l'autre.",
+    "en": "US Navy investigators, from one team to the next.",
+    "es": "Los investigadores de la Marina estadounidense, de un equipo a otro."
+   },
+   "notes": [
+    "Les croisements entre séries ne sont pas encore pris en compte."
+   ],
+   "shows": [
+    {
+     "tvmazeId": 73811,
+     "title": "NCIS: Origins",
+     "releaseOrder": 7,
+     "storyOrder": 1,
+     "level": "optional",
+     "description": {
+      "fr": "Les débuts de Gibbs au début des années 1990.",
+      "en": "Gibbs's early days in the early 1990s.",
+      "es": "Los inicios de Gibbs a principios de los años noventa."
+     }
+    },
+    {
+     "tvmazeId": 581,
+     "title": "JAG",
+     "releaseOrder": 1,
+     "storyOrder": 2,
+     "level": "optional",
+     "description": {
+      "fr": "Les avocats militaires : la série d'où est né NCIS.",
+      "en": "Military lawyers: the series NCIS grew out of.",
+      "es": "Abogados militares: la serie de la que nació NCIS."
+     }
+    },
+    {
+     "tvmazeId": 60,
+     "title": "NCIS",
+     "releaseOrder": 2,
+     "storyOrder": 3,
+     "level": "essential",
+     "description": {
+      "fr": "L'équipe de Washington, la série centrale.",
+      "en": "The Washington team, the central series.",
+      "es": "El equipo de Washington, la serie central."
+     }
+    },
+    {
+     "tvmazeId": 72,
+     "title": "NCIS: Los Angeles",
+     "releaseOrder": 3,
+     "storyOrder": 4,
+     "level": "recommended",
+     "description": {
+      "fr": "Les agents infiltrés de Los Angeles.",
+      "en": "The undercover agents of Los Angeles.",
+      "es": "Los agentes encubiertos de Los Ángeles."
+     }
+    },
+    {
+     "tvmazeId": 45,
+     "title": "NCIS: New Orleans",
+     "releaseOrder": 4,
+     "storyOrder": 5,
+     "level": "optional",
+     "description": {
+      "fr": "L'équipe de La Nouvelle-Orléans.",
+      "en": "The New Orleans team.",
+      "es": "El equipo de Nueva Orleans."
+     }
+    },
+    {
+     "tvmazeId": 53629,
+     "title": "NCIS: Hawaiʻi",
+     "releaseOrder": 5,
+     "storyOrder": 6,
+     "level": "optional",
+     "description": {
+      "fr": "L'équipe d'Hawaï.",
+      "en": "The Hawaiʻi team.",
+      "es": "El equipo de Hawái."
+     }
+    },
+    {
+     "tvmazeId": 60547,
+     "title": "NCIS: Sydney",
+     "releaseOrder": 6,
+     "storyOrder": 7,
+     "level": "optional",
+     "description": {
+      "fr": "Une équipe mixte américaine et australienne.",
+      "en": "A joint American and Australian team.",
+      "es": "Un equipo mixto estadounidense y australiano."
+     }
+    },
+    {
+     "tvmazeId": 76760,
+     "title": "NCIS: Tony & Ziva",
+     "releaseOrder": 8,
+     "storyOrder": 8,
+     "level": "recommended",
+     "description": {
+      "fr": "Le retour de Tony et Ziva en Europe.",
+      "en": "Tony and Ziva return, in Europe.",
+      "es": "El regreso de Tony y Ziva, en Europa."
+     }
+    },
+    {
+     "tvmazeId": 91405,
+     "title": "NCIS: New York",
+     "releaseOrder": 9,
+     "storyOrder": 9,
+     "level": "optional",
+     "description": {
+      "fr": "Une nouvelle équipe à New York.",
+      "en": "A new team in New York.",
+      "es": "Un nuevo equipo en Nueva York."
+     }
+    }
+   ],
+   "genre": "investigation",
+   "color": "F28C45",
+   "heroImage": "https://static.tvmaze.com/uploads/images/original_untouched/644/1611234.jpg",
+   "heroVisibleHeight": 0.75
+  },
+  {
+   "id": "criminal-minds",
+   "name": "Criminal Minds",
+   "description": {
+    "fr": "Les profileurs du FBI traquent des criminels en série.",
+    "en": "FBI profilers hunt serial criminals.",
+    "es": "Los perfiladores del FBI persiguen a criminales en serie."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 81,
+     "title": "Criminal Minds",
+     "releaseOrder": 1,
+     "storyOrder": 1,
+     "level": "essential",
+     "description": {
+      "fr": "L'unité d'analyse comportementale, Evolution comprise.",
+      "en": "The Behavioral Analysis Unit, Evolution included.",
+      "es": "La Unidad de Análisis de Conducta, incluida Evolution."
+     }
+    },
+    {
+     "tvmazeId": 1020,
+     "title": "Criminal Minds: Suspect Behavior",
+     "releaseOrder": 2,
+     "storyOrder": 2,
+     "level": "optional",
+     "description": {
+      "fr": "Une seconde équipe de profileurs.",
+      "en": "A second team of profilers.",
+      "es": "Un segundo equipo de perfiladores."
+     }
+    },
+    {
+     "tvmazeId": 3032,
+     "title": "Criminal Minds: Beyond Borders",
+     "releaseOrder": 3,
+     "storyOrder": 3,
+     "level": "optional",
+     "description": {
+      "fr": "Les affaires impliquant des Américains à l'étranger.",
+      "en": "Cases involving Americans abroad.",
+      "es": "Casos en los que hay estadounidenses en el extranjero."
+     }
+    }
+   ],
+   "genre": "investigation",
+   "color": "B79CF0",
+   "heroImage": "https://static.tvmaze.com/uploads/images/original_untouched/626/1567475.jpg",
+   "heroVisibleHeight": 0.75
+  },
+  {
+   "id": "csi",
+   "name": "CSI",
+   "description": {
+    "fr": "La police scientifique, de Las Vegas à Miami et New York.",
+    "en": "Forensic science, from Las Vegas to Miami and New York.",
+    "es": "La policía científica, de Las Vegas a Miami y Nueva York."
+   },
+   "notes": [
+    "Un film situé au milieu d'une série est placé juste après elle."
+   ],
+   "shows": [
+    {
+     "tvmazeId": 109,
+     "title": "CSI: Crime Scene Investigation",
+     "releaseOrder": 1,
+     "storyOrder": 1,
+     "level": "essential",
+     "description": {
+      "fr": "L'équipe de nuit de Las Vegas.",
+      "en": "The Las Vegas night shift.",
+      "es": "El turno de noche de Las Vegas."
+     }
+    },
+    {
+     "tvmazeId": 576,
+     "title": "CSI: Miami",
+     "releaseOrder": 2,
+     "storyOrder": 2,
+     "level": "optional",
+     "description": {
+      "fr": "Les experts de Miami.",
+      "en": "The Miami investigators.",
+      "es": "Los investigadores de Miami."
+     }
+    },
+    {
+     "tvmazeId": 749,
+     "title": "CSI: NY",
+     "releaseOrder": 3,
+     "storyOrder": 3,
+     "level": "optional",
+     "description": {
+      "fr": "Les experts de New York.",
+      "en": "The New York investigators.",
+      "es": "Los investigadores de Nueva York."
+     }
+    },
+    {
+     "type": "movie",
+     "id": "csi-csi-immortality-2015",
+     "tvmazeId": null,
+     "title": "CSI: Immortality",
+     "year": 2015,
+     "level": "recommended",
+     "storyOrder": 4,
+     "releaseOrder": 5
+    },
+    {
+     "tvmazeId": 735,
+     "title": "CSI: Cyber",
+     "releaseOrder": 4,
+     "storyOrder": 5,
+     "level": "optional",
+     "description": {
+      "fr": "La cybercriminalité.",
+      "en": "Cybercrime.",
+      "es": "La ciberdelincuencia."
+     }
+    },
+    {
+     "tvmazeId": 50361,
+     "title": "CSI: Vegas",
+     "releaseOrder": 6,
+     "storyOrder": 6,
+     "level": "recommended",
+     "description": {
+      "fr": "Le retour à Las Vegas.",
+      "en": "Back to Las Vegas.",
+      "es": "El regreso a Las Vegas."
+     }
+    }
+   ],
+   "genre": "investigation",
+   "color": "5FD0C5",
+   "heroImage": "https://static.tvmaze.com/uploads/images/original_untouched/501/1254955.jpg",
+   "heroVisibleHeight": 0.75
+  },
+  {
+   "id": "fbi",
+   "name": "FBI",
+   "description": {
+    "fr": "Les équipes du FBI, de New York à l'étranger.",
+    "en": "FBI teams, from New York to abroad.",
+    "es": "Los equipos del FBI, desde Nueva York hasta el extranjero."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 32158,
+     "title": "FBI",
+     "releaseOrder": 1,
+     "storyOrder": 1,
+     "level": "essential",
+     "description": {
+      "fr": "Le bureau de New York.",
+      "en": "The New York field office.",
+      "es": "La oficina de Nueva York."
+     }
+    },
+    {
+     "tvmazeId": 40695,
+     "title": "FBI: Most Wanted",
+     "releaseOrder": 2,
+     "storyOrder": 2,
+     "level": "optional",
+     "description": {
+      "fr": "La traque des fugitifs les plus recherchés.",
+      "en": "The hunt for the most wanted fugitives.",
+      "es": "La caza de los fugitivos más buscados."
+     }
+    },
+    {
+     "tvmazeId": 53659,
+     "title": "FBI: International",
+     "releaseOrder": 3,
+     "storyOrder": 3,
+     "level": "optional",
+     "description": {
+      "fr": "Une équipe basée en Europe.",
+      "en": "A team based in Europe.",
+      "es": "Un equipo con base en Europa."
+     }
+    }
+   ],
+   "genre": "investigation",
+   "color": "7FA2FF",
+   "heroImage": "https://static.tvmaze.com/uploads/images/original_untouched/644/1611428.jpg",
+   "heroVisibleHeight": 0.75
+  },
+  {
+   "id": "good-wife",
+   "name": "The Good Wife",
+   "description": {
+    "fr": "Des avocates de Chicago entre procès et politique.",
+    "en": "Chicago lawyers between trials and politics.",
+    "es": "Abogadas de Chicago entre juicios y política."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 101,
+     "title": "The Good Wife",
+     "releaseOrder": 1,
+     "storyOrder": 1,
+     "level": "essential",
+     "description": {
+      "fr": "Alicia Florrick reprend sa carrière d'avocate.",
+      "en": "Alicia Florrick returns to her career as a lawyer.",
+      "es": "Alicia Florrick retoma su carrera de abogada."
+     }
+    },
+    {
+     "tvmazeId": 18206,
+     "title": "The Good Fight",
+     "releaseOrder": 2,
+     "storyOrder": 2,
+     "level": "recommended",
+     "description": {
+      "fr": "Diane Lockhart repart de zéro.",
+      "en": "Diane Lockhart starts over.",
+      "es": "Diane Lockhart vuelve a empezar."
+     }
+    },
+    {
+     "tvmazeId": 66869,
+     "title": "Elsbeth",
+     "releaseOrder": 3,
+     "storyOrder": 3,
+     "level": "optional",
+     "description": {
+      "fr": "L'atypique Elsbeth Tascioni enquête à New York.",
+      "en": "The unconventional Elsbeth Tascioni investigates in New York.",
+      "es": "La peculiar Elsbeth Tascioni investiga en Nueva York."
+     }
+    }
+   ],
+   "genre": "drama",
+   "color": "EC8FB4",
+   "heroImage": "https://static.tvmaze.com/uploads/images/original_untouched/59/148162.jpg",
+   "heroVisibleHeight": 0.75
+  },
+  {
+   "id": "blue-bloods",
+   "name": "Blue Bloods",
+   "description": {
+    "fr": "Les Reagan, une famille au service de la police.",
+    "en": "The Reagans, a family serving the police.",
+    "es": "Los Reagan, una familia al servicio de la policía."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 100,
+     "title": "Blue Bloods",
+     "releaseOrder": 1,
+     "storyOrder": 1,
+     "level": "essential",
+     "description": {
+      "fr": "La famille Reagan à New York.",
+      "en": "The Reagan family in New York.",
+      "es": "La familia Reagan en Nueva York."
+     }
+    },
+    {
+     "tvmazeId": 82705,
+     "title": "Boston Blue",
+     "releaseOrder": 2,
+     "storyOrder": 2,
+     "level": "recommended",
+     "description": {
+      "fr": "Danny Reagan poursuit sa carrière à Boston.",
+      "en": "Danny Reagan continues his career in Boston.",
+      "es": "Danny Reagan continúa su carrera en Boston."
+     }
+    }
+   ],
+   "genre": "investigation",
+   "color": "A9C4DC",
+   "heroImage": "https://static.tvmaze.com/uploads/images/original_untouched/593/1482537.jpg",
+   "heroVisibleHeight": 0.68
+  },
+  {
+   "id": "frasier",
+   "name": {
+    "fr": "Cheers et Frasier",
+    "en": "Cheers and Frasier",
+    "es": "Cheers y Frasier"
+   },
+   "description": {
+    "fr": "D'un bar de Boston aux ondes de Seattle.",
+    "en": "From a Boston bar to the Seattle airwaves.",
+    "es": "De un bar de Boston a las ondas de Seattle."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 553,
+     "title": "Cheers",
+     "releaseOrder": 1,
+     "storyOrder": 1,
+     "level": "recommended",
+     "description": {
+      "fr": "La bande d'habitués d'un bar de Boston.",
+      "en": "The regulars of a Boston bar.",
+      "es": "Los parroquianos de un bar de Boston."
+     }
+    },
+    {
+     "tvmazeId": 540,
+     "title": "Frasier",
+     "releaseOrder": 2,
+     "storyOrder": 2,
+     "level": "essential",
+     "description": {
+      "fr": "Le psychiatre Frasier anime une émission à Seattle.",
+      "en": "Psychiatrist Frasier hosts a radio show in Seattle.",
+      "es": "El psiquiatra Frasier presenta un programa de radio en Seattle."
+     }
+    },
+    {
+     "tvmazeId": 53775,
+     "title": "Frasier (2023)",
+     "releaseOrder": 3,
+     "storyOrder": 3,
+     "level": "optional",
+     "description": {
+      "fr": "Frasier de retour à Boston.",
+      "en": "Frasier is back in Boston.",
+      "es": "Frasier regresa a Boston."
+     }
+    }
+   ],
+   "genre": "drama",
+   "color": "D9A07A",
+   "heroImage": "https://static.tvmaze.com/uploads/images/original_untouched/611/1528088.jpg",
+   "heroVisibleHeight": 0.75
+  },
+  {
+   "id": "avatar",
+   "name": "Avatar",
+   "description": {
+    "fr": "Des héros capables de maîtriser les éléments.",
+    "en": "Heroes who can bend the elements.",
+    "es": "Héroes capaces de dominar los elementos."
+   },
+   "notes": [
+    "Le film de 2010 et la série en prises de vues réelles sont des remakes, non inclus.",
+    "Un film situé au milieu d'une série est placé juste après elle."
+   ],
+   "shows": [
+    {
+     "tvmazeId": 555,
+     "title": "Avatar: The Last Airbender",
+     "releaseOrder": 1,
+     "storyOrder": 1,
+     "level": "essential",
+     "description": {
+      "fr": "Aang doit mettre fin à une guerre.",
+      "en": "Aang must end a war.",
+      "es": "Aang debe poner fin a una guerra."
+     }
+    },
+    {
+     "type": "movie",
+     "id": "avatar-avatar-aang-the-last-airbender-2026",
+     "tvmazeId": null,
+     "title": "Avatar Aang: The Last Airbender",
+     "year": 2026,
+     "level": "recommended",
+     "storyOrder": 2,
+     "releaseOrder": 3
+    },
+    {
+     "tvmazeId": 178,
+     "title": "The Legend of Korra",
+     "releaseOrder": 2,
+     "storyOrder": 3,
+     "level": "recommended",
+     "description": {
+      "fr": "L'histoire de l'Avatar suivant.",
+      "en": "The story of the next Avatar.",
+      "es": "La historia del siguiente Avatar."
+     }
+    }
+   ],
+   "genre": "worlds",
+   "color": "8FD694",
+   "heroImage": "https://static.tvmaze.com/uploads/images/original_untouched/79/199224.jpg",
+   "heroVisibleHeight": 0.75
+  },
+  {
+   "id": "the-walking-dead",
+   "name": "The Walking Dead",
+   "description": "Survivre dans un monde envahi par les morts.",
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 73,
+     "title": "The Walking Dead",
+     "year": 2010,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 1824,
+     "title": "Fear the Walking Dead",
+     "year": 2015,
+     "storyOrder": 2,
+     "level": "recommended",
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 45194,
+     "title": "The Walking Dead: World Beyond",
+     "year": 2020,
+     "storyOrder": 3,
+     "level": "optional",
+     "releaseOrder": 3
+    },
+    {
+     "tvmazeId": 50287,
+     "title": "Tales of the Walking Dead",
+     "year": 2022,
+     "storyOrder": 4,
+     "level": "optional",
+     "releaseOrder": 4
+    },
+    {
+     "tvmazeId": 60879,
+     "title": "The Walking Dead: Dead City",
+     "year": 2023,
+     "storyOrder": 5,
+     "level": "recommended",
+     "releaseOrder": 5
+    },
+    {
+     "tvmazeId": 64501,
+     "title": "The Walking Dead: Daryl Dixon",
+     "year": 2023,
+     "storyOrder": 6,
+     "level": "recommended",
+     "releaseOrder": 6
+    },
+    {
+     "tvmazeId": 64504,
+     "title": "The Walking Dead: The Ones Who Live",
+     "year": 2024,
+     "storyOrder": 7,
+     "level": "recommended",
+     "releaseOrder": 7
+    }
+   ]
+  },
+  {
+   "id": "game-of-thrones",
+   "name": "Game of Thrones",
+   "description": "Les grandes maisons de Westeros et leurs guerres.",
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 44778,
+     "title": "House of the Dragon",
+     "year": 2022,
+     "storyOrder": 1,
+     "level": "recommended",
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 53063,
+     "title": "A Knight of the Seven Kingdoms",
+     "year": 2026,
+     "storyOrder": 2,
+     "level": "recommended",
+     "releaseOrder": 3
+    },
+    {
+     "tvmazeId": 82,
+     "title": "Game of Thrones",
+     "year": 2011,
+     "storyOrder": 3,
+     "level": "essential",
+     "releaseOrder": 1
+    }
+   ]
+  },
+  {
+   "id": "breaking-bad",
+   "name": "Breaking Bad",
+   "description": "Le crime à Albuquerque.",
+   "notes": [
+    "Un film situé au milieu d'une série est placé juste après elle."
+   ],
+   "shows": [
+    {
+     "tvmazeId": 618,
+     "title": "Better Call Saul",
+     "year": 2015,
+     "storyOrder": 1,
+     "level": "recommended",
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 169,
+     "title": "Breaking Bad",
+     "year": 2008,
+     "storyOrder": 2,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "type": "movie",
+     "id": "breaking-bad-el-camino-a-breaking-bad-movie-2019",
+     "tvmazeId": null,
+     "title": "El Camino: A Breaking Bad Movie",
+     "year": 2019,
+     "level": "essential",
+     "storyOrder": 3,
+     "releaseOrder": 3
+    }
+   ]
+  },
+  {
+   "id": "arrowverse",
+   "name": "Arrowverse",
+   "description": "Les héros DC à la télévision.",
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 4,
+     "title": "Arrow",
+     "year": 2012,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 13,
+     "title": "The Flash",
+     "year": 2014,
+     "storyOrder": 2,
+     "level": "recommended",
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 1850,
+     "title": "Supergirl",
+     "year": 2015,
+     "storyOrder": 3,
+     "level": "recommended",
+     "releaseOrder": 3
+    },
+    {
+     "tvmazeId": 1851,
+     "title": "DC's Legends of Tomorrow",
+     "year": 2016,
+     "storyOrder": 4,
+     "level": "recommended",
+     "releaseOrder": 4
+    },
+    {
+     "tvmazeId": 20683,
+     "title": "Black Lightning",
+     "year": 2018,
+     "storyOrder": 5,
+     "level": "optional",
+     "releaseOrder": 5
+    },
+    {
+     "tvmazeId": 37776,
+     "title": "Batwoman",
+     "year": 2019,
+     "storyOrder": 6,
+     "level": "optional",
+     "releaseOrder": 6
+    }
+   ]
+  },
+  {
+   "id": "one-chicago",
+   "name": "One Chicago",
+   "description": "Pompiers, police et hôpital de Chicago.",
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 59,
+     "title": "Chicago Fire",
+     "year": 2012,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 56,
+     "title": "Chicago P.D.",
+     "year": 2014,
+     "storyOrder": 2,
+     "level": "recommended",
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 2246,
+     "title": "Chicago Med",
+     "year": 2015,
+     "storyOrder": 3,
+     "level": "recommended",
+     "releaseOrder": 3
+    },
+    {
+     "tvmazeId": 12327,
+     "title": "Chicago Justice",
+     "year": 2017,
+     "storyOrder": 4,
+     "level": "optional",
+     "releaseOrder": 4
+    }
+   ]
+  },
+  {
+   "id": "law-order",
+   "name": "Law & Order",
+   "description": "Enquêtes et procès, surtout à New York.",
+   "notes": [
+    "Un film situé au milieu d'une série est placé juste après elle."
+   ],
+   "shows": [
+    {
+     "tvmazeId": 562,
+     "title": "Law & Order",
+     "year": 1990,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "type": "movie",
+     "id": "law-order-exiled-a-law-order-movie-1998",
+     "tvmazeId": null,
+     "title": "Exiled: A Law & Order Movie",
+     "year": 1998,
+     "level": "optional",
+     "storyOrder": 2,
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 103,
+     "title": "Law & Order: Special Victims Unit",
+     "year": 1999,
+     "storyOrder": 3,
+     "level": "recommended",
+     "releaseOrder": 3
+    },
+    {
+     "tvmazeId": 786,
+     "title": "Law & Order: Criminal Intent",
+     "year": 2001,
+     "storyOrder": 4,
+     "level": "optional",
+     "releaseOrder": 4
+    },
+    {
+     "tvmazeId": 3283,
+     "title": "Law & Order: Trial by Jury",
+     "year": 2005,
+     "storyOrder": 5,
+     "level": "optional",
+     "releaseOrder": 5
+    },
+    {
+     "tvmazeId": 867,
+     "title": "Law & Order: LA",
+     "year": 2010,
+     "storyOrder": 6,
+     "level": "optional",
+     "releaseOrder": 6
+    },
+    {
+     "tvmazeId": 15291,
+     "title": "Law & Order True Crime",
+     "year": 2017,
+     "storyOrder": 7,
+     "level": "optional",
+     "releaseOrder": 7
+    },
+    {
+     "tvmazeId": 48631,
+     "title": "Law & Order: Organized Crime",
+     "year": 2021,
+     "storyOrder": 8,
+     "level": "recommended",
+     "releaseOrder": 8
+    }
+   ]
+  },
+  {
+   "id": "grey-s-anatomy",
+   "name": "Grey's Anatomy",
+   "description": "Médecins et pompiers de Seattle.",
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 67,
+     "title": "Grey's Anatomy",
+     "year": 2005,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 770,
+     "title": "Private Practice",
+     "year": 2007,
+     "storyOrder": 2,
+     "level": "recommended",
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 34577,
+     "title": "Station 19",
+     "year": 2018,
+     "storyOrder": 3,
+     "level": "recommended",
+     "releaseOrder": 3
+    }
+   ]
+  },
+  {
+   "id": "the-boys",
+   "name": "The Boys",
+   "description": "Des super-héros loin d'être exemplaires.",
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 15299,
+     "title": "The Boys",
+     "year": 2019,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 59336,
+     "title": "The Boys Presents: Diabolical",
+     "year": 2022,
+     "storyOrder": 2,
+     "level": "optional",
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 62998,
+     "title": "Gen V",
+     "year": 2023,
+     "storyOrder": 3,
+     "level": "recommended",
+     "releaseOrder": 3
+    }
+   ]
+  },
+  {
+   "id": "vampire-diaries",
+   "name": "Vampire Diaries",
+   "description": "Vampires, sorcières et loups-garous.",
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 63,
+     "title": "The Vampire Diaries",
+     "year": 2009,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 62,
+     "title": "The Originals",
+     "year": 2013,
+     "storyOrder": 2,
+     "level": "recommended",
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 36708,
+     "title": "Legacies",
+     "year": 2018,
+     "storyOrder": 3,
+     "level": "optional",
+     "releaseOrder": 3
+    }
+   ]
+  },
+  {
+   "id": "buffy",
+   "name": "Buffy",
+   "description": "La Tueuse et le vampire Angel.",
+   "notes": [
+    "Le film de 1992 appartient à une autre continuité : non inclus."
+   ],
+   "shows": [
+    {
+     "tvmazeId": 427,
+     "title": "Buffy the Vampire Slayer",
+     "year": 1997,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 428,
+     "title": "Angel",
+     "year": 1999,
+     "storyOrder": 2,
+     "level": "recommended",
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "doctor-who",
+   "name": "Doctor Who",
+   "description": "Les voyages du Docteur dans le temps et l'espace.",
+   "notes": [
+    "Un film situé au milieu d'une série est placé juste après elle."
+   ],
+   "shows": [
+    {
+     "tvmazeId": 766,
+     "title": "Doctor Who",
+     "year": 1963,
+     "storyOrder": 1,
+     "level": "optional",
+     "releaseOrder": 1
+    },
+    {
+     "type": "movie",
+     "id": "doctor-who-doctor-who-the-movie-1996",
+     "tvmazeId": null,
+     "title": "Doctor Who: The Movie",
+     "year": 1996,
+     "level": "recommended",
+     "storyOrder": 2,
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 210,
+     "title": "Doctor Who",
+     "year": 2005,
+     "storyOrder": 3,
+     "level": "essential",
+     "releaseOrder": 3
+    },
+    {
+     "tvmazeId": 659,
+     "title": "Torchwood",
+     "year": 2006,
+     "storyOrder": 4,
+     "level": "recommended",
+     "releaseOrder": 4
+    },
+    {
+     "tvmazeId": 970,
+     "title": "The Sarah Jane Adventures",
+     "year": 2007,
+     "storyOrder": 5,
+     "level": "optional",
+     "releaseOrder": 5
+    },
+    {
+     "tvmazeId": 11374,
+     "title": "Class",
+     "year": 2016,
+     "storyOrder": 6,
+     "level": "optional",
+     "releaseOrder": 6
+    }
+   ]
+  },
+  {
+   "id": "star-wars",
+   "name": "Star Wars",
+   "description": "Une galaxie en guerre, sur plusieurs époques.",
+   "notes": [
+    "Un film situé au milieu d'une série est placé juste après elle."
+   ],
+   "shows": [
+    {
+     "tvmazeId": 52339,
+     "title": "The Acolyte",
+     "year": 2024,
+     "storyOrder": 1,
+     "level": "optional",
+     "releaseOrder": 23
+    },
+    {
+     "type": "movie",
+     "id": "star-wars-star-wars-episode-i-the-phantom-menace-1999",
+     "tvmazeId": null,
+     "title": "Star Wars: Episode I - The Phantom Menace",
+     "year": 1999,
+     "level": "essential",
+     "storyOrder": 2,
+     "releaseOrder": 4
+    },
+    {
+     "tvmazeId": 61886,
+     "title": "Star Wars: Tales of the Jedi",
+     "year": 2022,
+     "storyOrder": 3,
+     "level": "optional",
+     "releaseOrder": 19
+    },
+    {
+     "type": "movie",
+     "id": "star-wars-star-wars-episode-ii-attack-of-the-clones-2002",
+     "tvmazeId": null,
+     "title": "Star Wars: Episode II - Attack of the Clones",
+     "year": 2002,
+     "level": "essential",
+     "storyOrder": 4,
+     "releaseOrder": 5
+    },
+    {
+     "type": "movie",
+     "id": "star-wars-star-wars-the-clone-wars-film-2008",
+     "tvmazeId": null,
+     "title": "Star Wars: The Clone Wars (film)",
+     "year": 2008,
+     "level": "optional",
+     "storyOrder": 5,
+     "releaseOrder": 8
+    },
+    {
+     "tvmazeId": 563,
+     "title": "Star Wars: The Clone Wars",
+     "year": 2008,
+     "storyOrder": 6,
+     "level": "essential",
+     "releaseOrder": 7
+    },
+    {
+     "type": "movie",
+     "id": "star-wars-star-wars-episode-iii-revenge-of-the-sith-2005",
+     "tvmazeId": null,
+     "title": "Star Wars: Episode III - Revenge of the Sith",
+     "year": 2005,
+     "level": "essential",
+     "storyOrder": 7,
+     "releaseOrder": 6
+    },
+    {
+     "tvmazeId": 49190,
+     "title": "Star Wars: The Bad Batch",
+     "year": 2021,
+     "storyOrder": 8,
+     "level": "recommended",
+     "releaseOrder": 17
+    },
+    {
+     "type": "movie",
+     "id": "star-wars-solo-a-star-wars-story-2018",
+     "tvmazeId": null,
+     "title": "Solo: A Star Wars Story",
+     "year": 2018,
+     "level": "optional",
+     "storyOrder": 9,
+     "releaseOrder": 14
+    },
+    {
+     "tvmazeId": 52260,
+     "title": "Obi-Wan Kenobi",
+     "year": 2022,
+     "storyOrder": 10,
+     "level": "recommended",
+     "releaseOrder": 20
+    },
+    {
+     "tvmazeId": 52341,
+     "title": "Andor",
+     "year": 2022,
+     "storyOrder": 11,
+     "level": "recommended",
+     "releaseOrder": 21
+    },
+    {
+     "tvmazeId": 117,
+     "title": "Star Wars Rebels",
+     "year": 2014,
+     "storyOrder": 12,
+     "level": "recommended",
+     "releaseOrder": 9
+    },
+    {
+     "type": "movie",
+     "id": "star-wars-rogue-one-a-star-wars-story-2016",
+     "tvmazeId": null,
+     "title": "Rogue One: A Star Wars Story",
+     "year": 2016,
+     "level": "essential",
+     "storyOrder": 13,
+     "releaseOrder": 11
+    },
+    {
+     "type": "movie",
+     "id": "star-wars-star-wars-episode-iv-a-new-hope-1977",
+     "tvmazeId": null,
+     "title": "Star Wars: Episode IV - A New Hope",
+     "year": 1977,
+     "level": "essential",
+     "storyOrder": 14,
+     "releaseOrder": 1
+    },
+    {
+     "type": "movie",
+     "id": "star-wars-star-wars-episode-v-the-empire-strikes-back-1980",
+     "tvmazeId": null,
+     "title": "Star Wars: Episode V - The Empire Strikes Back",
+     "year": 1980,
+     "level": "essential",
+     "storyOrder": 15,
+     "releaseOrder": 2
+    },
+    {
+     "type": "movie",
+     "id": "star-wars-star-wars-episode-vi-return-of-the-jedi-1983",
+     "tvmazeId": null,
+     "title": "Star Wars: Episode VI - Return of the Jedi",
+     "year": 1983,
+     "level": "essential",
+     "storyOrder": 16,
+     "releaseOrder": 3
+    },
+    {
+     "tvmazeId": 38963,
+     "title": "The Mandalorian",
+     "year": 2019,
+     "storyOrder": 17,
+     "level": "essential",
+     "releaseOrder": 15
+    },
+    {
+     "tvmazeId": 52523,
+     "title": "The Book of Boba Fett",
+     "year": 2021,
+     "storyOrder": 18,
+     "level": "recommended",
+     "releaseOrder": 18
+    },
+    {
+     "tvmazeId": 52343,
+     "title": "Ahsoka",
+     "year": 2023,
+     "storyOrder": 19,
+     "level": "recommended",
+     "releaseOrder": 22
+    },
+    {
+     "type": "movie",
+     "id": "star-wars-star-wars-the-mandalorian-and-grogu-2026",
+     "tvmazeId": null,
+     "title": "Star Wars: The Mandalorian and Grogu",
+     "year": 2026,
+     "level": "recommended",
+     "storyOrder": 20,
+     "releaseOrder": 25
+    },
+    {
+     "tvmazeId": 62271,
+     "title": "Skeleton Crew",
+     "year": 2024,
+     "storyOrder": 21,
+     "level": "optional",
+     "releaseOrder": 24
+    },
+    {
+     "tvmazeId": 36483,
+     "title": "Star Wars Resistance",
+     "year": 2018,
+     "storyOrder": 22,
+     "level": "optional",
+     "releaseOrder": 13
+    },
+    {
+     "type": "movie",
+     "id": "star-wars-star-wars-episode-vii-the-force-awakens-2015",
+     "tvmazeId": null,
+     "title": "Star Wars: Episode VII - The Force Awakens",
+     "year": 2015,
+     "level": "essential",
+     "storyOrder": 23,
+     "releaseOrder": 10
+    },
+    {
+     "type": "movie",
+     "id": "star-wars-star-wars-episode-viii-the-last-jedi-2017",
+     "tvmazeId": null,
+     "title": "Star Wars: Episode VIII - The Last Jedi",
+     "year": 2017,
+     "level": "essential",
+     "storyOrder": 24,
+     "releaseOrder": 12
+    },
+    {
+     "type": "movie",
+     "id": "star-wars-star-wars-episode-ix-the-rise-of-skywalker-2019",
+     "tvmazeId": null,
+     "title": "Star Wars: Episode IX - The Rise of Skywalker",
+     "year": 2019,
+     "level": "essential",
+     "storyOrder": 25,
+     "releaseOrder": 16
+    }
+   ]
+  },
+  {
+   "id": "marvel-studios",
+   "name": "Marvel Studios",
+   "description": "Les séries liées aux films Marvel.",
+   "notes": [
+    "Un film situé au milieu d'une série est placé juste après elle."
+   ],
+   "shows": [
+    {
+     "type": "movie",
+     "id": "marvel-studios-captain-america-the-first-avenger-2011",
+     "tvmazeId": null,
+     "title": "Captain America: The First Avenger",
+     "year": 2011,
+     "level": "essential",
+     "storyOrder": 1,
+     "releaseOrder": 4
+    },
+    {
+     "type": "movie",
+     "id": "marvel-studios-captain-marvel-2019",
+     "tvmazeId": null,
+     "title": "Captain Marvel",
+     "year": 2019,
+     "level": "recommended",
+     "storyOrder": 2,
+     "releaseOrder": 21
+    },
+    {
+     "type": "movie",
+     "id": "marvel-studios-iron-man-2008",
+     "tvmazeId": null,
+     "title": "Iron Man",
+     "year": 2008,
+     "level": "essential",
+     "storyOrder": 3,
+     "releaseOrder": 1
+    },
+    {
+     "type": "movie",
+     "id": "marvel-studios-iron-man-2-2010",
+     "tvmazeId": null,
+     "title": "Iron Man 2",
+     "year": 2010,
+     "level": "recommended",
+     "storyOrder": 4,
+     "releaseOrder": 3
+    },
+    {
+     "type": "movie",
+     "id": "marvel-studios-the-incredible-hulk-2008",
+     "tvmazeId": null,
+     "title": "The Incredible Hulk",
+     "year": 2008,
+     "level": "optional",
+     "storyOrder": 5,
+     "releaseOrder": 2
+    },
+    {
+     "type": "movie",
+     "id": "marvel-studios-thor-2011",
+     "tvmazeId": null,
+     "title": "Thor",
+     "year": 2011,
+     "level": "recommended",
+     "storyOrder": 6,
+     "releaseOrder": 5
+    },
+    {
+     "type": "movie",
+     "id": "marvel-studios-the-avengers-2012",
+     "tvmazeId": null,
+     "title": "The Avengers",
+     "year": 2012,
+     "level": "essential",
+     "storyOrder": 7,
+     "releaseOrder": 6
+    },
+    {
+     "type": "movie",
+     "id": "marvel-studios-iron-man-3-2013",
+     "tvmazeId": null,
+     "title": "Iron Man 3",
+     "year": 2013,
+     "level": "recommended",
+     "storyOrder": 8,
+     "releaseOrder": 7
+    },
+    {
+     "type": "movie",
+     "id": "marvel-studios-thor-the-dark-world-2013",
+     "tvmazeId": null,
+     "title": "Thor: The Dark World",
+     "year": 2013,
+     "level": "optional",
+     "storyOrder": 9,
+     "releaseOrder": 8
+    },
+    {
+     "type": "movie",
+     "id": "marvel-studios-captain-america-the-winter-soldier-2014",
+     "tvmazeId": null,
+     "title": "Captain America: The Winter Soldier",
+     "year": 2014,
+     "level": "essential",
+     "storyOrder": 10,
+     "releaseOrder": 9
+    },
+    {
+     "type": "movie",
+     "id": "marvel-studios-guardians-of-the-galaxy-2014",
+     "tvmazeId": null,
+     "title": "Guardians of the Galaxy",
+     "year": 2014,
+     "level": "essential",
+     "storyOrder": 11,
+     "releaseOrder": 10
+    },
+    {
+     "type": "movie",
+     "id": "marvel-studios-guardians-of-the-galaxy-vol-2-2017",
+     "tvmazeId": null,
+     "title": "Guardians of the Galaxy Vol. 2",
+     "year": 2017,
+     "level": "recommended",
+     "storyOrder": 12,
+     "releaseOrder": 15
+    },
+    {
+     "type": "movie",
+     "id": "marvel-studios-avengers-age-of-ultron-2015",
+     "tvmazeId": null,
+     "title": "Avengers: Age of Ultron",
+     "year": 2015,
+     "level": "essential",
+     "storyOrder": 13,
+     "releaseOrder": 11
+    },
+    {
+     "type": "movie",
+     "id": "marvel-studios-ant-man-2015",
+     "tvmazeId": null,
+     "title": "Ant-Man",
+     "year": 2015,
+     "level": "recommended",
+     "storyOrder": 14,
+     "releaseOrder": 12
+    },
+    {
+     "type": "movie",
+     "id": "marvel-studios-captain-america-civil-war-2016",
+     "tvmazeId": null,
+     "title": "Captain America: Civil War",
+     "year": 2016,
+     "level": "essential",
+     "storyOrder": 15,
+     "releaseOrder": 13
+    },
+    {
+     "type": "movie",
+     "id": "marvel-studios-black-widow-2021",
+     "tvmazeId": null,
+     "title": "Black Widow",
+     "year": 2021,
+     "level": "optional",
+     "storyOrder": 16,
+     "releaseOrder": 29
+    },
+    {
+     "type": "movie",
+     "id": "marvel-studios-black-panther-2018",
+     "tvmazeId": null,
+     "title": "Black Panther",
+     "year": 2018,
+     "level": "recommended",
+     "storyOrder": 17,
+     "releaseOrder": 18
+    },
+    {
+     "type": "movie",
+     "id": "marvel-studios-spider-man-homecoming-2017",
+     "tvmazeId": null,
+     "title": "Spider-Man: Homecoming",
+     "year": 2017,
+     "level": "recommended",
+     "storyOrder": 18,
+     "releaseOrder": 16
+    },
+    {
+     "type": "movie",
+     "id": "marvel-studios-doctor-strange-2016",
+     "tvmazeId": null,
+     "title": "Doctor Strange",
+     "year": 2016,
+     "level": "recommended",
+     "storyOrder": 19,
+     "releaseOrder": 14
+    },
+    {
+     "type": "movie",
+     "id": "marvel-studios-thor-ragnarok-2017",
+     "tvmazeId": null,
+     "title": "Thor: Ragnarok",
+     "year": 2017,
+     "level": "recommended",
+     "storyOrder": 20,
+     "releaseOrder": 17
+    },
+    {
+     "type": "movie",
+     "id": "marvel-studios-ant-man-and-the-wasp-2018",
+     "tvmazeId": null,
+     "title": "Ant-Man and the Wasp",
+     "year": 2018,
+     "level": "optional",
+     "storyOrder": 21,
+     "releaseOrder": 19
+    },
+    {
+     "type": "movie",
+     "id": "marvel-studios-avengers-infinity-war-2018",
+     "tvmazeId": null,
+     "title": "Avengers: Infinity War",
+     "year": 2018,
+     "level": "essential",
+     "storyOrder": 22,
+     "releaseOrder": 20
+    },
+    {
+     "type": "movie",
+     "id": "marvel-studios-avengers-endgame-2019",
+     "tvmazeId": null,
+     "title": "Avengers: Endgame",
+     "year": 2019,
+     "level": "essential",
+     "storyOrder": 23,
+     "releaseOrder": 22
+    },
+    {
+     "type": "movie",
+     "id": "marvel-studios-spider-man-far-from-home-2019",
+     "tvmazeId": null,
+     "title": "Spider-Man: Far From Home",
+     "year": 2019,
+     "level": "recommended",
+     "storyOrder": 24,
+     "releaseOrder": 23
+    },
+    {
+     "tvmazeId": 41748,
+     "title": "WandaVision",
+     "year": 2021,
+     "storyOrder": 25,
+     "level": "essential",
+     "releaseOrder": 24
+    },
+    {
+     "tvmazeId": 41749,
+     "title": "The Falcon and the Winter Soldier",
+     "year": 2021,
+     "storyOrder": 26,
+     "level": "recommended",
+     "releaseOrder": 25
+    },
+    {
+     "tvmazeId": 41007,
+     "title": "Loki",
+     "year": 2021,
+     "storyOrder": 27,
+     "level": "essential",
+     "releaseOrder": 26
+    },
+    {
+     "type": "movie",
+     "id": "marvel-studios-shang-chi-and-the-legend-of-the-ten-rings-2021",
+     "tvmazeId": null,
+     "title": "Shang-Chi and the Legend of the Ten Rings",
+     "year": 2021,
+     "level": "optional",
+     "storyOrder": 28,
+     "releaseOrder": 30
+    },
+    {
+     "tvmazeId": 41750,
+     "title": "What If...?",
+     "year": 2021,
+     "storyOrder": 29,
+     "level": "optional",
+     "releaseOrder": 27
+    },
+    {
+     "type": "movie",
+     "id": "marvel-studios-eternals-2021",
+     "tvmazeId": null,
+     "title": "Eternals",
+     "year": 2021,
+     "level": "optional",
+     "storyOrder": 30,
+     "releaseOrder": 31
+    },
+    {
+     "type": "movie",
+     "id": "marvel-studios-spider-man-no-way-home-2021",
+     "tvmazeId": null,
+     "title": "Spider-Man: No Way Home",
+     "year": 2021,
+     "level": "recommended",
+     "storyOrder": 31,
+     "releaseOrder": 32
+    },
+    {
+     "tvmazeId": 43102,
+     "title": "Hawkeye",
+     "year": 2021,
+     "storyOrder": 32,
+     "level": "recommended",
+     "releaseOrder": 28
+    },
+    {
+     "type": "movie",
+     "id": "marvel-studios-doctor-strange-in-the-multiverse-of-madness-2022",
+     "tvmazeId": null,
+     "title": "Doctor Strange in the Multiverse of Madness",
+     "year": 2022,
+     "level": "essential",
+     "storyOrder": 33,
+     "releaseOrder": 36
+    },
+    {
+     "tvmazeId": 43518,
+     "title": "Moon Knight",
+     "year": 2022,
+     "storyOrder": 34,
+     "level": "optional",
+     "releaseOrder": 33
+    },
+    {
+     "type": "movie",
+     "id": "marvel-studios-thor-love-and-thunder-2022",
+     "tvmazeId": null,
+     "title": "Thor: Love and Thunder",
+     "year": 2022,
+     "level": "optional",
+     "storyOrder": 35,
+     "releaseOrder": 37
+    },
+    {
+     "tvmazeId": 43519,
+     "title": "Ms. Marvel",
+     "year": 2022,
+     "storyOrder": 36,
+     "level": "optional",
+     "releaseOrder": 34
+    },
+    {
+     "tvmazeId": 43517,
+     "title": "She-Hulk: Attorney at Law",
+     "year": 2022,
+     "storyOrder": 37,
+     "level": "optional",
+     "releaseOrder": 35
+    },
+    {
+     "type": "movie",
+     "id": "marvel-studios-black-panther-wakanda-forever-2022",
+     "tvmazeId": null,
+     "title": "Black Panther: Wakanda Forever",
+     "year": 2022,
+     "level": "recommended",
+     "storyOrder": 38,
+     "releaseOrder": 38
+    },
+    {
+     "type": "movie",
+     "id": "marvel-studios-ant-man-and-the-wasp-quantumania-2023",
+     "tvmazeId": null,
+     "title": "Ant-Man and the Wasp: Quantumania",
+     "year": 2023,
+     "level": "recommended",
+     "storyOrder": 39,
+     "releaseOrder": 40
+    },
+    {
+     "type": "movie",
+     "id": "marvel-studios-guardians-of-the-galaxy-vol-3-2023",
+     "tvmazeId": null,
+     "title": "Guardians of the Galaxy Vol. 3",
+     "year": 2023,
+     "level": "recommended",
+     "storyOrder": 40,
+     "releaseOrder": 41
+    },
+    {
+     "tvmazeId": 52352,
+     "title": "Secret Invasion",
+     "year": 2023,
+     "storyOrder": 41,
+     "level": "optional",
+     "releaseOrder": 39
+    },
+    {
+     "type": "movie",
+     "id": "marvel-studios-the-marvels-2023",
+     "tvmazeId": null,
+     "title": "The Marvels",
+     "year": 2023,
+     "level": "optional",
+     "storyOrder": 42,
+     "releaseOrder": 42
+    },
+    {
+     "tvmazeId": 58950,
+     "title": "Echo",
+     "year": 2024,
+     "storyOrder": 43,
+     "level": "optional",
+     "releaseOrder": 43
+    },
+    {
+     "type": "movie",
+     "id": "marvel-studios-deadpool-wolverine-2024",
+     "tvmazeId": null,
+     "title": "Deadpool & Wolverine",
+     "year": 2024,
+     "level": "recommended",
+     "storyOrder": 44,
+     "releaseOrder": 45
+    },
+    {
+     "tvmazeId": 58948,
+     "title": "Agatha All Along",
+     "year": 2024,
+     "storyOrder": 45,
+     "level": "recommended",
+     "releaseOrder": 44
+    },
+    {
+     "type": "movie",
+     "id": "marvel-studios-captain-america-brave-new-world-2025",
+     "tvmazeId": null,
+     "title": "Captain America: Brave New World",
+     "year": 2025,
+     "level": "recommended",
+     "storyOrder": 46,
+     "releaseOrder": 48
+    },
+    {
+     "tvmazeId": 63234,
+     "title": "Daredevil: Born Again",
+     "year": 2025,
+     "storyOrder": 47,
+     "level": "recommended",
+     "releaseOrder": 46
+    },
+    {
+     "type": "movie",
+     "id": "marvel-studios-thunderbolts-2025",
+     "tvmazeId": null,
+     "title": "Thunderbolts*",
+     "year": 2025,
+     "level": "essential",
+     "storyOrder": 48,
+     "releaseOrder": 49
+    },
+    {
+     "tvmazeId": 47859,
+     "title": "Ironheart",
+     "year": 2025,
+     "storyOrder": 49,
+     "level": "optional",
+     "releaseOrder": 47
+    },
+    {
+     "type": "movie",
+     "id": "marvel-studios-the-fantastic-four-first-steps-2025",
+     "tvmazeId": null,
+     "title": "The Fantastic Four: First Steps",
+     "year": 2025,
+     "level": "essential",
+     "storyOrder": 50,
+     "releaseOrder": 50
+    },
+    {
+     "type": "movie",
+     "id": "marvel-studios-spider-man-brand-new-day-2026",
+     "tvmazeId": null,
+     "title": "Spider-Man: Brand New Day",
+     "year": 2026,
+     "level": "essential",
+     "storyOrder": 51,
+     "releaseOrder": 51
+    },
+    {
+     "type": "movie",
+     "id": "marvel-studios-avengers-doomsday-2026",
+     "tvmazeId": null,
+     "title": "Avengers: Doomsday",
+     "year": 2026,
+     "level": "essential",
+     "storyOrder": 52,
+     "releaseOrder": 52
+    }
+   ]
+  },
+  {
+   "id": "marvel-defenders",
+   "name": "Marvel Defenders",
+   "description": "Les justiciers des rues de New York.",
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 1369,
+     "title": "Marvel's Daredevil",
+     "year": 2015,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 1370,
+     "title": "Marvel's Jessica Jones",
+     "year": 2015,
+     "storyOrder": 2,
+     "level": "recommended",
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 2174,
+     "title": "Marvel's Luke Cage",
+     "year": 2016,
+     "storyOrder": 3,
+     "level": "recommended",
+     "releaseOrder": 3
+    },
+    {
+     "tvmazeId": 2175,
+     "title": "Marvel's Iron Fist",
+     "year": 2017,
+     "storyOrder": 4,
+     "level": "optional",
+     "releaseOrder": 4
+    },
+    {
+     "tvmazeId": 2176,
+     "title": "Marvel's The Defenders",
+     "year": 2017,
+     "storyOrder": 5,
+     "level": "recommended",
+     "releaseOrder": 5
+    },
+    {
+     "tvmazeId": 16544,
+     "title": "Marvel's The Punisher",
+     "year": 2017,
+     "storyOrder": 6,
+     "level": "recommended",
+     "releaseOrder": 6
+    }
+   ]
+  },
+  {
+   "id": "agents-of-s-h-i-e-l-d",
+   "name": "Agents of S.H.I.E.L.D.",
+   "description": "L'agence secrète de Marvel.",
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 336,
+     "title": "Marvel's Agent Carter",
+     "year": 2015,
+     "storyOrder": 1,
+     "level": "recommended",
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 31,
+     "title": "Marvel's Agents of S.H.I.E.L.D.",
+     "year": 2013,
+     "storyOrder": 2,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 22928,
+     "title": "Marvel's Inhumans",
+     "year": 2017,
+     "storyOrder": 3,
+     "level": "optional",
+     "releaseOrder": 3
+    }
+   ]
+  },
+  {
+   "id": "stranger-things",
+   "name": "Stranger Things",
+   "description": "Les mystères de Hawkins.",
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 2993,
+     "title": "Stranger Things",
+     "year": 2016,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 85214,
+     "title": "Stranger Things: Tales From '85",
+     "year": 2026,
+     "storyOrder": 2,
+     "level": "optional",
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "power",
+   "name": "Power",
+   "description": "Affaires et trafics à New York et au-delà.",
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 46211,
+     "title": "Power Book III: Raising Kanan",
+     "year": 2021,
+     "storyOrder": 1,
+     "level": "recommended",
+     "releaseOrder": 3
+    },
+    {
+     "tvmazeId": 299,
+     "title": "Power",
+     "year": 2014,
+     "storyOrder": 2,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 43170,
+     "title": "Power Book II: Ghost",
+     "year": 2020,
+     "storyOrder": 3,
+     "level": "recommended",
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 46213,
+     "title": "Power Book IV: Force",
+     "year": 2022,
+     "storyOrder": 4,
+     "level": "recommended",
+     "releaseOrder": 4
+    }
+   ]
+  },
+  {
+   "id": "9-1-1",
+   "name": "9-1-1",
+   "description": "Les secours en intervention.",
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 28152,
+     "title": "9-1-1",
+     "year": 2018,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 42164,
+     "title": "9-1-1: Lone Star",
+     "year": 2020,
+     "storyOrder": 2,
+     "level": "recommended",
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 82759,
+     "title": "9-1-1: Nashville",
+     "year": 2025,
+     "storyOrder": 3,
+     "level": "optional",
+     "releaseOrder": 3
+    }
+   ]
+  },
+  {
+   "id": "pretty-little-liars",
+   "name": "Pretty Little Liars",
+   "description": "Secrets et messages anonymes.",
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 177,
+     "title": "Pretty Little Liars",
+     "year": 2010,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 225,
+     "title": "Ravenswood",
+     "year": 2013,
+     "storyOrder": 2,
+     "level": "optional",
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 32267,
+     "title": "Pretty Little Liars: The Perfectionists",
+     "year": 2019,
+     "storyOrder": 3,
+     "level": "optional",
+     "releaseOrder": 3
+    },
+    {
+     "tvmazeId": 50637,
+     "title": "Pretty Little Liars: Original Sin",
+     "year": 2022,
+     "storyOrder": 4,
+     "level": "recommended",
+     "releaseOrder": 4
+    }
+   ]
+  },
+  {
+   "id": "gossip-girl",
+   "name": "Gossip Girl",
+   "description": "La jeunesse dorée de Manhattan.",
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 567,
+     "title": "Gossip Girl",
+     "year": 2007,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 43051,
+     "title": "Gossip Girl",
+     "year": 2021,
+     "storyOrder": 2,
+     "level": "optional",
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "beverly-hills",
+   "name": "Beverly Hills",
+   "description": "Amours et drames en Californie.",
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 818,
+     "title": "Beverly Hills, 90210",
+     "year": 1990,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 960,
+     "title": "Melrose Place",
+     "year": 1992,
+     "storyOrder": 2,
+     "level": "recommended",
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 5542,
+     "title": "Models Inc.",
+     "year": 1994,
+     "storyOrder": 3,
+     "level": "optional",
+     "releaseOrder": 3
+    },
+    {
+     "tvmazeId": 578,
+     "title": "90210",
+     "year": 2008,
+     "storyOrder": 4,
+     "level": "recommended",
+     "releaseOrder": 4
+    },
+    {
+     "tvmazeId": 1260,
+     "title": "Melrose Place",
+     "year": 2009,
+     "storyOrder": 5,
+     "level": "optional",
+     "releaseOrder": 5
+    },
+    {
+     "tvmazeId": 41155,
+     "title": "BH90210",
+     "year": 2019,
+     "storyOrder": 6,
+     "level": "optional",
+     "releaseOrder": 6
+    }
+   ]
+  },
+  {
+   "id": "sex-and-the-city",
+   "name": "Sex and the City",
+   "description": "La vie de Carrie Bradshaw.",
+   "notes": [
+    "Un film situé au milieu d'une série est placé juste après elle."
+   ],
+   "shows": [
+    {
+     "tvmazeId": 203,
+     "title": "The Carrie Diaries",
+     "year": 2013,
+     "storyOrder": 1,
+     "level": "optional",
+     "releaseOrder": 4
+    },
+    {
+     "tvmazeId": 676,
+     "title": "Sex and the City",
+     "year": 1998,
+     "storyOrder": 2,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "type": "movie",
+     "id": "sex-and-the-city-sex-and-the-city-film-2008",
+     "tvmazeId": null,
+     "title": "Sex and the City (film)",
+     "year": 2008,
+     "level": "essential",
+     "storyOrder": 3,
+     "releaseOrder": 2
+    },
+    {
+     "type": "movie",
+     "id": "sex-and-the-city-sex-and-the-city-2-2010",
+     "tvmazeId": null,
+     "title": "Sex and the City 2",
+     "year": 2010,
+     "level": "essential",
+     "storyOrder": 4,
+     "releaseOrder": 3
+    },
+    {
+     "tvmazeId": 52904,
+     "title": "And Just Like That...",
+     "year": 2021,
+     "storyOrder": 5,
+     "level": "recommended",
+     "releaseOrder": 5
+    }
+   ]
+  },
+  {
+   "id": "how-i-met-your-mother",
+   "name": "How I Met Your Mother",
+   "description": "Raconter à ses enfants comment tout a commencé.",
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 171,
+     "title": "How I Met Your Mother",
+     "year": 2005,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 54887,
+     "title": "How I Met Your Father",
+     "year": 2022,
+     "storyOrder": 2,
+     "level": "optional",
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "the-big-bang-theory",
+   "name": "The Big Bang Theory",
+   "description": "Sheldon Cooper et son entourage.",
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 26020,
+     "title": "Young Sheldon",
+     "year": 2017,
+     "storyOrder": 1,
+     "level": "recommended",
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 76566,
+     "title": "Georgie & Mandy's First Marriage",
+     "year": 2024,
+     "storyOrder": 2,
+     "level": "optional",
+     "releaseOrder": 3
+    },
+    {
+     "tvmazeId": 66,
+     "title": "The Big Bang Theory",
+     "year": 2007,
+     "storyOrder": 3,
+     "level": "essential",
+     "releaseOrder": 1
+    }
+   ]
+  },
+  {
+   "id": "friends",
+   "name": "Friends",
+   "description": "La bande de New York et la suite de Joey.",
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 431,
+     "title": "Friends",
+     "year": 1994,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 660,
+     "title": "Joey",
+     "year": 2004,
+     "storyOrder": 2,
+     "level": "optional",
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "that-70s-show",
+   "name": "That '70s Show",
+   "description": "Des adolescents du Wisconsin, d'une décennie à l'autre.",
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 587,
+     "title": "That '70s Show",
+     "year": 1998,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 1974,
+     "title": "That '80s Show",
+     "year": 2002,
+     "storyOrder": 2,
+     "level": "optional",
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 58225,
+     "title": "That '90s Show",
+     "year": 2023,
+     "storyOrder": 3,
+     "level": "recommended",
+     "releaseOrder": 3
+    }
+   ]
+  },
+  {
+   "id": "la-fete-a-la-maison",
+   "name": "La Fête à la maison",
+   "description": "La famille Tanner.",
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 1251,
+     "title": "Full House",
+     "year": 1987,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 3081,
+     "title": "Fuller House",
+     "year": 2016,
+     "storyOrder": 2,
+     "level": "recommended",
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "boy-meets-world",
+   "name": "Boy Meets World",
+   "description": "Grandir, d'une génération à l'autre.",
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 683,
+     "title": "Boy Meets World",
+     "year": 1993,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 252,
+     "title": "Girl Meets World",
+     "year": 2014,
+     "storyOrder": 2,
+     "level": "recommended",
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "happy-days",
+   "name": "Happy Days",
+   "description": "Les séries nées autour de Fonzie.",
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 1474,
+     "title": "Happy Days",
+     "year": 1974,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 5814,
+     "title": "Laverne & Shirley",
+     "year": 1976,
+     "storyOrder": 2,
+     "level": "recommended",
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 4631,
+     "title": "Mork & Mindy",
+     "year": 1978,
+     "storyOrder": 3,
+     "level": "recommended",
+     "releaseOrder": 3
+    },
+    {
+     "tvmazeId": 4722,
+     "title": "Joanie Loves Chachi",
+     "year": 1982,
+     "storyOrder": 4,
+     "level": "optional",
+     "releaseOrder": 4
+    }
+   ]
+  },
+  {
+   "id": "roseanne",
+   "name": "Roseanne",
+   "description": "La famille Conner.",
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 690,
+     "title": "Roseanne",
+     "year": 1988,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 37226,
+     "title": "The Conners",
+     "year": 2018,
+     "storyOrder": 2,
+     "level": "recommended",
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "black-ish",
+   "name": "Black-ish",
+   "description": "La famille Johnson.",
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 57,
+     "title": "Black-ish",
+     "year": 2014,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 28366,
+     "title": "Grown-ish",
+     "year": 2018,
+     "storyOrder": 2,
+     "level": "recommended",
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 42065,
+     "title": "Mixed-ish",
+     "year": 2019,
+     "storyOrder": 3,
+     "level": "optional",
+     "releaseOrder": 3
+    }
+   ]
+  },
+  {
+   "id": "the-office",
+   "name": "The Office",
+   "description": "La vie de bureau filmée comme un documentaire.",
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 1292,
+     "title": "The Office",
+     "year": 2001,
+     "storyOrder": 1,
+     "level": "recommended",
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 526,
+     "title": "The Office",
+     "year": 2005,
+     "storyOrder": 2,
+     "level": "essential",
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 84611,
+     "title": "The Paper",
+     "year": 2025,
+     "storyOrder": 3,
+     "level": "recommended",
+     "releaseOrder": 3
+    }
+   ]
+  },
+  {
+   "id": "dallas",
+   "name": "Dallas",
+   "description": "Pétrole et rivalités au Texas.",
+   "notes": [
+    "Un film situé au milieu d'une série est placé juste après elle."
+   ],
+   "shows": [
+    {
+     "type": "movie",
+     "id": "dallas-dallas-the-early-years-1986",
+     "tvmazeId": null,
+     "title": "Dallas: The Early Years",
+     "year": 1986,
+     "level": "optional",
+     "storyOrder": 1,
+     "releaseOrder": 3
+    },
+    {
+     "tvmazeId": 863,
+     "title": "Dallas",
+     "year": 1978,
+     "storyOrder": 2,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 5319,
+     "title": "Knots Landing",
+     "year": 1979,
+     "storyOrder": 3,
+     "level": "recommended",
+     "releaseOrder": 2
+    },
+    {
+     "type": "movie",
+     "id": "dallas-dallas-j-r-returns-1996",
+     "tvmazeId": null,
+     "title": "Dallas: J.R. Returns",
+     "year": 1996,
+     "level": "optional",
+     "storyOrder": 4,
+     "releaseOrder": 4
+    },
+    {
+     "type": "movie",
+     "id": "dallas-dallas-war-of-the-ewings-1998",
+     "tvmazeId": null,
+     "title": "Dallas: War of the Ewings",
+     "year": 1998,
+     "level": "optional",
+     "storyOrder": 5,
+     "releaseOrder": 5
+    },
+    {
+     "tvmazeId": 238,
+     "title": "Dallas",
+     "year": 2012,
+     "storyOrder": 6,
+     "level": "recommended",
+     "releaseOrder": 6
+    }
+   ]
+  },
+  {
+   "id": "dynasty",
+   "name": "Dynasty",
+   "description": "Le clan Carrington.",
+   "notes": [
+    "Un film situé au milieu d'une série est placé juste après elle."
+   ],
+   "shows": [
+    {
+     "tvmazeId": 5316,
+     "title": "Dynasty",
+     "year": 1981,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 5549,
+     "title": "The Colbys",
+     "year": 1985,
+     "storyOrder": 2,
+     "level": "optional",
+     "releaseOrder": 2
+    },
+    {
+     "type": "movie",
+     "id": "dynasty-dynasty-the-reunion-1991",
+     "tvmazeId": null,
+     "title": "Dynasty: The Reunion",
+     "year": 1991,
+     "level": "optional",
+     "storyOrder": 3,
+     "releaseOrder": 3
+    }
+   ]
+  },
+  {
+   "id": "stargate",
+   "name": "Stargate",
+   "description": "Des portes vers d'autres mondes.",
+   "notes": [
+    "Un film situé au milieu d'une série est placé juste après elle."
+   ],
+   "shows": [
+    {
+     "type": "movie",
+     "id": "stargate-stargate-1994",
+     "tvmazeId": null,
+     "title": "Stargate",
+     "year": 1994,
+     "level": "essential",
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 204,
+     "title": "Stargate SG-1",
+     "year": 1997,
+     "storyOrder": 2,
+     "level": "essential",
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 3721,
+     "title": "Stargate Infinity",
+     "year": 2002,
+     "storyOrder": 3,
+     "level": "optional",
+     "releaseOrder": 3
+    },
+    {
+     "tvmazeId": 206,
+     "title": "Stargate Atlantis",
+     "year": 2004,
+     "storyOrder": 4,
+     "level": "recommended",
+     "releaseOrder": 4
+    },
+    {
+     "type": "movie",
+     "id": "stargate-stargate-the-ark-of-truth-2008",
+     "tvmazeId": null,
+     "title": "Stargate: The Ark of Truth",
+     "year": 2008,
+     "level": "recommended",
+     "storyOrder": 5,
+     "releaseOrder": 5
+    },
+    {
+     "type": "movie",
+     "id": "stargate-stargate-continuum-2008",
+     "tvmazeId": null,
+     "title": "Stargate: Continuum",
+     "year": 2008,
+     "level": "recommended",
+     "storyOrder": 6,
+     "releaseOrder": 6
+    },
+    {
+     "tvmazeId": 207,
+     "title": "SGU Stargate Universe",
+     "year": 2009,
+     "storyOrder": 7,
+     "level": "recommended",
+     "releaseOrder": 7
+    },
+    {
+     "tvmazeId": 30634,
+     "title": "Stargate Origins",
+     "year": 2018,
+     "storyOrder": 8,
+     "level": "optional",
+     "releaseOrder": 8
+    }
+   ]
+  },
+  {
+   "id": "battlestar-galactica",
+   "name": "Battlestar Galactica",
+   "description": "L'humanité face aux Cylons.",
+   "notes": [
+    "Un film situé au milieu d'une série est placé juste après elle."
+   ],
+   "shows": [
+    {
+     "tvmazeId": 433,
+     "title": "Caprica",
+     "year": 2010,
+     "storyOrder": 1,
+     "level": "optional",
+     "releaseOrder": 6
+    },
+    {
+     "type": "movie",
+     "id": "battlestar-galactica-battlestar-galactica-blood-chrome-2012",
+     "tvmazeId": null,
+     "title": "Battlestar Galactica: Blood & Chrome",
+     "year": 2012,
+     "level": "optional",
+     "storyOrder": 2,
+     "releaseOrder": 7
+    },
+    {
+     "tvmazeId": 166,
+     "title": "Battlestar Galactica",
+     "year": 2003,
+     "storyOrder": 3,
+     "level": "essential",
+     "releaseOrder": 3
+    },
+    {
+     "type": "movie",
+     "id": "battlestar-galactica-battlestar-galactica-razor-2007",
+     "tvmazeId": null,
+     "title": "Battlestar Galactica: Razor",
+     "year": 2007,
+     "level": "recommended",
+     "storyOrder": 4,
+     "releaseOrder": 4
+    },
+    {
+     "type": "movie",
+     "id": "battlestar-galactica-battlestar-galactica-the-plan-2009",
+     "tvmazeId": null,
+     "title": "Battlestar Galactica: The Plan",
+     "year": 2009,
+     "level": "recommended",
+     "storyOrder": 5,
+     "releaseOrder": 5
+    },
+    {
+     "tvmazeId": 1059,
+     "title": "Battlestar Galactica",
+     "year": 1978,
+     "storyOrder": 6,
+     "level": "optional",
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 6032,
+     "title": "Galactica 1980",
+     "year": 1980,
+     "storyOrder": 7,
+     "level": "optional",
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "spartacus",
+   "name": "Spartacus",
+   "description": "Gladiateurs et révolte sous Rome.",
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 358,
+     "title": "Spartacus: Gods of the Arena",
+     "year": 2011,
+     "storyOrder": 1,
+     "level": "recommended",
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 716,
+     "title": "Spartacus",
+     "year": 2010,
+     "storyOrder": 2,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 72619,
+     "title": "Spartacus: House of Ashur",
+     "year": 2025,
+     "storyOrder": 3,
+     "level": "optional",
+     "releaseOrder": 3
+    }
+   ]
+  },
+  {
+   "id": "vikings",
+   "name": "Vikings",
+   "description": "Les guerriers du Nord.",
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 29,
+     "title": "Vikings",
+     "year": 2013,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 45121,
+     "title": "Vikings: Valhalla",
+     "year": 2022,
+     "storyOrder": 2,
+     "level": "recommended",
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "outlander",
+   "name": "Outlander",
+   "description": "Amour à travers le temps en Écosse.",
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 63386,
+     "title": "Outlander: Blood of My Blood",
+     "year": 2025,
+     "storyOrder": 1,
+     "level": "recommended",
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 43,
+     "title": "Outlander",
+     "year": 2014,
+     "storyOrder": 2,
+     "level": "essential",
+     "releaseOrder": 1
+    }
+   ]
+  },
+  {
+   "id": "bridgerton",
+   "name": "Bridgerton",
+   "description": "La haute société londonienne.",
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 60126,
+     "title": "Queen Charlotte: A Bridgerton Story",
+     "year": 2023,
+     "storyOrder": 1,
+     "level": "recommended",
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 42966,
+     "title": "Bridgerton",
+     "year": 2020,
+     "storyOrder": 2,
+     "level": "essential",
+     "releaseOrder": 1
+    }
+   ]
+  },
+  {
+   "id": "la-casa-de-papel",
+   "name": "La casa de papel",
+   "description": "Des braquages minutieusement préparés.",
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 27436,
+     "title": "Money Heist",
+     "year": 2017,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 59241,
+     "title": "Berlin",
+     "year": 2023,
+     "storyOrder": 2,
+     "level": "recommended",
+     "releaseOrder": 3
+    },
+    {
+     "tvmazeId": 59307,
+     "title": "Money Heist: Korea - Joint Economic Area",
+     "year": 2022,
+     "storyOrder": 3,
+     "level": "optional",
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "the-witcher",
+   "name": "The Witcher",
+   "description": "Un chasseur de monstres.",
+   "notes": [
+    "Un film situé au milieu d'une série est placé juste après elle."
+   ],
+   "shows": [
+    {
+     "tvmazeId": 49382,
+     "title": "The Witcher: Blood Origin",
+     "year": 2022,
+     "storyOrder": 1,
+     "level": "optional",
+     "releaseOrder": 3
+    },
+    {
+     "type": "movie",
+     "id": "the-witcher-the-witcher-nightmare-of-the-wolf-2021",
+     "tvmazeId": null,
+     "title": "The Witcher: Nightmare of the Wolf",
+     "year": 2021,
+     "level": "optional",
+     "storyOrder": 2,
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 28276,
+     "title": "The Witcher",
+     "year": 2019,
+     "storyOrder": 3,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "type": "movie",
+     "id": "the-witcher-the-witcher-sirens-of-the-deep-2025",
+     "tvmazeId": null,
+     "title": "The Witcher: Sirens of the Deep",
+     "year": 2025,
+     "level": "optional",
+     "storyOrder": 4,
+     "releaseOrder": 4
+    }
+   ]
+  },
+  {
+   "id": "sons-of-anarchy",
+   "name": "Sons of Anarchy",
+   "description": "Des clubs de motards en Californie.",
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 76,
+     "title": "Sons of Anarchy",
+     "year": 2008,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 17118,
+     "title": "Mayans M.C.",
+     "year": 2018,
+     "storyOrder": 2,
+     "level": "recommended",
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "bosch",
+   "name": "Bosch",
+   "description": "Des enquêtes à Los Angeles.",
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 1216,
+     "title": "Bosch",
+     "year": 2014,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 60175,
+     "title": "Bosch: Legacy",
+     "year": 2022,
+     "storyOrder": 2,
+     "level": "recommended",
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 83270,
+     "title": "Ballard",
+     "year": 2025,
+     "storyOrder": 3,
+     "level": "optional",
+     "releaseOrder": 3
+    }
+   ]
+  },
+  {
+   "id": "the-terminal-list",
+   "name": "The Terminal List",
+   "description": "Vengeance et opérations spéciales.",
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 74127,
+     "title": "The Terminal List: Dark Wolf",
+     "year": 2025,
+     "storyOrder": 1,
+     "level": "recommended",
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 47856,
+     "title": "The Terminal List",
+     "year": 2022,
+     "storyOrder": 2,
+     "level": "essential",
+     "releaseOrder": 1
+    }
+   ]
+  },
+  {
+   "id": "justified",
+   "name": "Justified",
+   "description": "Le marshal Raylan Givens.",
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 106,
+     "title": "Justified",
+     "year": 2010,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 59974,
+     "title": "Justified: City Primeval",
+     "year": 2023,
+     "storyOrder": 2,
+     "level": "recommended",
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "dc-universe",
+   "name": "DC Universe",
+   "description": "Le nouvel univers DC en séries.",
+   "notes": [
+    "Un film situé au milieu d'une série est placé juste après elle."
+   ],
+   "shows": [
+    {
+     "type": "movie",
+     "id": "dc-universe-the-suicide-squad-2021",
+     "tvmazeId": null,
+     "title": "The Suicide Squad",
+     "year": 2021,
+     "level": "recommended",
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 66738,
+     "title": "Creature Commandos",
+     "year": 2024,
+     "storyOrder": 2,
+     "level": "recommended",
+     "releaseOrder": 3
+    },
+    {
+     "tvmazeId": 50603,
+     "title": "Peacemaker",
+     "year": 2022,
+     "storyOrder": 3,
+     "level": "essential",
+     "releaseOrder": 2
+    },
+    {
+     "type": "movie",
+     "id": "dc-universe-superman-2025",
+     "tvmazeId": null,
+     "title": "Superman",
+     "year": 2025,
+     "level": "essential",
+     "storyOrder": 4,
+     "releaseOrder": 4
+    },
+    {
+     "type": "movie",
+     "id": "dc-universe-supergirl-2026",
+     "tvmazeId": null,
+     "title": "Supergirl",
+     "year": 2026,
+     "level": "recommended",
+     "storyOrder": 5,
+     "releaseOrder": 6
+    },
+    {
+     "type": "movie",
+     "id": "dc-universe-clayface-2026",
+     "tvmazeId": null,
+     "title": "Clayface",
+     "year": 2026,
+     "level": "optional",
+     "storyOrder": 6,
+     "releaseOrder": 7
+    },
+    {
+     "tvmazeId": 44776,
+     "title": "Lanterns",
+     "year": 2026,
+     "storyOrder": 7,
+     "level": "recommended",
+     "releaseOrder": 5
+    }
+   ]
+  },
+  {
+   "id": "dc-anime",
+   "name": "DC animé",
+   "description": "Batman, Superman et la Ligue en animation.",
+   "notes": [
+    "Un film situé au milieu d'une série est placé juste après elle."
+   ],
+   "shows": [
+    {
+     "tvmazeId": 757,
+     "title": "Batman: The Animated Series",
+     "year": 1992,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "type": "movie",
+     "id": "dc-anime-batman-mask-of-the-phantasm-1993",
+     "tvmazeId": null,
+     "title": "Batman: Mask of the Phantasm",
+     "year": 1993,
+     "level": "recommended",
+     "storyOrder": 2,
+     "releaseOrder": 2
+    },
+    {
+     "type": "movie",
+     "id": "dc-anime-batman-mr-freeze-subzero-1998",
+     "tvmazeId": null,
+     "title": "Batman & Mr. Freeze: SubZero",
+     "year": 1998,
+     "level": "recommended",
+     "storyOrder": 3,
+     "releaseOrder": 5
+    },
+    {
+     "tvmazeId": 1957,
+     "title": "Superman: The Animated Series",
+     "year": 1996,
+     "storyOrder": 4,
+     "level": "recommended",
+     "releaseOrder": 3
+    },
+    {
+     "tvmazeId": 5951,
+     "title": "The New Batman Adventures",
+     "year": 1997,
+     "storyOrder": 5,
+     "level": "recommended",
+     "releaseOrder": 4
+    },
+    {
+     "type": "movie",
+     "id": "dc-anime-batman-mystery-of-the-batwoman-2003",
+     "tvmazeId": null,
+     "title": "Batman: Mystery of the Batwoman",
+     "year": 2003,
+     "level": "optional",
+     "storyOrder": 6,
+     "releaseOrder": 10
+    },
+    {
+     "tvmazeId": 5950,
+     "title": "Static Shock",
+     "year": 2000,
+     "storyOrder": 7,
+     "level": "optional",
+     "releaseOrder": 7
+    },
+    {
+     "tvmazeId": 22040,
+     "title": "Justice League",
+     "year": 2001,
+     "storyOrder": 8,
+     "level": "essential",
+     "releaseOrder": 9
+    },
+    {
+     "tvmazeId": 505,
+     "title": "Justice League Unlimited",
+     "year": 2004,
+     "storyOrder": 9,
+     "level": "recommended",
+     "releaseOrder": 11
+    },
+    {
+     "tvmazeId": 504,
+     "title": "Batman Beyond",
+     "year": 1999,
+     "storyOrder": 10,
+     "level": "recommended",
+     "releaseOrder": 6
+    },
+    {
+     "type": "movie",
+     "id": "dc-anime-batman-beyond-return-of-the-joker-2000",
+     "tvmazeId": null,
+     "title": "Batman Beyond: Return of the Joker",
+     "year": 2000,
+     "level": "recommended",
+     "storyOrder": 11,
+     "releaseOrder": 8
+    }
+   ]
+  },
+  {
+   "id": "teen-titans",
+   "name": "Teen Titans",
+   "description": "Les jeunes héros DC.",
+   "notes": [
+    "Un film situé au milieu d'une série est placé juste après elle."
+   ],
+   "shows": [
+    {
+     "tvmazeId": 765,
+     "title": "Teen Titans",
+     "year": 2003,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "type": "movie",
+     "id": "teen-titans-teen-titans-trouble-in-tokyo-2006",
+     "tvmazeId": null,
+     "title": "Teen Titans: Trouble in Tokyo",
+     "year": 2006,
+     "level": "recommended",
+     "storyOrder": 2,
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 706,
+     "title": "Teen Titans Go!",
+     "year": 2013,
+     "storyOrder": 3,
+     "level": "optional",
+     "releaseOrder": 3
+    },
+    {
+     "type": "movie",
+     "id": "teen-titans-teen-titans-go-to-the-movies-2018",
+     "tvmazeId": null,
+     "title": "Teen Titans Go! To the Movies",
+     "year": 2018,
+     "level": "optional",
+     "storyOrder": 4,
+     "releaseOrder": 4
+    },
+    {
+     "type": "movie",
+     "id": "teen-titans-teen-titans-go-vs-teen-titans-2019",
+     "tvmazeId": null,
+     "title": "Teen Titans Go! vs. Teen Titans",
+     "year": 2019,
+     "level": "optional",
+     "storyOrder": 5,
+     "releaseOrder": 5
+    }
+   ]
+  },
+  {
+   "id": "titans-et-doom-patrol",
+   "name": "Titans et Doom Patrol",
+   "description": "Deux équipes de héros cabossés.",
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 27557,
+     "title": "Titans",
+     "year": 2018,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 36745,
+     "title": "Doom Patrol",
+     "year": 2019,
+     "storyOrder": 2,
+     "level": "recommended",
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "ben-10",
+   "name": "Ben 10",
+   "description": "Un garçon, une montre, des aliens.",
+   "notes": [
+    "Un film situé au milieu d'une série est placé juste après elle."
+   ],
+   "shows": [
+    {
+     "tvmazeId": 951,
+     "title": "Ben 10",
+     "year": 2005,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "type": "movie",
+     "id": "ben-10-ben-10-secret-of-the-omnitrix-2007",
+     "tvmazeId": null,
+     "title": "Ben 10: Secret of the Omnitrix",
+     "year": 2007,
+     "level": "optional",
+     "storyOrder": 2,
+     "releaseOrder": 2
+    },
+    {
+     "type": "movie",
+     "id": "ben-10-ben-10-race-against-time-2007",
+     "tvmazeId": null,
+     "title": "Ben 10: Race Against Time",
+     "year": 2007,
+     "level": "optional",
+     "storyOrder": 3,
+     "releaseOrder": 3
+    },
+    {
+     "type": "movie",
+     "id": "ben-10-ben-10-destroy-all-aliens-2012",
+     "tvmazeId": null,
+     "title": "Ben 10: Destroy All Aliens",
+     "year": 2012,
+     "level": "optional",
+     "storyOrder": 4,
+     "releaseOrder": 8
+    },
+    {
+     "tvmazeId": 1301,
+     "title": "Ben 10: Alien Force",
+     "year": 2008,
+     "storyOrder": 5,
+     "level": "recommended",
+     "releaseOrder": 4
+    },
+    {
+     "type": "movie",
+     "id": "ben-10-ben-10-alien-swarm-2009",
+     "tvmazeId": null,
+     "title": "Ben 10: Alien Swarm",
+     "year": 2009,
+     "level": "optional",
+     "storyOrder": 6,
+     "releaseOrder": 5
+    },
+    {
+     "tvmazeId": 1263,
+     "title": "Ben 10: Ultimate Alien",
+     "year": 2010,
+     "storyOrder": 7,
+     "level": "recommended",
+     "releaseOrder": 6
+    },
+    {
+     "tvmazeId": 1264,
+     "title": "Ben 10: Omniverse",
+     "year": 2012,
+     "storyOrder": 8,
+     "level": "recommended",
+     "releaseOrder": 7
+    },
+    {
+     "tvmazeId": 22084,
+     "title": "Ben 10",
+     "year": 2016,
+     "storyOrder": 9,
+     "level": "optional",
+     "releaseOrder": 9
+    },
+    {
+     "type": "movie",
+     "id": "ben-10-ben-10-versus-the-universe-the-movie-2020",
+     "tvmazeId": null,
+     "title": "Ben 10 Versus the Universe: The Movie",
+     "year": 2020,
+     "level": "optional",
+     "storyOrder": 10,
+     "releaseOrder": 10
+    }
+   ]
+  },
+  {
+   "id": "dragon-ball",
+   "name": "Dragon Ball",
+   "description": "Son Goku et les boules de cristal.",
+   "notes": [
+    "Les films d'avant 2013 sont hors continuité.",
+    "Un film situé au milieu d'une série est placé juste après elle."
+   ],
+   "shows": [
+    {
+     "tvmazeId": 2102,
+     "title": "Dragon Ball",
+     "year": 1986,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "type": "movie",
+     "id": "dragon-ball-dragon-ball-curse-of-the-blood-rubies-1986",
+     "tvmazeId": null,
+     "title": "Dragon Ball: Curse of the Blood Rubies",
+     "year": 1986,
+     "level": "optional",
+     "storyOrder": 2,
+     "releaseOrder": 2
+    },
+    {
+     "type": "movie",
+     "id": "dragon-ball-dragon-ball-sleeping-princess-in-devil-s-castle-1987",
+     "tvmazeId": null,
+     "title": "Dragon Ball: Sleeping Princess in Devil's Castle",
+     "year": 1987,
+     "level": "optional",
+     "storyOrder": 3,
+     "releaseOrder": 3
+    },
+    {
+     "type": "movie",
+     "id": "dragon-ball-dragon-ball-mystical-adventure-1988",
+     "tvmazeId": null,
+     "title": "Dragon Ball: Mystical Adventure",
+     "year": 1988,
+     "level": "optional",
+     "storyOrder": 4,
+     "releaseOrder": 4
+    },
+    {
+     "type": "movie",
+     "id": "dragon-ball-dragon-ball-the-path-to-power-1996",
+     "tvmazeId": null,
+     "title": "Dragon Ball: The Path to Power",
+     "year": 1996,
+     "level": "optional",
+     "storyOrder": 5,
+     "releaseOrder": 20
+    },
+    {
+     "tvmazeId": 2103,
+     "title": "Dragon Ball Z",
+     "year": 1989,
+     "storyOrder": 6,
+     "level": "essential",
+     "releaseOrder": 5
+    },
+    {
+     "type": "movie",
+     "id": "dragon-ball-dragon-ball-z-dead-zone-1989",
+     "tvmazeId": null,
+     "title": "Dragon Ball Z: Dead Zone",
+     "year": 1989,
+     "level": "optional",
+     "storyOrder": 7,
+     "releaseOrder": 6
+    },
+    {
+     "type": "movie",
+     "id": "dragon-ball-dragon-ball-z-the-world-s-strongest-1990",
+     "tvmazeId": null,
+     "title": "Dragon Ball Z: The World's Strongest",
+     "year": 1990,
+     "level": "optional",
+     "storyOrder": 8,
+     "releaseOrder": 7
+    },
+    {
+     "type": "movie",
+     "id": "dragon-ball-dragon-ball-z-the-tree-of-might-1990",
+     "tvmazeId": null,
+     "title": "Dragon Ball Z: The Tree of Might",
+     "year": 1990,
+     "level": "optional",
+     "storyOrder": 9,
+     "releaseOrder": 8
+    },
+    {
+     "type": "movie",
+     "id": "dragon-ball-dragon-ball-z-lord-slug-1991",
+     "tvmazeId": null,
+     "title": "Dragon Ball Z: Lord Slug",
+     "year": 1991,
+     "level": "optional",
+     "storyOrder": 10,
+     "releaseOrder": 9
+    },
+    {
+     "type": "movie",
+     "id": "dragon-ball-dragon-ball-z-cooler-s-revenge-1991",
+     "tvmazeId": null,
+     "title": "Dragon Ball Z: Cooler's Revenge",
+     "year": 1991,
+     "level": "optional",
+     "storyOrder": 11,
+     "releaseOrder": 10
+    },
+    {
+     "type": "movie",
+     "id": "dragon-ball-dragon-ball-z-the-return-of-cooler-1992",
+     "tvmazeId": null,
+     "title": "Dragon Ball Z: The Return of Cooler",
+     "year": 1992,
+     "level": "optional",
+     "storyOrder": 12,
+     "releaseOrder": 11
+    },
+    {
+     "type": "movie",
+     "id": "dragon-ball-dragon-ball-z-super-android-13-1992",
+     "tvmazeId": null,
+     "title": "Dragon Ball Z: Super Android 13!",
+     "year": 1992,
+     "level": "optional",
+     "storyOrder": 13,
+     "releaseOrder": 12
+    },
+    {
+     "type": "movie",
+     "id": "dragon-ball-dragon-ball-z-broly-the-legendary-super-saiyan-1993",
+     "tvmazeId": null,
+     "title": "Dragon Ball Z: Broly - The Legendary Super Saiyan",
+     "year": 1993,
+     "level": "optional",
+     "storyOrder": 14,
+     "releaseOrder": 13
+    },
+    {
+     "type": "movie",
+     "id": "dragon-ball-dragon-ball-z-bojack-unbound-1993",
+     "tvmazeId": null,
+     "title": "Dragon Ball Z: Bojack Unbound",
+     "year": 1993,
+     "level": "optional",
+     "storyOrder": 15,
+     "releaseOrder": 14
+    },
+    {
+     "type": "movie",
+     "id": "dragon-ball-dragon-ball-z-broly-second-coming-1994",
+     "tvmazeId": null,
+     "title": "Dragon Ball Z: Broly - Second Coming",
+     "year": 1994,
+     "level": "optional",
+     "storyOrder": 16,
+     "releaseOrder": 15
+    },
+    {
+     "type": "movie",
+     "id": "dragon-ball-dragon-ball-z-bio-broly-1994",
+     "tvmazeId": null,
+     "title": "Dragon Ball Z: Bio-Broly",
+     "year": 1994,
+     "level": "optional",
+     "storyOrder": 17,
+     "releaseOrder": 16
+    },
+    {
+     "type": "movie",
+     "id": "dragon-ball-dragon-ball-z-fusion-reborn-1995",
+     "tvmazeId": null,
+     "title": "Dragon Ball Z: Fusion Reborn",
+     "year": 1995,
+     "level": "optional",
+     "storyOrder": 18,
+     "releaseOrder": 17
+    },
+    {
+     "type": "movie",
+     "id": "dragon-ball-dragon-ball-z-wrath-of-the-dragon-1995",
+     "tvmazeId": null,
+     "title": "Dragon Ball Z: Wrath of the Dragon",
+     "year": 1995,
+     "level": "optional",
+     "storyOrder": 19,
+     "releaseOrder": 18
+    },
+    {
+     "tvmazeId": 75093,
+     "title": "Dragon Ball Daima",
+     "year": 2024,
+     "storyOrder": 20,
+     "level": "optional",
+     "releaseOrder": 27
+    },
+    {
+     "type": "movie",
+     "id": "dragon-ball-dragon-ball-z-battle-of-gods-2013",
+     "tvmazeId": null,
+     "title": "Dragon Ball Z: Battle of Gods",
+     "year": 2013,
+     "level": "recommended",
+     "storyOrder": 21,
+     "releaseOrder": 22
+    },
+    {
+     "type": "movie",
+     "id": "dragon-ball-dragon-ball-z-resurrection-f-2015",
+     "tvmazeId": null,
+     "title": "Dragon Ball Z: Resurrection 'F'",
+     "year": 2015,
+     "level": "recommended",
+     "storyOrder": 22,
+     "releaseOrder": 24
+    },
+    {
+     "tvmazeId": 2368,
+     "title": "Dragon Ball Super",
+     "year": 2015,
+     "storyOrder": 23,
+     "level": "recommended",
+     "releaseOrder": 23
+    },
+    {
+     "type": "movie",
+     "id": "dragon-ball-dragon-ball-super-broly-2018",
+     "tvmazeId": null,
+     "title": "Dragon Ball Super: Broly",
+     "year": 2018,
+     "level": "recommended",
+     "storyOrder": 24,
+     "releaseOrder": 25
+    },
+    {
+     "type": "movie",
+     "id": "dragon-ball-dragon-ball-super-super-hero-2022",
+     "tvmazeId": null,
+     "title": "Dragon Ball Super: Super Hero",
+     "year": 2022,
+     "level": "recommended",
+     "storyOrder": 25,
+     "releaseOrder": 26
+    },
+    {
+     "tvmazeId": 2104,
+     "title": "Dragon Ball GT",
+     "year": 1996,
+     "storyOrder": 26,
+     "level": "optional",
+     "releaseOrder": 19
+    },
+    {
+     "tvmazeId": 1676,
+     "title": "Dragon Ball Z Kai",
+     "year": 2009,
+     "storyOrder": 27,
+     "level": "optional",
+     "releaseOrder": 21
+    }
+   ]
+  },
+  {
+   "id": "naruto",
+   "name": "Naruto",
+   "description": "Ninjas du village de Konoha.",
+   "notes": [
+    "Un film situé au milieu d'une série est placé juste après elle."
+   ],
+   "shows": [
+    {
+     "tvmazeId": 495,
+     "title": "Naruto",
+     "year": 2002,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "type": "movie",
+     "id": "naruto-naruto-the-movie-ninja-clash-in-the-land-of-snow-2004",
+     "tvmazeId": null,
+     "title": "Naruto the Movie: Ninja Clash in the Land of Snow",
+     "year": 2004,
+     "level": "optional",
+     "storyOrder": 2,
+     "releaseOrder": 2
+    },
+    {
+     "type": "movie",
+     "id": "naruto-naruto-the-movie-legend-of-the-stone-of-gelel-2005",
+     "tvmazeId": null,
+     "title": "Naruto the Movie: Legend of the Stone of Gelel",
+     "year": 2005,
+     "level": "optional",
+     "storyOrder": 3,
+     "releaseOrder": 3
+    },
+    {
+     "type": "movie",
+     "id": "naruto-naruto-the-movie-guardians-of-the-crescent-moon-kingdom-2006",
+     "tvmazeId": null,
+     "title": "Naruto the Movie: Guardians of the Crescent Moon Kingdom",
+     "year": 2006,
+     "level": "optional",
+     "storyOrder": 4,
+     "releaseOrder": 4
+    },
+    {
+     "tvmazeId": 488,
+     "title": "Naruto: Shippuden",
+     "year": 2007,
+     "storyOrder": 5,
+     "level": "essential",
+     "releaseOrder": 5
+    },
+    {
+     "type": "movie",
+     "id": "naruto-naruto-shippuden-the-movie-2007",
+     "tvmazeId": null,
+     "title": "Naruto Shippuden the Movie",
+     "year": 2007,
+     "level": "optional",
+     "storyOrder": 6,
+     "releaseOrder": 6
+    },
+    {
+     "type": "movie",
+     "id": "naruto-naruto-shippuden-the-movie-bonds-2008",
+     "tvmazeId": null,
+     "title": "Naruto Shippuden the Movie: Bonds",
+     "year": 2008,
+     "level": "optional",
+     "storyOrder": 7,
+     "releaseOrder": 7
+    },
+    {
+     "type": "movie",
+     "id": "naruto-naruto-shippuden-the-movie-the-will-of-fire-2009",
+     "tvmazeId": null,
+     "title": "Naruto Shippuden the Movie: The Will of Fire",
+     "year": 2009,
+     "level": "optional",
+     "storyOrder": 8,
+     "releaseOrder": 8
+    },
+    {
+     "type": "movie",
+     "id": "naruto-naruto-shippuden-the-movie-the-lost-tower-2010",
+     "tvmazeId": null,
+     "title": "Naruto Shippuden the Movie: The Lost Tower",
+     "year": 2010,
+     "level": "optional",
+     "storyOrder": 9,
+     "releaseOrder": 9
+    },
+    {
+     "type": "movie",
+     "id": "naruto-naruto-shippuden-the-movie-blood-prison-2011",
+     "tvmazeId": null,
+     "title": "Naruto Shippuden the Movie: Blood Prison",
+     "year": 2011,
+     "level": "optional",
+     "storyOrder": 10,
+     "releaseOrder": 10
+    },
+    {
+     "type": "movie",
+     "id": "naruto-road-to-ninja-naruto-the-movie-2012",
+     "tvmazeId": null,
+     "title": "Road to Ninja: Naruto the Movie",
+     "year": 2012,
+     "level": "optional",
+     "storyOrder": 11,
+     "releaseOrder": 11
+    },
+    {
+     "type": "movie",
+     "id": "naruto-the-last-naruto-the-movie-2014",
+     "tvmazeId": null,
+     "title": "The Last: Naruto the Movie",
+     "year": 2014,
+     "level": "essential",
+     "storyOrder": 12,
+     "releaseOrder": 12
+    },
+    {
+     "type": "movie",
+     "id": "naruto-boruto-naruto-the-movie-2015",
+     "tvmazeId": null,
+     "title": "Boruto: Naruto the Movie",
+     "year": 2015,
+     "level": "recommended",
+     "storyOrder": 13,
+     "releaseOrder": 13
+    },
+    {
+     "tvmazeId": 23796,
+     "title": "Boruto: Naruto Next Generations",
+     "year": 2017,
+     "storyOrder": 14,
+     "level": "optional",
+     "releaseOrder": 14
+    }
+   ]
+  },
+  {
+   "id": "my-hero-academia",
+   "name": "My Hero Academia",
+   "description": "Apprendre à devenir un héros.",
+   "notes": [
+    "Un film situé au milieu d'une série est placé juste après elle."
+   ],
+   "shows": [
+    {
+     "tvmazeId": 81686,
+     "title": "My Hero Academia: Vigilantes",
+     "year": 2025,
+     "storyOrder": 1,
+     "level": "optional",
+     "releaseOrder": 6
+    },
+    {
+     "tvmazeId": 13615,
+     "title": "My Hero Academia",
+     "year": 2016,
+     "storyOrder": 2,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "type": "movie",
+     "id": "my-hero-academia-my-hero-academia-two-heroes-2018",
+     "tvmazeId": null,
+     "title": "My Hero Academia: Two Heroes",
+     "year": 2018,
+     "level": "optional",
+     "storyOrder": 3,
+     "releaseOrder": 2
+    },
+    {
+     "type": "movie",
+     "id": "my-hero-academia-my-hero-academia-heroes-rising-2019",
+     "tvmazeId": null,
+     "title": "My Hero Academia: Heroes Rising",
+     "year": 2019,
+     "level": "optional",
+     "storyOrder": 4,
+     "releaseOrder": 3
+    },
+    {
+     "type": "movie",
+     "id": "my-hero-academia-my-hero-academia-world-heroes-mission-2021",
+     "tvmazeId": null,
+     "title": "My Hero Academia: World Heroes' Mission",
+     "year": 2021,
+     "level": "optional",
+     "storyOrder": 5,
+     "releaseOrder": 4
+    },
+    {
+     "type": "movie",
+     "id": "my-hero-academia-my-hero-academia-you-re-next-2024",
+     "tvmazeId": null,
+     "title": "My Hero Academia: You're Next",
+     "year": 2024,
+     "level": "optional",
+     "storyOrder": 6,
+     "releaseOrder": 5
+    }
+   ]
+  },
+  {
+   "id": "l-attaque-des-titans",
+   "name": "L'Attaque des Titans",
+   "description": "L'humanité face aux Titans.",
+   "notes": [
+    "Les films récapitulatifs ne sont pas inclus."
+   ],
+   "shows": [
+    {
+     "tvmazeId": 919,
+     "title": "Attack on Titan",
+     "year": 2013,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 5166,
+     "title": "Attack on Titan: Junior High",
+     "year": 2015,
+     "storyOrder": 2,
+     "level": "optional",
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "pokemon",
+   "name": "Pokémon",
+   "description": "Dresseurs et créatures.",
+   "notes": [
+    "Un film situé au milieu d'une série est placé juste après elle."
+   ],
+   "shows": [
+    {
+     "tvmazeId": 590,
+     "title": "Pokémon",
+     "year": 1997,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "type": "movie",
+     "id": "pokemon-pokemon-the-first-movie-1998",
+     "tvmazeId": null,
+     "title": "Pokémon: The First Movie",
+     "year": 1998,
+     "level": "optional",
+     "storyOrder": 2,
+     "releaseOrder": 2
+    },
+    {
+     "type": "movie",
+     "id": "pokemon-pokemon-the-movie-2000-1999",
+     "tvmazeId": null,
+     "title": "Pokémon the Movie 2000",
+     "year": 1999,
+     "level": "optional",
+     "storyOrder": 3,
+     "releaseOrder": 3
+    },
+    {
+     "type": "movie",
+     "id": "pokemon-pokemon-3-the-movie-2000",
+     "tvmazeId": null,
+     "title": "Pokémon 3: The Movie",
+     "year": 2000,
+     "level": "optional",
+     "storyOrder": 4,
+     "releaseOrder": 4
+    },
+    {
+     "type": "movie",
+     "id": "pokemon-pokemon-4ever-2001",
+     "tvmazeId": null,
+     "title": "Pokémon 4Ever",
+     "year": 2001,
+     "level": "optional",
+     "storyOrder": 5,
+     "releaseOrder": 5
+    },
+    {
+     "type": "movie",
+     "id": "pokemon-pokemon-heroes-2002",
+     "tvmazeId": null,
+     "title": "Pokémon Heroes",
+     "year": 2002,
+     "level": "optional",
+     "storyOrder": 6,
+     "releaseOrder": 6
+    },
+    {
+     "type": "movie",
+     "id": "pokemon-pokemon-jirachi-wish-maker-2003",
+     "tvmazeId": null,
+     "title": "Pokémon: Jirachi, Wish Maker",
+     "year": 2003,
+     "level": "optional",
+     "storyOrder": 7,
+     "releaseOrder": 7
+    },
+    {
+     "type": "movie",
+     "id": "pokemon-pokemon-destiny-deoxys-2004",
+     "tvmazeId": null,
+     "title": "Pokémon: Destiny Deoxys",
+     "year": 2004,
+     "level": "optional",
+     "storyOrder": 8,
+     "releaseOrder": 8
+    },
+    {
+     "type": "movie",
+     "id": "pokemon-pokemon-lucario-and-the-mystery-of-mew-2005",
+     "tvmazeId": null,
+     "title": "Pokémon: Lucario and the Mystery of Mew",
+     "year": 2005,
+     "level": "optional",
+     "storyOrder": 9,
+     "releaseOrder": 9
+    },
+    {
+     "type": "movie",
+     "id": "pokemon-pokemon-ranger-and-the-temple-of-the-sea-2006",
+     "tvmazeId": null,
+     "title": "Pokémon Ranger and the Temple of the Sea",
+     "year": 2006,
+     "level": "optional",
+     "storyOrder": 10,
+     "releaseOrder": 10
+    },
+    {
+     "type": "movie",
+     "id": "pokemon-pokemon-the-rise-of-darkrai-2007",
+     "tvmazeId": null,
+     "title": "Pokémon: The Rise of Darkrai",
+     "year": 2007,
+     "level": "optional",
+     "storyOrder": 11,
+     "releaseOrder": 11
+    },
+    {
+     "type": "movie",
+     "id": "pokemon-pokemon-giratina-and-the-sky-warrior-2008",
+     "tvmazeId": null,
+     "title": "Pokémon: Giratina and the Sky Warrior",
+     "year": 2008,
+     "level": "optional",
+     "storyOrder": 12,
+     "releaseOrder": 12
+    },
+    {
+     "type": "movie",
+     "id": "pokemon-pokemon-arceus-and-the-jewel-of-life-2009",
+     "tvmazeId": null,
+     "title": "Pokémon: Arceus and the Jewel of Life",
+     "year": 2009,
+     "level": "optional",
+     "storyOrder": 13,
+     "releaseOrder": 13
+    },
+    {
+     "type": "movie",
+     "id": "pokemon-pokemon-zoroark-master-of-illusions-2010",
+     "tvmazeId": null,
+     "title": "Pokémon: Zoroark, Master of Illusions",
+     "year": 2010,
+     "level": "optional",
+     "storyOrder": 14,
+     "releaseOrder": 14
+    },
+    {
+     "type": "movie",
+     "id": "pokemon-pokemon-the-movie-black-victini-and-reshiram-2011",
+     "tvmazeId": null,
+     "title": "Pokémon the Movie: Black - Victini and Reshiram",
+     "year": 2011,
+     "level": "optional",
+     "storyOrder": 15,
+     "releaseOrder": 15
+    },
+    {
+     "type": "movie",
+     "id": "pokemon-pokemon-the-movie-white-victini-and-zekrom-2011",
+     "tvmazeId": null,
+     "title": "Pokémon the Movie: White - Victini and Zekrom",
+     "year": 2011,
+     "level": "optional",
+     "storyOrder": 16,
+     "releaseOrder": 16
+    },
+    {
+     "type": "movie",
+     "id": "pokemon-pokemon-the-movie-kyurem-vs-the-sword-of-justice-2012",
+     "tvmazeId": null,
+     "title": "Pokémon the Movie: Kyurem vs. the Sword of Justice",
+     "year": 2012,
+     "level": "optional",
+     "storyOrder": 17,
+     "releaseOrder": 17
+    },
+    {
+     "type": "movie",
+     "id": "pokemon-pokemon-the-movie-genesect-and-the-legend-awakened-2013",
+     "tvmazeId": null,
+     "title": "Pokémon the Movie: Genesect and the Legend Awakened",
+     "year": 2013,
+     "level": "optional",
+     "storyOrder": 18,
+     "releaseOrder": 18
+    },
+    {
+     "type": "movie",
+     "id": "pokemon-pokemon-the-movie-diancie-and-the-cocoon-of-destruction-2014",
+     "tvmazeId": null,
+     "title": "Pokémon the Movie: Diancie and the Cocoon of Destruction",
+     "year": 2014,
+     "level": "optional",
+     "storyOrder": 19,
+     "releaseOrder": 19
+    },
+    {
+     "type": "movie",
+     "id": "pokemon-pokemon-the-movie-hoopa-and-the-clash-of-ages-2015",
+     "tvmazeId": null,
+     "title": "Pokémon the Movie: Hoopa and the Clash of Ages",
+     "year": 2015,
+     "level": "optional",
+     "storyOrder": 20,
+     "releaseOrder": 20
+    },
+    {
+     "type": "movie",
+     "id": "pokemon-pokemon-the-movie-volcanion-and-the-mechanical-marvel-2016",
+     "tvmazeId": null,
+     "title": "Pokémon the Movie: Volcanion and the Mechanical Marvel",
+     "year": 2016,
+     "level": "optional",
+     "storyOrder": 21,
+     "releaseOrder": 21
+    },
+    {
+     "type": "movie",
+     "id": "pokemon-pokemon-the-movie-i-choose-you-2017",
+     "tvmazeId": null,
+     "title": "Pokémon the Movie: I Choose You!",
+     "year": 2017,
+     "level": "optional",
+     "storyOrder": 22,
+     "releaseOrder": 22
+    },
+    {
+     "type": "movie",
+     "id": "pokemon-pokemon-the-movie-the-power-of-us-2018",
+     "tvmazeId": null,
+     "title": "Pokémon the Movie: The Power of Us",
+     "year": 2018,
+     "level": "optional",
+     "storyOrder": 23,
+     "releaseOrder": 23
+    },
+    {
+     "type": "movie",
+     "id": "pokemon-pokemon-mewtwo-strikes-back-evolution-2019",
+     "tvmazeId": null,
+     "title": "Pokémon: Mewtwo Strikes Back - Evolution",
+     "year": 2019,
+     "level": "optional",
+     "storyOrder": 24,
+     "releaseOrder": 24
+    },
+    {
+     "type": "movie",
+     "id": "pokemon-pokemon-the-movie-secrets-of-the-jungle-2020",
+     "tvmazeId": null,
+     "title": "Pokémon the Movie: Secrets of the Jungle",
+     "year": 2020,
+     "level": "optional",
+     "storyOrder": 25,
+     "releaseOrder": 25
+    },
+    {
+     "tvmazeId": 92823,
+     "title": "Pokémon Horizons",
+     "year": 2023,
+     "storyOrder": 26,
+     "level": "recommended",
+     "releaseOrder": 26
+    }
+   ]
+  },
+  {
+   "id": "yu-gi-oh",
+   "name": "Yu-Gi-Oh!",
+   "description": "Des duels de cartes.",
+   "notes": [
+    "Un film situé au milieu d'une série est placé juste après elle."
+   ],
+   "shows": [
+    {
+     "tvmazeId": 4099,
+     "title": "Yu-Gi-Oh! Duel Monsters",
+     "year": 2000,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "type": "movie",
+     "id": "yu-gi-oh-yu-gi-oh-the-movie-pyramid-of-light-2004",
+     "tvmazeId": null,
+     "title": "Yu-Gi-Oh! The Movie: Pyramid of Light",
+     "year": 2004,
+     "level": "optional",
+     "storyOrder": 2,
+     "releaseOrder": 3
+    },
+    {
+     "type": "movie",
+     "id": "yu-gi-oh-yu-gi-oh-the-dark-side-of-dimensions-2016",
+     "tvmazeId": null,
+     "title": "Yu-Gi-Oh! The Dark Side of Dimensions",
+     "year": 2016,
+     "level": "optional",
+     "storyOrder": 3,
+     "releaseOrder": 8
+    },
+    {
+     "tvmazeId": 4100,
+     "title": "Yu-Gi-Oh! GX",
+     "year": 2004,
+     "storyOrder": 4,
+     "level": "recommended",
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 15172,
+     "title": "Yu-Gi-Oh! 5D's",
+     "year": 2008,
+     "storyOrder": 5,
+     "level": "recommended",
+     "releaseOrder": 4
+    },
+    {
+     "type": "movie",
+     "id": "yu-gi-oh-yu-gi-oh-bonds-beyond-time-2010",
+     "tvmazeId": null,
+     "title": "Yu-Gi-Oh! Bonds Beyond Time",
+     "year": 2010,
+     "level": "optional",
+     "storyOrder": 6,
+     "releaseOrder": 5
+    },
+    {
+     "tvmazeId": 19500,
+     "title": "Yu-Gi-Oh! Zexal",
+     "year": 2011,
+     "storyOrder": 7,
+     "level": "optional",
+     "releaseOrder": 6
+    },
+    {
+     "tvmazeId": 5882,
+     "title": "Yu-Gi-Oh! Arc-V",
+     "year": 2014,
+     "storyOrder": 8,
+     "level": "optional",
+     "releaseOrder": 7
+    },
+    {
+     "tvmazeId": 26037,
+     "title": "Yu-Gi-Oh! VRAINS",
+     "year": 2017,
+     "storyOrder": 9,
+     "level": "optional",
+     "releaseOrder": 9
+    }
+   ]
+  },
+  {
+   "id": "digimon-adventure",
+   "name": "Digimon Adventure",
+   "description": "Les enfants élus et leurs Digimon.",
+   "notes": [
+    "Un film situé au milieu d'une série est placé juste après elle."
+   ],
+   "shows": [
+    {
+     "tvmazeId": 1517,
+     "title": "Digimon Adventure",
+     "year": 1999,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "type": "movie",
+     "id": "digimon-adventure-digimon-adventure-our-war-game-2000",
+     "tvmazeId": null,
+     "title": "Digimon Adventure: Our War Game!",
+     "year": 2000,
+     "level": "optional",
+     "storyOrder": 2,
+     "releaseOrder": 3
+    },
+    {
+     "tvmazeId": null,
+     "title": "Digimon Adventure 02",
+     "year": 2000,
+     "storyOrder": 3,
+     "level": "recommended",
+     "releaseOrder": 2
+    },
+    {
+     "type": "movie",
+     "id": "digimon-adventure-digimon-adventure-tri-chapter-1-reunion-2015",
+     "tvmazeId": null,
+     "title": "Digimon Adventure tri. Chapter 1: Reunion",
+     "year": 2015,
+     "level": "recommended",
+     "storyOrder": 4,
+     "releaseOrder": 4
+    },
+    {
+     "type": "movie",
+     "id": "digimon-adventure-digimon-adventure-tri-chapter-2-determination-2016",
+     "tvmazeId": null,
+     "title": "Digimon Adventure tri. Chapter 2: Determination",
+     "year": 2016,
+     "level": "recommended",
+     "storyOrder": 5,
+     "releaseOrder": 5
+    },
+    {
+     "type": "movie",
+     "id": "digimon-adventure-digimon-adventure-tri-chapter-3-confession-2016",
+     "tvmazeId": null,
+     "title": "Digimon Adventure tri. Chapter 3: Confession",
+     "year": 2016,
+     "level": "recommended",
+     "storyOrder": 6,
+     "releaseOrder": 6
+    },
+    {
+     "type": "movie",
+     "id": "digimon-adventure-digimon-adventure-tri-chapter-4-loss-2017",
+     "tvmazeId": null,
+     "title": "Digimon Adventure tri. Chapter 4: Loss",
+     "year": 2017,
+     "level": "recommended",
+     "storyOrder": 7,
+     "releaseOrder": 7
+    },
+    {
+     "type": "movie",
+     "id": "digimon-adventure-digimon-adventure-tri-chapter-5-coexistence-2017",
+     "tvmazeId": null,
+     "title": "Digimon Adventure tri. Chapter 5: Coexistence",
+     "year": 2017,
+     "level": "recommended",
+     "storyOrder": 8,
+     "releaseOrder": 8
+    },
+    {
+     "type": "movie",
+     "id": "digimon-adventure-digimon-adventure-tri-chapter-6-future-2018",
+     "tvmazeId": null,
+     "title": "Digimon Adventure tri. Chapter 6: Future",
+     "year": 2018,
+     "level": "recommended",
+     "storyOrder": 9,
+     "releaseOrder": 9
+    },
+    {
+     "type": "movie",
+     "id": "digimon-adventure-digimon-adventure-last-evolution-kizuna-2020",
+     "tvmazeId": null,
+     "title": "Digimon Adventure: Last Evolution Kizuna",
+     "year": 2020,
+     "level": "recommended",
+     "storyOrder": 10,
+     "releaseOrder": 11
+    },
+    {
+     "type": "movie",
+     "id": "digimon-adventure-digimon-adventure-02-the-beginning-2023",
+     "tvmazeId": null,
+     "title": "Digimon Adventure 02: The Beginning",
+     "year": 2023,
+     "level": "recommended",
+     "storyOrder": 11,
+     "releaseOrder": 12
+    },
+    {
+     "tvmazeId": 46518,
+     "title": "Digimon Adventure:",
+     "year": 2020,
+     "storyOrder": 12,
+     "level": "optional",
+     "releaseOrder": 10
+    }
+   ]
+  },
+  {
+   "id": "adventure-time",
+   "name": "Adventure Time",
+   "description": "Finn et Jake au pays de Ooo.",
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 290,
+     "title": "Adventure Time",
+     "year": 2010,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 46849,
+     "title": "Adventure Time: Distant Lands",
+     "year": 2020,
+     "storyOrder": 2,
+     "level": "recommended",
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 56904,
+     "title": "Adventure Time: Fionna and Cake",
+     "year": 2023,
+     "storyOrder": 3,
+     "level": "recommended",
+     "releaseOrder": 3
+    }
+   ]
+  },
+  {
+   "id": "family-guy",
+   "name": "Family Guy",
+   "description": "La famille Griffin et son voisin Cleveland.",
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 84,
+     "title": "Family Guy",
+     "year": 1999,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 774,
+     "title": "The Cleveland Show",
+     "year": 2009,
+     "storyOrder": 2,
+     "level": "optional",
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "rick-et-morty",
+   "name": "Rick et Morty",
+   "description": "Aventures entre les dimensions.",
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 216,
+     "title": "Rick and Morty",
+     "year": 2013,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 62220,
+     "title": "Rick and Morty: The Anime",
+     "year": 2024,
+     "storyOrder": 2,
+     "level": "optional",
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "steven-universe",
+   "name": "Steven Universe",
+   "description": "Steven et les Gemmes.",
+   "notes": [
+    "Un film situé au milieu d'une série est placé juste après elle."
+   ],
+   "shows": [
+    {
+     "tvmazeId": 1615,
+     "title": "Steven Universe",
+     "year": 2013,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "type": "movie",
+     "id": "steven-universe-steven-universe-the-movie-2019",
+     "tvmazeId": null,
+     "title": "Steven Universe: The Movie",
+     "year": 2019,
+     "level": "essential",
+     "storyOrder": 2,
+     "releaseOrder": 3
+    },
+    {
+     "tvmazeId": 45148,
+     "title": "Steven Universe Future",
+     "year": 2019,
+     "storyOrder": 3,
+     "level": "recommended",
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "bob-l-eponge",
+   "name": "Bob l'éponge",
+   "description": "La vie à Bikini Bottom.",
+   "notes": [
+    "Un film situé au milieu d'une série est placé juste après elle."
+   ],
+   "shows": [
+    {
+     "tvmazeId": 42437,
+     "title": "Kamp Koral: SpongeBob's Under Years",
+     "year": 2021,
+     "storyOrder": 1,
+     "level": "optional",
+     "releaseOrder": 5
+    },
+    {
+     "tvmazeId": 713,
+     "title": "SpongeBob SquarePants",
+     "year": 1999,
+     "storyOrder": 2,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "type": "movie",
+     "id": "bob-l-eponge-the-spongebob-squarepants-movie-2004",
+     "tvmazeId": null,
+     "title": "The SpongeBob SquarePants Movie",
+     "year": 2004,
+     "level": "recommended",
+     "storyOrder": 3,
+     "releaseOrder": 2
+    },
+    {
+     "type": "movie",
+     "id": "bob-l-eponge-the-spongebob-movie-sponge-out-of-water-2015",
+     "tvmazeId": null,
+     "title": "The SpongeBob Movie: Sponge Out of Water",
+     "year": 2015,
+     "level": "recommended",
+     "storyOrder": 4,
+     "releaseOrder": 3
+    },
+    {
+     "type": "movie",
+     "id": "bob-l-eponge-the-spongebob-movie-sponge-on-the-run-2020",
+     "tvmazeId": null,
+     "title": "The SpongeBob Movie: Sponge on the Run",
+     "year": 2020,
+     "level": "recommended",
+     "storyOrder": 5,
+     "releaseOrder": 4
+    },
+    {
+     "type": "movie",
+     "id": "bob-l-eponge-saving-bikini-bottom-the-sandy-cheeks-movie-2024",
+     "tvmazeId": null,
+     "title": "Saving Bikini Bottom: The Sandy Cheeks Movie",
+     "year": 2024,
+     "level": "optional",
+     "storyOrder": 6,
+     "releaseOrder": 7
+    },
+    {
+     "type": "movie",
+     "id": "bob-l-eponge-plankton-the-movie-2025",
+     "tvmazeId": null,
+     "title": "Plankton: The Movie",
+     "year": 2025,
+     "level": "optional",
+     "storyOrder": 7,
+     "releaseOrder": 8
+    },
+    {
+     "type": "movie",
+     "id": "bob-l-eponge-the-spongebob-movie-search-for-squarepants-2025",
+     "tvmazeId": null,
+     "title": "The SpongeBob Movie: Search for SquarePants",
+     "year": 2025,
+     "level": "recommended",
+     "storyOrder": 8,
+     "releaseOrder": 9
+    },
+    {
+     "tvmazeId": 53905,
+     "title": "The Patrick Star Show",
+     "year": 2021,
+     "storyOrder": 9,
+     "level": "optional",
+     "releaseOrder": 6
+    }
+   ]
+  },
+  {
+   "id": "icarly-et-victorious",
+   "name": "iCarly et Victorious",
+   "description": "Les comédies Nickelodeon qui se croisent.",
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 808,
+     "title": "iCarly",
+     "year": 2007,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 2189,
+     "title": "Victorious",
+     "year": 2010,
+     "storyOrder": 2,
+     "level": "recommended",
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 4250,
+     "title": "Sam & Cat",
+     "year": 2013,
+     "storyOrder": 3,
+     "level": "optional",
+     "releaseOrder": 3
+    },
+    {
+     "tvmazeId": 52330,
+     "title": "iCarly",
+     "year": 2021,
+     "storyOrder": 4,
+     "level": "optional",
+     "releaseOrder": 4
+    }
+   ]
+  },
+  {
+   "id": "les-sorciers-de-waverly-place",
+   "name": "Les Sorciers de Waverly Place",
+   "description": "Une famille de magiciens.",
+   "notes": [
+    "Un film situé au milieu d'une série est placé juste après elle."
+   ],
+   "shows": [
+    {
+     "tvmazeId": 807,
+     "title": "Wizards of Waverly Place",
+     "year": 2007,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "type": "movie",
+     "id": "les-sorciers-de-waverly-place-wizards-of-waverly-place-the-movie-2009",
+     "tvmazeId": null,
+     "title": "Wizards of Waverly Place: The Movie",
+     "year": 2009,
+     "level": "recommended",
+     "storyOrder": 2,
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 77036,
+     "title": "Wizards Beyond Waverly Place",
+     "year": 2024,
+     "storyOrder": 3,
+     "level": "recommended",
+     "releaseOrder": 3
+    }
+   ]
+  },
+  {
+   "id": "riverdale",
+   "name": "Riverdale",
+   "description": "Les héros des Archie Comics.",
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 5262,
+     "title": "Riverdale",
+     "year": 2017,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 32649,
+     "title": "Chilling Adventures of Sabrina",
+     "year": 2018,
+     "storyOrder": 2,
+     "level": "recommended",
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 40541,
+     "title": "Katy Keene",
+     "year": 2020,
+     "storyOrder": 3,
+     "level": "optional",
+     "releaseOrder": 3
+    }
+   ]
+  },
+  {
+   "id": "supernatural",
+   "name": "Supernatural",
+   "description": "La chasse aux créatures en famille.",
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 56093,
+     "title": "The Winchesters",
+     "year": 2022,
+     "storyOrder": 1,
+     "level": "optional",
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 19,
+     "title": "Supernatural",
+     "year": 2005,
+     "storyOrder": 2,
+     "level": "essential",
+     "releaseOrder": 1
+    }
+   ]
+  },
+  {
+   "id": "hercule-et-xena",
+   "name": "Hercule et Xena",
+   "description": "Mythologie et aventures.",
+   "notes": [
+    "Un film situé au milieu d'une série est placé juste après elle."
+   ],
+   "shows": [
+    {
+     "tvmazeId": 2110,
+     "title": "Young Hercules",
+     "year": 1998,
+     "storyOrder": 1,
+     "level": "optional",
+     "releaseOrder": 8
+    },
+    {
+     "type": "movie",
+     "id": "hercule-et-xena-hercules-and-the-amazon-women-1994",
+     "tvmazeId": null,
+     "title": "Hercules and the Amazon Women",
+     "year": 1994,
+     "level": "optional",
+     "storyOrder": 2,
+     "releaseOrder": 1
+    },
+    {
+     "type": "movie",
+     "id": "hercule-et-xena-hercules-and-the-lost-kingdom-1994",
+     "tvmazeId": null,
+     "title": "Hercules and the Lost Kingdom",
+     "year": 1994,
+     "level": "optional",
+     "storyOrder": 3,
+     "releaseOrder": 2
+    },
+    {
+     "type": "movie",
+     "id": "hercule-et-xena-hercules-and-the-circle-of-fire-1994",
+     "tvmazeId": null,
+     "title": "Hercules and the Circle of Fire",
+     "year": 1994,
+     "level": "optional",
+     "storyOrder": 4,
+     "releaseOrder": 3
+    },
+    {
+     "type": "movie",
+     "id": "hercule-et-xena-hercules-in-the-underworld-1994",
+     "tvmazeId": null,
+     "title": "Hercules in the Underworld",
+     "year": 1994,
+     "level": "optional",
+     "storyOrder": 5,
+     "releaseOrder": 4
+    },
+    {
+     "type": "movie",
+     "id": "hercule-et-xena-hercules-in-the-maze-of-the-minotaur-1994",
+     "tvmazeId": null,
+     "title": "Hercules in the Maze of the Minotaur",
+     "year": 1994,
+     "level": "optional",
+     "storyOrder": 6,
+     "releaseOrder": 5
+    },
+    {
+     "tvmazeId": 905,
+     "title": "Hercules: The Legendary Journeys",
+     "year": 1995,
+     "storyOrder": 7,
+     "level": "recommended",
+     "releaseOrder": 6
+    },
+    {
+     "tvmazeId": 437,
+     "title": "Xena: Warrior Princess",
+     "year": 1995,
+     "storyOrder": 8,
+     "level": "essential",
+     "releaseOrder": 7
+    }
+   ]
+  },
+  {
+   "id": "inspecteur-morse",
+   "name": "Inspecteur Morse",
+   "description": "Des enquêtes à Oxford.",
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 1268,
+     "title": "Endeavour",
+     "year": 2012,
+     "storyOrder": 1,
+     "level": "recommended",
+     "releaseOrder": 3
+    },
+    {
+     "tvmazeId": 3276,
+     "title": "Inspector Morse",
+     "year": 1987,
+     "storyOrder": 2,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 3249,
+     "title": "Lewis",
+     "year": 2006,
+     "storyOrder": 3,
+     "level": "recommended",
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "meurtres-au-paradis",
+   "name": "Meurtres au paradis",
+   "description": "Des enquêtes au soleil et sur la côte.",
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 1437,
+     "title": "Death in Paradise",
+     "year": 2011,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 62816,
+     "title": "Beyond Paradise",
+     "year": 2023,
+     "storyOrder": 2,
+     "level": "recommended",
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 72575,
+     "title": "Return to Paradise",
+     "year": 2024,
+     "storyOrder": 3,
+     "level": "optional",
+     "releaseOrder": 3
+    }
+   ]
+  },
+  {
+   "id": "gomorra",
+   "name": "Gomorra",
+   "description": "La Camorra à Naples.",
+   "notes": [
+    "Un film situé au milieu d'une série est placé juste après elle."
+   ],
+   "shows": [
+    {
+     "tvmazeId": 89756,
+     "title": "Gomorrah: The Origins",
+     "year": 2026,
+     "storyOrder": 1,
+     "level": "recommended",
+     "releaseOrder": 3
+    },
+    {
+     "tvmazeId": 2228,
+     "title": "Gomorrah",
+     "year": 2014,
+     "storyOrder": 2,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "type": "movie",
+     "id": "gomorra-the-immortal-2019",
+     "tvmazeId": null,
+     "title": "The Immortal",
+     "year": 2019,
+     "level": "recommended",
+     "storyOrder": 3,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "narcos",
+   "name": "Narcos",
+   "description": "Les cartels de la drogue.",
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 2705,
+     "title": "Narcos",
+     "year": 2015,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 37787,
+     "title": "Narcos: Mexico",
+     "year": 2018,
+     "storyOrder": 2,
+     "level": "recommended",
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "american-horror-story",
+   "name": "American Horror Story",
+   "description": "Anthologies d'horreur.",
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 30,
+     "title": "American Horror Story",
+     "year": 2011,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 48000,
+     "title": "American Horror Stories",
+     "year": 2021,
+     "storyOrder": 2,
+     "level": "optional",
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "anne-rice",
+   "name": "Anne Rice",
+   "description": "Vampires, sorcières et société secrète.",
+   "notes": [
+    "Le film de 1994 appartient à une autre continuité : non inclus."
+   ],
+   "shows": [
+    {
+     "tvmazeId": 56150,
+     "title": "Interview with the Vampire",
+     "year": 2022,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 59249,
+     "title": "Mayfair Witches",
+     "year": 2023,
+     "storyOrder": 2,
+     "level": "recommended",
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 74523,
+     "title": "Talamasca: The Secret Order",
+     "year": 2025,
+     "storyOrder": 3,
+     "level": "optional",
+     "releaseOrder": 3
+    }
+   ]
+  },
+  {
+   "id": "the-rookie",
+   "name": "The Rookie",
+   "description": "La police de Los Angeles et le FBI.",
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 32938,
+     "title": "The Rookie",
+     "year": 2018,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 62068,
+     "title": "The Rookie: Feds",
+     "year": 2022,
+     "storyOrder": 2,
+     "level": "optional",
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "hawaii-5-0",
+   "name": "Hawaii 5-0",
+   "description": "Des héros qui se croisent entre Hawaï et Los Angeles.",
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 24,
+     "title": "Hawaii Five-0",
+     "year": 2010,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 5511,
+     "title": "MacGyver",
+     "year": 2016,
+     "storyOrder": 2,
+     "level": "optional",
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 32819,
+     "title": "Magnum P.I.",
+     "year": 2018,
+     "storyOrder": 3,
+     "level": "recommended",
+     "releaseOrder": 3
+    }
+   ]
+  },
+  {
+   "id": "bones",
+   "name": "Bones",
+   "description": "Anthropologie judiciaire et objets perdus.",
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 65,
+     "title": "Bones",
+     "year": 2005,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 866,
+     "title": "The Finder",
+     "year": 2012,
+     "storyOrder": 2,
+     "level": "optional",
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "suits",
+   "name": "Suits",
+   "description": "Avocats d'affaires.",
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 172,
+     "title": "Suits",
+     "year": 2011,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 36754,
+     "title": "Pearson",
+     "year": 2019,
+     "storyOrder": 2,
+     "level": "optional",
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 74414,
+     "title": "Suits LA",
+     "year": 2025,
+     "storyOrder": 3,
+     "level": "optional",
+     "releaseOrder": 3
+    }
+   ]
+  },
+  {
+   "id": "the-practice",
+   "name": "The Practice",
+   "description": "Les avocats de Boston.",
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 907,
+     "title": "The Practice",
+     "year": 1997,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 598,
+     "title": "Boston Legal",
+     "year": 2004,
+     "storyOrder": 2,
+     "level": "recommended",
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "sauves-par-le-gong",
+   "name": "Sauvés par le gong",
+   "description": "Le lycée de Bayside et la suite.",
+   "notes": [
+    "Un film situé au milieu d'une série est placé juste après elle."
+   ],
+   "shows": [
+    {
+     "tvmazeId": 1252,
+     "title": "Saved by the Bell",
+     "year": 1989,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "type": "movie",
+     "id": "sauves-par-le-gong-saved-by-the-bell-hawaiian-style-1992",
+     "tvmazeId": null,
+     "title": "Saved by the Bell: Hawaiian Style",
+     "year": 1992,
+     "level": "optional",
+     "storyOrder": 2,
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 4452,
+     "title": "Saved by the Bell: The College Years",
+     "year": 1993,
+     "storyOrder": 3,
+     "level": "recommended",
+     "releaseOrder": 3
+    },
+    {
+     "type": "movie",
+     "id": "sauves-par-le-gong-saved-by-the-bell-wedding-in-las-vegas-1994",
+     "tvmazeId": null,
+     "title": "Saved by the Bell: Wedding in Las Vegas",
+     "year": 1994,
+     "level": "optional",
+     "storyOrder": 4,
+     "releaseOrder": 5
+    },
+    {
+     "tvmazeId": 4453,
+     "title": "Saved by the Bell: The New Class",
+     "year": 1993,
+     "storyOrder": 5,
+     "level": "optional",
+     "releaseOrder": 4
+    },
+    {
+     "tvmazeId": 43879,
+     "title": "Saved by the Bell",
+     "year": 2020,
+     "storyOrder": 6,
+     "level": "optional",
+     "releaseOrder": 6
+    }
+   ]
+  },
+  {
+   "id": "jurassic-world-anime",
+   "name": "Jurassic World animé",
+   "description": "Des adolescents parmi les dinosaures.",
+   "notes": [
+    "Univers animé : les films en prises de vues réelles ne sont pas inclus."
+   ],
+   "shows": [
+    {
+     "tvmazeId": 42435,
+     "title": "Jurassic World: Camp Cretaceous",
+     "year": 2020,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 74883,
+     "title": "Jurassic World: Chaos Theory",
+     "year": 2024,
+     "storyOrder": 2,
+     "level": "recommended",
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "castlevania",
+   "name": "Castlevania",
+   "description": "Chasseurs de vampires.",
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 25242,
+     "title": "Castlevania",
+     "year": 2017,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 62483,
+     "title": "Castlevania: Nocturne",
+     "year": 2023,
+     "storyOrder": 2,
+     "level": "recommended",
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "la-servante-ecarlate",
+   "name": "La Servante écarlate",
+   "description": "La république de Gilead.",
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 16579,
+     "title": "The Handmaid's Tale",
+     "year": 2017,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 45531,
+     "title": "The Testaments",
+     "year": 2026,
+     "storyOrder": 2,
+     "level": "recommended",
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "for-all-mankind",
+   "name": "For All Mankind",
+   "description": "Une course à l'espace réinventée.",
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 76191,
+     "title": "Star City",
+     "year": 2026,
+     "storyOrder": 1,
+     "level": "recommended",
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 41414,
+     "title": "For All Mankind",
+     "year": 2019,
+     "storyOrder": 2,
+     "level": "essential",
+     "releaseOrder": 1
+    }
+   ]
+  },
+  {
+   "id": "the-l-word",
+   "name": "The L Word",
+   "description": "Amitiés et amours à Los Angeles.",
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 823,
+     "title": "The L Word",
+     "year": 2004,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 42287,
+     "title": "The L Word: Generation Q",
+     "year": 2019,
+     "storyOrder": 2,
+     "level": "recommended",
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "24",
+   "name": "24",
+   "description": "Les journées sans répit de la cellule antiterroriste.",
+   "notes": [
+    "Un film situé au milieu d'une série est placé juste après elle."
+   ],
+   "shows": [
+    {
+     "tvmazeId": 167,
+     "title": "24",
+     "year": 2001,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "type": "movie",
+     "id": "24-24-redemption-2008",
+     "tvmazeId": null,
+     "title": "24: Redemption",
+     "year": 2008,
+     "level": "recommended",
+     "storyOrder": 2,
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 11786,
+     "title": "24: Legacy",
+     "year": 2017,
+     "storyOrder": 3,
+     "level": "optional",
+     "releaseOrder": 3
+    }
+   ]
+  },
+  {
+   "id": "heroes",
+   "name": "Heroes",
+   "description": "Des gens ordinaires aux pouvoirs extraordinaires.",
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 134,
+     "title": "Heroes",
+     "year": 2006,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 1415,
+     "title": "Heroes Reborn",
+     "year": 2015,
+     "storyOrder": 2,
+     "level": "optional",
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "x-files",
+   "name": "X-Files",
+   "description": "Enquêtes sur l'inexpliqué.",
+   "notes": [
+    "Un film situé au milieu d'une série est placé juste après elle."
+   ],
+   "shows": [
+    {
+     "tvmazeId": 430,
+     "title": "The X-Files",
+     "year": 1993,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "type": "movie",
+     "id": "x-files-the-x-files-fight-the-future-1998",
+     "tvmazeId": null,
+     "title": "The X-Files: Fight the Future",
+     "year": 1998,
+     "level": "essential",
+     "storyOrder": 2,
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 1303,
+     "title": "The Lone Gunmen",
+     "year": 2001,
+     "storyOrder": 3,
+     "level": "optional",
+     "releaseOrder": 3
+    },
+    {
+     "type": "movie",
+     "id": "x-files-the-x-files-i-want-to-believe-2008",
+     "tvmazeId": null,
+     "title": "The X-Files: I Want to Believe",
+     "year": 2008,
+     "level": "recommended",
+     "storyOrder": 4,
+     "releaseOrder": 4
+    }
+   ]
+  },
+  {
+   "id": "code-quantum",
+   "name": "Code Quantum",
+   "description": "Des sauts dans le temps.",
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 717,
+     "title": "Quantum Leap",
+     "year": 1989,
+     "storyOrder": 1,
+     "level": "essential",
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 59958,
+     "title": "Quantum Leap",
+     "year": 2022,
+     "storyOrder": 2,
+     "level": "recommended",
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "harry-potter",
+   "name": "Harry Potter",
+   "description": "Un jeune sorcier découvre Poudlard et le monde de la magie.",
+   "notes": [
+    "Les Animaux fantastiques se passent des décennies avant Harry Potter.",
+    "La série HBO réadapte les livres : elle ne fait pas suite aux films, elle est placée à la fin.",
+    "Dates de sortie américaines."
+   ],
+   "shows": [
+    {
+     "type": "movie",
+     "tvmazeId": null,
+     "title": "Harry Potter and the Philosopher's Stone",
+     "releaseOrder": 1,
+     "storyOrder": 4,
+     "level": "essential",
+     "description": "Harry découvre qu'il est sorcier et entre à Poudlard.",
+     "year": 2001,
+     "id": "harry-potter-harry-potter-and-the-philosopher-s-stone-2001"
+    },
+    {
+     "type": "movie",
+     "tvmazeId": null,
+     "title": "Harry Potter and the Chamber of Secrets",
+     "releaseOrder": 2,
+     "storyOrder": 5,
+     "level": "essential",
+     "description": "Deuxième année : une menace rôde dans l'école.",
+     "year": 2002,
+     "id": "harry-potter-harry-potter-and-the-chamber-of-secrets-2002"
+    },
+    {
+     "type": "movie",
+     "tvmazeId": null,
+     "title": "Harry Potter and the Prisoner of Azkaban",
+     "releaseOrder": 3,
+     "storyOrder": 6,
+     "level": "essential",
+     "description": "Un prisonnier en fuite inquiète tout le monde des sorciers.",
+     "year": 2004,
+     "id": "harry-potter-harry-potter-and-the-prisoner-of-azkaban-2004"
+    },
+    {
+     "type": "movie",
+     "tvmazeId": null,
+     "title": "Harry Potter and the Goblet of Fire",
+     "releaseOrder": 4,
+     "storyOrder": 7,
+     "level": "essential",
+     "description": "Un tournoi dangereux entre écoles de magie.",
+     "year": 2005,
+     "id": "harry-potter-harry-potter-and-the-goblet-of-fire-2005"
+    },
+    {
+     "type": "movie",
+     "tvmazeId": null,
+     "title": "Harry Potter and the Order of the Phoenix",
+     "releaseOrder": 5,
+     "storyOrder": 8,
+     "level": "essential",
+     "description": "Harry et ses amis s'organisent face au danger.",
+     "year": 2007,
+     "id": "harry-potter-harry-potter-and-the-order-of-the-phoenix-2007"
+    },
+    {
+     "type": "movie",
+     "tvmazeId": null,
+     "title": "Harry Potter and the Half-Blood Prince",
+     "releaseOrder": 6,
+     "storyOrder": 9,
+     "level": "essential",
+     "description": "Le passé de l'ennemi de Harry se dévoile.",
+     "year": 2009,
+     "id": "harry-potter-harry-potter-and-the-half-blood-prince-2009"
+    },
+    {
+     "type": "movie",
+     "tvmazeId": null,
+     "title": "Harry Potter and the Deathly Hallows: Part 1",
+     "releaseOrder": 7,
+     "storyOrder": 10,
+     "level": "essential",
+     "description": "Harry, Ron et Hermione partent loin de Poudlard.",
+     "year": 2010,
+     "id": "harry-potter-harry-potter-and-the-deathly-hallows-part-1-2010"
+    },
+    {
+     "type": "movie",
+     "tvmazeId": null,
+     "title": "Harry Potter and the Deathly Hallows: Part 2",
+     "releaseOrder": 8,
+     "storyOrder": 11,
+     "level": "essential",
+     "description": "La conclusion de l'histoire.",
+     "year": 2011,
+     "id": "harry-potter-harry-potter-and-the-deathly-hallows-part-2-2011"
+    },
+    {
+     "type": "movie",
+     "tvmazeId": null,
+     "title": "Fantastic Beasts and Where to Find Them",
+     "releaseOrder": 9,
+     "storyOrder": 1,
+     "level": "optional",
+     "description": "Des créatures magiques s'échappent à New York, bien avant Harry.",
+     "year": 2016,
+     "id": "harry-potter-fantastic-beasts-and-where-to-find-them-2016"
+    },
+    {
+     "type": "movie",
+     "tvmazeId": null,
+     "title": "Fantastic Beasts: The Crimes of Grindelwald",
+     "releaseOrder": 10,
+     "storyOrder": 2,
+     "level": "optional",
+     "description": "La traque d'un mage noir mène à Paris.",
+     "year": 2018,
+     "id": "harry-potter-fantastic-beasts-the-crimes-of-grindelwald-2018"
+    },
+    {
+     "type": "movie",
+     "tvmazeId": null,
+     "title": "Fantastic Beasts: The Secrets of Dumbledore",
+     "releaseOrder": 11,
+     "storyOrder": 3,
+     "level": "optional",
+     "description": "Dumbledore réunit une équipe contre Grindelwald.",
+     "year": 2022,
+     "id": "harry-potter-fantastic-beasts-the-secrets-of-dumbledore-2022"
+    },
+    {
+     "type": "show",
+     "tvmazeId": 68803,
+     "title": "Harry Potter",
+     "releaseOrder": 12,
+     "storyOrder": 12,
+     "level": "recommended",
+     "description": "La série HBO : une saison par livre, à partir de L'École des sorciers.",
+     "year": 2026
+    }
+   ]
+  }
+ ],
+ "franchises": [
+  {
+   "id": "mcu",
+   "name": "Marvel Cinematic Universe",
+   "description": {
+    "fr": "Les univers qui partagent le monde des films Marvel. Chacun garde son ordre et sa progression.",
+    "en": "The universes that share the world of the Marvel films. Each keeps its own order and progress.",
+    "es": "Los universos que comparten el mundo de las películas de Marvel. Cada uno conserva su orden y su progreso."
+   },
+   "members": [
+    {
+     "universe": "marvel-studios"
+    },
+    {
+     "universe": "marvel-defenders"
+    },
+    {
+     "universe": "agents-of-s-h-i-e-l-d",
+     "note": {
+      "fr": "Lien discuté : ces séries s'appuient sur les films, sans confirmation claire de Marvel Studios.",
+      "en": "Debated link: these shows build on the films, without clear confirmation from Marvel Studios.",
+      "es": "Vínculo debatido: estas series se apoyan en las películas, sin una confirmación clara de Marvel Studios."
+     }
+    }
+   ]
+  }
+ ]
+}
