@@ -17,9 +17,12 @@ Baptiste does not review the universes. When in doubt, leave it out.
 3. `python3 tools/discover.py` (about 4 minutes) writes `candidates.json`, which is not committed.
    These are leads, mostly wrong ones. Shows that complete one of our universes come first, then the most popular.
    "same title" means a recent show named like an older one: a possible remake.
+   Also look for what it cannot see (remakes under another title): Wikipedia's list of spin-offs, and a few fan wikis,
+   different ones each week.
 4. Judge every candidate: shows already in a universe or already judged are not in the list.
    Handle shows from the same story together.
 5. Write the accepted ones in `v1/univers.json` and add 1 to `revision`. Set `checkedOn` to today.
+   Then run `python3 tools/posters.py`: it gives each new universe its image, shown in the app before the universe is opened.
 6. Record every other candidate you judged in `data/reviewed.json`, so that it does not come back:
    `"<tvmazeId>": {"title", "decision": "no" or "later", "on": "YYYY-MM-DD", "why"}`.
    `later` comes back after 90 days: use it for a show with no release date, or a link not confirmed yet.
