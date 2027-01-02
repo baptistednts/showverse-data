@@ -6,8 +6,8 @@ Baptiste does not review the universes. When in doubt, leave it out.
 
 ## Steps
 1. Start from an up-to-date `main`, on a new branch.
-2. Refresh the Wikidata links: `python3 tools/wikidata_univers.py v1/univers.json` (writes `data/wikidata.json`).
-   If Wikidata or qlever.dev cannot be reached, keep the existing file, carry on, and say so in the report.
+2. Refresh the Wikidata links: `python3 tools/wikidata_univers.py` (up to 10 minutes, run it in the background; writes `data/wikidata.json`).
+   If Wikidata cannot be reached or keeps refusing, keep the existing file, carry on, and say so in the report.
 3. `python3 tools/discover.py` (about 4 minutes) writes `candidates.json`, which is not committed.
    These are leads, mostly wrong ones. Shows that complete one of our universes come first, then the most popular.
 4. Judge about 40 candidates, from the top. Handle shows from the same story together.
@@ -17,7 +17,7 @@ Baptiste does not review the universes. When in doubt, leave it out.
    `later` comes back after 90 days: use it for a show with no release date, or a link not confirmed yet.
 7. `python3 tools/check.py` must pass. Never weaken a rule to make it pass.
 8. Open a pull request, check its diff once, merge it into `main`. If nothing was accepted, still publish `reviewed.json`.
-9. Report to Baptiste in French, simply: what was added, and anything odd. No list of rejected shows.
+9. Report to Baptiste in English, simply (everything is written in English except the French and Spanish descriptions): what was added, and anything odd. No list of rejected shows.
 
 ## What is a universe
 At least two series that share the same story or characters: sequel, prequel, spin-off, crossover world.
