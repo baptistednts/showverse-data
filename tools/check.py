@@ -1,19 +1,19 @@
 #!/usr/bin/env python3
-"""Refuse un univers.json que l'app lirait mal, ou qui ferait perdre quelque chose à quelqu'un.
+"""Rejects a univers.json the app would misread, or that would make someone lose something.
 
-Usage : python3 tools/check.py [ancien.json]
-Sans argument, compare avec la version publiée (origin/main). Code de sortie 1 = ne pas publier.
+Usage: python3 tools/check.py [old.json]
+Without an argument, compares with the published version (origin/main). Exit code 1 = do not publish.
 """
 import json, re, subprocess, sys
 from pathlib import Path
 
 FILE = Path(__file__).resolve().parent.parent / "v1" / "univers.json"
 LANGUAGES = ("fr", "en", "es")
-MAX_NEW = 30  # au-delà, c'est sans doute une erreur : à publier en plusieurs fois
+MAX_NEW = 30  # more than that is probably a mistake: publish in several batches
 
 
 def published():
-    """La version en ligne, ou None si elle n'existe pas encore."""
+    """The online version, or None if there is none yet."""
     r = subprocess.run(["git", "show", "origin/main:v1/univers.json"], cwd=FILE.parent, capture_output=True)
     return json.loads(r.stdout) if r.returncode == 0 else None
 
@@ -23,55 +23,55 @@ def is_show(s):
 
 
 def check_universe(u, errors):
-    name = u.get("id") or "(sans id)"
+    name = u.get("id") or "(no id)"
     if not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", u.get("id") or ""):
-        errors.append(f"{name} : identifiant absent ou mal écrit")
+        errors.append(f"{name}: id missing or malformed")
     if not u.get("name"):
-        errors.append(f"{name} : nom manquant")
-    for where, text in [("nom", u.get("name")), ("description", u.get("description"))]:
+        errors.append(f"{name}: name missing")
+    for where, text in [("name", u.get("name")), ("description", u.get("description"))]:
         if isinstance(text, dict) and not text.get("fr"):
-            errors.append(f"{name} : {where} sans français")
+            errors.append(f"{name}: {where} has no French text")
     if not u.get("description"):
-        errors.append(f"{name} : description manquante")
+        errors.append(f"{name}: description missing")
     items = u.get("shows") or []
     for field in ("storyOrder", "releaseOrder"):
         orders = [s.get(field) for s in items]
         if not all(type(o) is int for o in orders) or sorted(orders) != list(range(1, len(items) + 1)):
-            errors.append(f"{name} : {field} avec un trou ou un doublon {orders}")
+            errors.append(f"{name}: {field} has a gap or a duplicate {orders}")
     for s in items:
         if not s.get("title"):
-            errors.append(f"{name} : un titre manque")
+            errors.append(f"{name}: a title is missing")
         if s.get("type", "show") not in ("show", "movie"):
-            errors.append(f"{name} : type inconnu {s['type']!r}")
-        # L'app ignore une série sans identifiant : toléré pour les anciens univers, refusé pour les nouveaux.
+            errors.append(f"{name}: unknown type {s['type']!r}")
+        # The app skips a show without an ID: tolerated in old universes, rejected in new ones.
         if is_show(s) and type(s.get("tvmazeId")) not in (int, type(None)):
-            errors.append(f"{name} : {s.get('title')} a un identifiant TVmaze mal écrit")
+            errors.append(f"{name}: {s.get('title')} has a malformed TVmaze ID")
 
 
 def check_new(u, errors):
-    """Règles des univers ajoutés : deux séries au moins, trois langues."""
+    """Rules for added universes: at least two series, three languages."""
     for s in u["shows"]:
         if is_show(s) and not s.get("tvmazeId"):
-            errors.append(f"{u['id']} : {s.get('title')} sans identifiant TVmaze")
+            errors.append(f"{u['id']}: {s.get('title')} has no TVmaze ID")
     if sum(map(is_show, u["shows"])) < 2:
-        errors.append(f"{u['id']} : nouvel univers avec moins de deux séries")
+        errors.append(f"{u['id']}: new universe with fewer than two series")
     if not isinstance(u["description"], dict) or any(not u["description"].get(l) for l in LANGUAGES):
-        errors.append(f"{u['id']} : description à écrire en français, anglais et espagnol")
+        errors.append(f"{u['id']}: description needed in French, English and Spanish")
 
 
-def check(new, old, max_new=MAX_NEW):
+def check(new, old):
     errors = []
     universes = new.get("universes") or []
     for u in universes:
         check_universe(u, errors)
     ids = [u.get("id") for u in universes]
     shows = [s["tvmazeId"] for u in universes for s in u["shows"] if is_show(s) and s.get("tvmazeId")]
-    errors += [f"{i} : identifiant d'univers en double" for i in sorted({i for i in ids if ids.count(i) > 1}, key=str)]
-    errors += [f"série {i} : présente deux fois" for i in sorted({i for i in shows if shows.count(i) > 1}, key=str)]
+    errors += [f"{i}: duplicate universe id" for i in sorted({i for i in ids if ids.count(i) > 1}, key=str)]
+    errors += [f"show {i}: listed twice" for i in sorted({i for i in shows if shows.count(i) > 1}, key=str)]
     for f in new.get("franchises", []):
-        errors += [f"franchise {f['id']} : univers inconnu {m['universe']}" for m in f["members"] if m["universe"] not in ids]
+        errors += [f"franchise {f['id']}: unknown universe {m['universe']}" for m in f["members"] if m["universe"] not in ids]
     if type(new.get("revision")) is not int:
-        errors.append("revision manquante : l'app ne saurait pas que la liste a changé")
+        errors.append("revision missing: the app would not know the list has changed")
     if errors or old is None:
         return errors
 
@@ -79,28 +79,26 @@ def check(new, old, max_new=MAX_NEW):
     added = [u for u in universes if u["id"] not in before]
     for u in added:
         check_new(u, errors)
-    if len(added) > max_new:
-        errors.append(f"{len(added)} univers ajoutés d'un coup (maximum {max_new})")
-    # Les univers suivis et les épisodes cochés sont enregistrés avec ces identifiants sur les iPhone.
-    errors += [f"{i} : univers supprimé, il disparaîtrait chez ceux qui le suivent" for i in before if i not in ids]
+    if len(added) > MAX_NEW:
+        errors.append(f"{len(added)} universes added at once (maximum {MAX_NEW})")
+    # Phones store followed universes and ticked episodes under these ids.
+    errors += [f"{i}: universe removed, it would vanish for people who follow it" for i in before if i not in ids]
     old_shows = {s["tvmazeId"] for u in old["universes"] for s in u["shows"] if is_show(s) and s.get("tvmazeId")}
-    errors += [f"série {i} : supprimée" for i in sorted(old_shows - set(shows))]
+    errors += [f"show {i}: removed" for i in sorted(old_shows - set(shows))]
     same = {k: v for k, v in new.items() if k != "revision"} == {k: v for k, v in old.items() if k != "revision"}
     if not same and new["revision"] <= old.get("revision", 0):
-        errors.append(f"revision doit dépasser {old.get('revision', 0)}")
+        errors.append(f"revision must be higher than {old.get('revision', 0)}")
     return errors
 
 
 def main():
     new = json.loads(FILE.read_text(encoding="utf-8"))
     old = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8")) if len(sys.argv) > 1 else published()
-    # Avant la première publication numérotée, l'ajout des 164 univers est voulu.
-    first = old is not None and "revision" not in old
-    errors = check(new, old, max_new=10**6 if first else MAX_NEW)
+    errors = check(new, old)
     if errors:
         print("\n".join(errors))
-        sys.exit(f"{len(errors)} erreur(s) : ne pas publier.")
-    print(f"Correct : révision {new['revision']}, {len(new['universes'])} univers.")
+        sys.exit(f"{len(errors)} error(s): do not publish.")
+    print(f"OK: revision {new['revision']}, {len(new['universes'])} universes.")
 
 
 if __name__ == "__main__":
