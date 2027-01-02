@@ -83,12 +83,6 @@
   "on": "2027-01-02",
   "why": "no second series from the same story, or outside our rules"
  },
- "23460": {
-  "title": "Marvel's Agents of S.H.I.E.L.D.: Slingshot",
-  "decision": "no",
-  "on": "2027-01-02",
-  "why": "no second series from the same story, or outside our rules"
- },
  "26692": {
   "title": "Battlestar Galactica: The Resistance",
   "decision": "no",
@@ -103,12 +97,6 @@
  },
  "42012": {
   "title": "Helstrom",
-  "decision": "no",
-  "on": "2027-01-02",
-  "why": "no second series from the same story, or outside our rules"
- },
- "54200": {
-  "title": "Better Call Saul Presents: Slippin' Jimmy",
   "decision": "no",
   "on": "2027-01-02",
   "why": "no second series from the same story, or outside our rules"
@@ -148,12 +136,6 @@
   "decision": "later",
   "on": "2027-01-02",
   "why": "no release date yet"
- },
- "870": {
-  "title": "Battlestar Galactica: Blood & Chrome",
-  "decision": "no",
-  "on": "2027-01-02",
-  "why": "no second series from the same story, or outside our rules"
  },
  "3585": {
   "title": "Green Lantern The Animated Series",
@@ -197,12 +179,6 @@
   "on": "2027-01-02",
   "why": "no second series from the same story, or outside our rules"
  },
- "19225": {
-  "title": "Attack on Titan: Smoke Signal of Fight Back",
-  "decision": "no",
-  "on": "2027-01-02",
-  "why": "no second series from the same story, or outside our rules"
- },
  "6090": {
   "title": "Red vs. Blue",
   "decision": "no",
@@ -227,12 +203,6 @@
   "on": "2027-01-02",
   "why": "no second series from the same story, or outside our rules"
  },
- "29925": {
-  "title": "Star Wars: Forces of Destiny",
-  "decision": "no",
-  "on": "2027-01-02",
-  "why": "no second series from the same story, or outside our rules"
- },
  "32344": {
   "title": "The Walking Dead: The Oath",
   "decision": "no",
@@ -247,12 +217,6 @@
  },
  "61566": {
   "title": "Fear the Walking Dead: Dead in the Water",
-  "decision": "no",
-  "on": "2027-01-02",
-  "why": "no second series from the same story, or outside our rules"
- },
- "26765": {
-  "title": "Doctor Who: Dreamland",
   "decision": "no",
   "on": "2027-01-02",
   "why": "no second series from the same story, or outside our rules"
@@ -275,12 +239,6 @@
   "on": "2027-01-02",
   "why": "no second series from the same story, or outside our rules"
  },
- "51393": {
-  "title": "Daleks!",
-  "decision": "no",
-  "on": "2027-01-02",
-  "why": "no second series from the same story, or outside our rules"
- },
  "3932": {
   "title": "Johnny Bravo",
   "decision": "no",
@@ -295,12 +253,6 @@
  },
  "52448": {
   "title": "Shameless: Hall of Shame",
-  "decision": "no",
-  "on": "2027-01-02",
-  "why": "no second series from the same story, or outside our rules"
- },
- "671": {
-  "title": "The Avengers: Earth's Mightiest Heroes!",
   "decision": "no",
   "on": "2027-01-02",
   "why": "no second series from the same story, or outside our rules"
@@ -377,12 +329,6 @@
   "on": "2027-01-02",
   "why": "no second series from the same story, or outside our rules"
  },
- "12813": {
-  "title": "Cow and Chicken",
-  "decision": "no",
-  "on": "2027-01-02",
-  "why": "no second series from the same story, or outside our rules"
- },
  "18167": {
   "title": "ChalkZone",
   "decision": "no",
@@ -391,24 +337,6 @@
  },
  "26597": {
   "title": "The Rookie: CTU",
-  "decision": "no",
-  "on": "2027-01-02",
-  "why": "no second series from the same story, or outside our rules"
- },
- "51443": {
-  "title": "Live On",
-  "decision": "no",
-  "on": "2027-01-02",
-  "why": "no second series from the same story, or outside our rules"
- },
- "10006": {
-  "title": "I Am Weasel",
-  "decision": "no",
-  "on": "2027-01-02",
-  "why": "no second series from the same story, or outside our rules"
- },
- "22189": {
-  "title": "Digimon Adventure Tri.",
   "decision": "no",
   "on": "2027-01-02",
   "why": "no second series from the same story, or outside our rules"
@@ -599,12 +527,6 @@
   "on": "2027-01-02",
   "why": "no second series from the same story, or outside our rules"
  },
- "45892": {
-  "title": "XX",
-  "decision": "no",
-  "on": "2027-01-02",
-  "why": "no second series from the same story, or outside our rules"
- },
  "49943": {
   "title": "Star Trek: Odyssey",
   "decision": "no",
@@ -701,20 +623,8 @@
   "on": "2027-01-02",
   "why": "no second series from the same story, or outside our rules"
  },
- "39694": {
-  "title": "LEGO Jurassic World: The Secret Exhibit",
-  "decision": "no",
-  "on": "2027-01-02",
-  "why": "no second series from the same story, or outside our rules"
- },
  "46894": {
   "title": "Doctor Who: Shada",
-  "decision": "no",
-  "on": "2027-01-02",
-  "why": "no second series from the same story, or outside our rules"
- },
- "52960": {
-  "title": "Dear M",
   "decision": "no",
   "on": "2027-01-02",
   "why": "no second series from the same story, or outside our rules"
@@ -751,12 +661,6 @@
  },
  "26599": {
   "title": "Heroes: The Recruit",
-  "decision": "no",
-  "on": "2027-01-02",
-  "why": "no second series from the same story, or outside our rules"
- },
- "38122": {
-  "title": "A-Teen",
   "decision": "no",
   "on": "2027-01-02",
   "why": "no second series from the same story, or outside our rules"
@@ -923,18 +827,6 @@
   "on": "2027-01-02",
   "why": "no second series from the same story, or outside our rules"
  },
- "53363": {
-  "title": "Dino Boy in the Lost Valley",
-  "decision": "no",
-  "on": "2027-01-02",
-  "why": "no second series from the same story, or outside our rules"
- },
- "55628": {
-  "title": "Toy Story Treats",
-  "decision": "no",
-  "on": "2027-01-02",
-  "why": "no second series from the same story, or outside our rules"
- },
  "63673": {
   "title": "Barna Hedenhös uppfinner julen",
   "decision": "no",
@@ -1061,12 +953,6 @@
   "on": "2027-01-02",
   "why": "no release date yet"
  },
- "79058": {
-  "title": "Taqnvac Ser",
-  "decision": "no",
-  "on": "2027-01-02",
-  "why": "no second series from the same story, or outside our rules"
- },
  "84940": {
   "title": "In aller Freundschaft - Nachts in der Sachsenklinik",
   "decision": "no",
@@ -1075,12 +961,6 @@
  },
  "49041": {
   "title": "Fallout",
-  "decision": "no",
-  "on": "2027-01-02",
-  "why": "no second series from the same story, or outside our rules"
- },
- "52336": {
-  "title": "Alien: Earth",
   "decision": "no",
   "on": "2027-01-02",
   "why": "no second series from the same story, or outside our rules"
@@ -1295,12 +1175,6 @@
   "on": "2027-01-02",
   "why": "no second series from the same story, or outside our rules"
  },
- "40958": {
-  "title": "Marvel's Hit-Monkey",
-  "decision": "no",
-  "on": "2027-01-02",
-  "why": "no second series from the same story, or outside our rules"
- },
  "56862": {
   "title": "Love Story",
   "decision": "no",
@@ -1457,12 +1331,6 @@
   "on": "2027-01-02",
   "why": "no second series from the same story, or outside our rules"
  },
- "40957": {
-  "title": "Marvel's M.O.D.O.K.",
-  "decision": "no",
-  "on": "2027-01-02",
-  "why": "no second series from the same story, or outside our rules"
- },
  "64386": {
   "title": "The Expanse: One Ship",
   "decision": "no",
@@ -1523,12 +1391,6 @@
   "on": "2027-01-02",
   "why": "no second series from the same story, or outside our rules"
  },
- "15836": {
-  "title": "Mighty Ducks",
-  "decision": "no",
-  "on": "2027-01-02",
-  "why": "no second series from the same story, or outside our rules"
- },
  "96555": {
   "title": "Chasing Shadows",
   "decision": "no",
@@ -1555,12 +1417,6 @@
  },
  "10343": {
   "title": "Peter Rabbit",
-  "decision": "no",
-  "on": "2027-01-02",
-  "why": "no second series from the same story, or outside our rules"
- },
- "46268": {
-  "title": "The Mighty Ducks: Game Changers",
   "decision": "no",
   "on": "2027-01-02",
   "why": "no second series from the same story, or outside our rules"
@@ -1747,12 +1603,6 @@
  },
  "70029": {
   "title": "Ripley's Believe It or Not! The Animated Series",
-  "decision": "no",
-  "on": "2027-01-02",
-  "why": "no second series from the same story, or outside our rules"
- },
- "70969": {
-  "title": "Alien: Isolation - The Digital Series",
   "decision": "no",
   "on": "2027-01-02",
   "why": "no second series from the same story, or outside our rules"
@@ -1993,12 +1843,6 @@
  },
  "3655": {
   "title": "Codename: Icarus",
-  "decision": "no",
-  "on": "2027-01-02",
-  "why": "no second series from the same story, or outside our rules"
- },
- "15061": {
-  "title": "Hadleigh",
   "decision": "no",
   "on": "2027-01-02",
   "why": "no second series from the same story, or outside our rules"
@@ -2321,12 +2165,6 @@
   "on": "2027-01-02",
   "why": "no second series from the same story, or outside our rules"
  },
- "27885": {
-  "title": "Nissene på låven",
-  "decision": "no",
-  "on": "2027-01-02",
-  "why": "no second series from the same story, or outside our rules"
- },
  "41132": {
   "title": "YU-NO: A girl who chants love at the bound of this world.",
   "decision": "no",
@@ -2347,12 +2185,6 @@
  },
  "31277": {
   "title": "Code:Realize − Guardian of Rebirth",
-  "decision": "no",
-  "on": "2027-01-02",
-  "why": "no second series from the same story, or outside our rules"
- },
- "53962": {
-  "title": "Odd Taxi",
   "decision": "no",
   "on": "2027-01-02",
   "why": "no second series from the same story, or outside our rules"
@@ -2389,12 +2221,6 @@
  },
  "60627": {
   "title": "Zachowaj spokój",
-  "decision": "no",
-  "on": "2027-01-02",
-  "why": "no second series from the same story, or outside our rules"
- },
- "67496": {
-  "title": "Ohsama Sentai King-Ohger",
   "decision": "no",
   "on": "2027-01-02",
   "why": "no second series from the same story, or outside our rules"
@@ -2771,12 +2597,6 @@
   "on": "2027-01-02",
   "why": "no second series from the same story, or outside our rules"
  },
- "11422": {
-  "title": "Hugh and I",
-  "decision": "no",
-  "on": "2027-01-02",
-  "why": "no second series from the same story, or outside our rules"
- },
  "30509": {
   "title": "2gether",
   "decision": "no",
@@ -2860,12 +2680,6 @@
   "decision": "no",
   "on": "2027-01-02",
   "why": "same title, unrelated or not confirmed"
- },
- "41222": {
-  "title": "Nissene over skog og hei",
-  "decision": "no",
-  "on": "2027-01-02",
-  "why": "no second series from the same story, or outside our rules"
  },
  "64275": {
   "title": "Pandora: Beneath the Paradise",
@@ -3047,12 +2861,6 @@
   "on": "2027-01-02",
   "why": "same title, unrelated or not confirmed"
  },
- "49471": {
-  "title": "Power Rangers Dino Force Brave",
-  "decision": "no",
-  "on": "2027-01-02",
-  "why": "no second series from the same story, or outside our rules"
- },
  "63381": {
   "title": "Fuuto Pi",
   "decision": "no",
@@ -3161,12 +2969,6 @@
   "on": "2027-01-02",
   "why": "no second series from the same story, or outside our rules"
  },
- "50958": {
-  "title": "Damon and Debbie",
-  "decision": "no",
-  "on": "2027-01-02",
-  "why": "no second series from the same story, or outside our rules"
- },
  "51086": {
   "title": "Finney",
   "decision": "no",
@@ -3187,12 +2989,6 @@
  },
  "50384": {
   "title": "Double Dragon",
-  "decision": "no",
-  "on": "2027-01-02",
-  "why": "no second series from the same story, or outside our rules"
- },
- "54025": {
-  "title": "Kikai Sentai Zenkaiger",
   "decision": "no",
   "on": "2027-01-02",
   "why": "no second series from the same story, or outside our rules"
@@ -3323,12 +3119,6 @@
   "on": "2027-01-02",
   "why": "no second series from the same story, or outside our rules"
  },
- "50332": {
-  "title": "Idol x Warriors Miracle Tunes",
-  "decision": "no",
-  "on": "2027-01-02",
-  "why": "no second series from the same story, or outside our rules"
- },
  "52229": {
   "title": "Naxalbari",
   "decision": "no",
@@ -3407,12 +3197,6 @@
   "on": "2027-01-02",
   "why": "no second series from the same story, or outside our rules"
  },
- "55049": {
-  "title": "Maho Senshi Majimajo Pyuazu!",
-  "decision": "no",
-  "on": "2027-01-02",
-  "why": "no second series from the same story, or outside our rules"
- },
  "50653": {
   "title": "Teen Angel",
   "decision": "no",
@@ -3475,12 +3259,6 @@
  },
  "35150": {
   "title": "Repeat: 10 Months Which Changes Fate",
-  "decision": "no",
-  "on": "2027-01-02",
-  "why": "no second series from the same story, or outside our rules"
- },
- "35382": {
-  "title": "Kaitou Sentai Lupinranger VS Keisatsu Sentai Patoranger",
   "decision": "no",
   "on": "2027-01-02",
   "why": "no second series from the same story, or outside our rules"
@@ -3587,12 +3365,6 @@
   "on": "2027-01-02",
   "why": "no second series from the same story, or outside our rules"
  },
- "75403": {
-  "title": "RoOT",
-  "decision": "no",
-  "on": "2027-01-02",
-  "why": "no second series from the same story, or outside our rules"
- },
  "85268": {
   "title": "Dazzling",
   "decision": "no",
@@ -3629,20 +3401,8 @@
   "on": "2027-01-02",
   "why": "no second series from the same story, or outside our rules"
  },
- "25391": {
-  "title": "The Return of the Psammead",
-  "decision": "no",
-  "on": "2027-01-02",
-  "why": "no second series from the same story, or outside our rules"
- },
  "30900": {
   "title": "Healing Master",
-  "decision": "no",
-  "on": "2027-01-02",
-  "why": "no second series from the same story, or outside our rules"
- },
- "32057": {
-  "title": "Jurismia!",
   "decision": "no",
   "on": "2027-01-02",
   "why": "no second series from the same story, or outside our rules"
@@ -4141,12 +3901,6 @@
  },
  "62807": {
   "title": "Glitchtale Origins",
-  "decision": "no",
-  "on": "2027-01-02",
-  "why": "no second series from the same story, or outside our rules"
- },
- "80836": {
-  "title": "Kummeli esittää: Kontio & Parmas",
   "decision": "no",
   "on": "2027-01-02",
   "why": "no second series from the same story, or outside our rules"
@@ -4780,5 +4534,233 @@
   "decision": "no",
   "on": "2027-01-02",
   "why": "no second series from the same story, or outside our rules"
+ },
+ "90522": {
+  "title": "X-Files",
+  "decision": "later",
+  "on": "2027-01-02",
+  "why": "no release date yet"
+ },
+ "44305": {
+  "title": "Ghost in the Shell: Stand Alone Complex: Tachikomatic Days",
+  "decision": "no",
+  "on": "2027-01-02",
+  "why": "web extra, separate adaptation, or link not confirmed"
+ },
+ "57907": {
+  "title": "The Witcher Anime Specials",
+  "decision": "no",
+  "on": "2027-01-02",
+  "why": "web extra, separate adaptation, or link not confirmed"
+ },
+ "92859": {
+  "title": "Totally Spies!",
+  "decision": "later",
+  "on": "2027-01-02",
+  "why": "no release date yet"
+ },
+ "541": {
+  "title": "Prison Break",
+  "decision": "no",
+  "on": "2027-01-02",
+  "why": "web extra, separate adaptation, or link not confirmed"
+ },
+ "35083": {
+  "title": "The Wheel of Time",
+  "decision": "no",
+  "on": "2027-01-02",
+  "why": "web extra, separate adaptation, or link not confirmed"
+ },
+ "164": {
+  "title": "Banshee",
+  "decision": "no",
+  "on": "2027-01-02",
+  "why": "web extra, separate adaptation, or link not confirmed"
+ },
+ "9568": {
+  "title": "Banshee Origins",
+  "decision": "no",
+  "on": "2027-01-02",
+  "why": "web extra, separate adaptation, or link not confirmed"
+ },
+ "1825": {
+  "title": "The Expanse",
+  "decision": "no",
+  "on": "2027-01-02",
+  "why": "web extra, separate adaptation, or link not confirmed"
+ },
+ "64632": {
+  "title": "Solo Leveling",
+  "decision": "no",
+  "on": "2027-01-02",
+  "why": "web extra, separate adaptation, or link not confirmed"
+ },
+ "89476": {
+  "title": "Solo Leveling",
+  "decision": "later",
+  "on": "2027-01-02",
+  "why": "no release date yet"
+ },
+ "4533": {
+  "title": "Looney Tunes",
+  "decision": "no",
+  "on": "2027-01-02",
+  "why": "web extra, separate adaptation, or link not confirmed"
+ },
+ "76238": {
+  "title": "The Porky Pig Show",
+  "decision": "no",
+  "on": "2027-01-02",
+  "why": "web extra, separate adaptation, or link not confirmed"
+ },
+ "91268": {
+  "title": "RoboCop",
+  "decision": "later",
+  "on": "2027-01-02",
+  "why": "no release date yet"
+ },
+ "45990": {
+  "title": "To All the Boys",
+  "decision": "no",
+  "on": "2027-01-02",
+  "why": "web extra, separate adaptation, or link not confirmed"
+ },
+ "60509": {
+  "title": "XO, Kitty",
+  "decision": "no",
+  "on": "2027-01-02",
+  "why": "web extra, separate adaptation, or link not confirmed"
+ },
+ "1760": {
+  "title": "Anne of Green Gables",
+  "decision": "no",
+  "on": "2027-01-02",
+  "why": "web extra, separate adaptation, or link not confirmed"
+ },
+ "1761": {
+  "title": "Anne of Green Gables",
+  "decision": "no",
+  "on": "2027-01-02",
+  "why": "web extra, separate adaptation, or link not confirmed"
+ },
+ "20400": {
+  "title": "Anne with an E",
+  "decision": "no",
+  "on": "2027-01-02",
+  "why": "web extra, separate adaptation, or link not confirmed"
+ },
+ "23341": {
+  "title": "Anne of Avonlea",
+  "decision": "no",
+  "on": "2027-01-02",
+  "why": "web extra, separate adaptation, or link not confirmed"
+ },
+ "30161": {
+  "title": "Take Two with Phineas and Ferb",
+  "decision": "no",
+  "on": "2027-01-02",
+  "why": "web extra, separate adaptation, or link not confirmed"
+ },
+ "18781": {
+  "title": "Big Bag",
+  "decision": "no",
+  "on": "2027-01-02",
+  "why": "web extra, separate adaptation, or link not confirmed"
+ },
+ "96781": {
+  "title": "Parasyte: Tamiya",
+  "decision": "later",
+  "on": "2027-01-02",
+  "why": "no release date yet"
+ },
+ "45649": {
+  "title": "Skam VSG",
+  "decision": "no",
+  "on": "2027-01-02",
+  "why": "web extra, separate adaptation, or link not confirmed"
+ },
+ "90421": {
+  "title": "Scooby-Doo: Origins",
+  "decision": "later",
+  "on": "2027-01-02",
+  "why": "no release date yet"
+ },
+ "94": {
+  "title": "Defiance",
+  "decision": "no",
+  "on": "2027-01-02",
+  "why": "web extra, separate adaptation, or link not confirmed"
+ },
+ "94625": {
+  "title": "Darkwing Duck",
+  "decision": "later",
+  "on": "2027-01-02",
+  "why": "no release date yet"
+ },
+ "8881": {
+  "title": "Dalziel and Pascoe",
+  "decision": "no",
+  "on": "2027-01-02",
+  "why": "web extra, separate adaptation, or link not confirmed"
+ },
+ "90289": {
+  "title": "Dalziel and Pascoe",
+  "decision": "later",
+  "on": "2027-01-02",
+  "why": "no release date yet"
+ },
+ "72696": {
+  "title": "The Plucky Duck Show",
+  "decision": "no",
+  "on": "2027-01-02",
+  "why": "web extra, separate adaptation, or link not confirmed"
+ },
+ "72965": {
+  "title": "Ultraman New Generation Stars",
+  "decision": "no",
+  "on": "2027-01-02",
+  "why": "web extra, separate adaptation, or link not confirmed"
+ },
+ "56601": {
+  "title": "Welcome to Pooh Corner",
+  "decision": "later",
+  "on": "2027-01-02",
+  "why": "no release date yet"
+ },
+ "96147": {
+  "title": "Love Live! Hasunosora Jogakuin School Idol Club",
+  "decision": "later",
+  "on": "2027-01-02",
+  "why": "no release date yet"
+ },
+ "9552": {
+  "title": "Skippy the Bush Kangaroo",
+  "decision": "no",
+  "on": "2027-01-02",
+  "why": "web extra, separate adaptation, or link not confirmed"
+ },
+ "49044": {
+  "title": "The Adventures of Skippy",
+  "decision": "no",
+  "on": "2027-01-02",
+  "why": "web extra, separate adaptation, or link not confirmed"
+ },
+ "70547": {
+  "title": "Skippy: Adventures in Bushtown",
+  "decision": "no",
+  "on": "2027-01-02",
+  "why": "web extra, separate adaptation, or link not confirmed"
+ },
+ "51244": {
+  "title": "Tales of the Tooth Fairies",
+  "decision": "no",
+  "on": "2027-01-02",
+  "why": "web extra, separate adaptation, or link not confirmed"
+ },
+ "51681": {
+  "title": "Romuald the Reindeer",
+  "decision": "no",
+  "on": "2027-01-02",
+  "why": "web extra, separate adaptation, or link not confirmed"
  }
 }
