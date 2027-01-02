@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """Rejects a univers.json the app would misread, or that would make someone lose something.
 
-Usage: python3 tools/check.py [old.json]
+Usage: python3 tools/check.py [old.json] [--max-new N]
 Without an argument, compares with the published version (origin/main). Exit code 1 = do not publish.
+--max-new raises the limit on added universes, only for a catch-up Baptiste asked for.
 """
-import json, re, subprocess, sys
+import argparse, json, re, subprocess, sys
 from pathlib import Path
 
 FILE = Path(__file__).resolve().parent.parent / "v1" / "univers.json"
@@ -59,7 +60,7 @@ def check_new(u, errors):
         errors.append(f"{u['id']}: description needed in French, English and Spanish")
 
 
-def check(new, old):
+def check(new, old, max_new=MAX_NEW):
     errors = []
     universes = new.get("universes") or []
     for u in universes:
@@ -79,8 +80,8 @@ def check(new, old):
     added = [u for u in universes if u["id"] not in before]
     for u in added:
         check_new(u, errors)
-    if len(added) > MAX_NEW:
-        errors.append(f"{len(added)} universes added at once (maximum {MAX_NEW})")
+    if len(added) > max_new:
+        errors.append(f"{len(added)} universes added at once (maximum {max_new})")
     # Phones store followed universes and ticked episodes under these ids.
     errors += [f"{i}: universe removed, it would vanish for people who follow it" for i in before if i not in ids]
     old_shows = {s["tvmazeId"] for u in old["universes"] for s in u["shows"] if is_show(s) and s.get("tvmazeId")}
@@ -92,9 +93,13 @@ def check(new, old):
 
 
 def main():
+    args = argparse.ArgumentParser()
+    args.add_argument("old", nargs="?")
+    args.add_argument("--max-new", type=int, default=MAX_NEW)
+    args = args.parse_args()
     new = json.loads(FILE.read_text(encoding="utf-8"))
-    old = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8")) if len(sys.argv) > 1 else published()
-    errors = check(new, old)
+    old = json.loads(Path(args.old).read_text(encoding="utf-8")) if args.old else published()
+    errors = check(new, old, args.max_new)
     if errors:
         print("\n".join(errors))
         sys.exit(f"{len(errors)} error(s): do not publish.")

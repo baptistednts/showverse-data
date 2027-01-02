@@ -51,7 +51,7 @@ def closed(reviewed, today):
     return {int(i) for i, r in reviewed.items() if r["decision"] != "later" or r["on"] > limit}
 
 
-def find(shows, universes, groups, done):
+def find(shows, universes, groups, done, today):
     by_id = {s["id"]: s for s in shows}
     ours = {s["tvmazeId"]: u["id"] for u in universes for s in u["shows"] if s.get("tvmazeId")}
     fiction = [s for s in shows if s["type"] in FICTION]
@@ -82,6 +82,15 @@ def find(shows, universes, groups, done):
         head = re.split(r":| - | – ", s["name"])[0].strip().lower()
         if head != s["name"].lower() and len(head) > 3 and head in titles:
             add(s["id"], "title", [titles[head]])
+    # A recent show with the title of an older one may be a remake (often it is only a coincidence).
+    same_title, recent = {}, (today - datetime.timedelta(days=365)).isoformat()
+    for s in fiction:
+        same_title.setdefault(s["name"].lower(), []).append(s)
+    for group in same_title.values():
+        for s in group:
+            older = [o["id"] for o in group if (o["premiered"] or "9999") < (s["premiered"] or "")]
+            if older and s["premiered"] >= recent:
+                add(s["id"], "same title", older)
     for g in groups:
         ids = [s["tvmazeId"] for s in g["shows"] if s.get("tvmazeId")]
         if len(ids) <= 40:  # larger Wikidata groups mix everything
@@ -108,7 +117,8 @@ def main():
     shows = read(args.index) if args.index else catalog()
     if len(shows) < 50_000:
         sys.exit(f"Incomplete catalog ({len(shows)} shows): nothing written.")
-    result, gone = find(shows, universes, groups, closed(reviewed, datetime.date.today()))
+    today = datetime.date.today()
+    result, gone = find(shows, universes, groups, closed(reviewed, today), today)
     (ROOT / "candidates.json").write_text(json.dumps({"gone": gone, "candidates": result},
                                                      ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"{len(shows)} shows read, {len(result)} leads, {sum(bool(c['universes']) for c in result)} "
