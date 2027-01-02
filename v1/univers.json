@@ -1,5 +1,5 @@
 {
- "revision": 2,
+ "revision": 3,
  "checkedOn": "2027-01-02",
  "source": "TVmaze (https://www.tvmaze.com), CC BY-SA 4.0",
  "universes": [
@@ -1120,17 +1120,24 @@
    ],
    "shows": [
     {
+     "tvmazeId": 54200,
+     "title": "Better Call Saul Presents: Slippin' Jimmy",
+     "year": 2022,
+     "storyOrder": 1,
+     "releaseOrder": 4
+    },
+    {
      "tvmazeId": 618,
      "title": "Better Call Saul",
      "year": 2015,
-     "storyOrder": 1,
+     "storyOrder": 2,
      "releaseOrder": 2
     },
     {
      "tvmazeId": 169,
      "title": "Breaking Bad",
      "year": 2008,
-     "storyOrder": 2,
+     "storyOrder": 3,
      "releaseOrder": 1
     },
     {
@@ -1139,7 +1146,7 @@
      "tvmazeId": null,
      "title": "El Camino: A Breaking Bad Movie",
      "year": 2019,
-     "storyOrder": 3,
+     "storyOrder": 4,
      "releaseOrder": 3
     }
    ]
@@ -1151,88 +1158,95 @@
    "notes": [],
    "shows": [
     {
+     "tvmazeId": 528,
+     "title": "The Flash",
+     "year": 1990,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
      "tvmazeId": 4,
      "title": "Arrow",
      "year": 2012,
-     "storyOrder": 1,
-     "releaseOrder": 1
+     "storyOrder": 2,
+     "releaseOrder": 2
     },
     {
      "tvmazeId": 2752,
      "title": "Vixen",
      "year": 2015,
-     "storyOrder": 2,
-     "releaseOrder": 4
+     "storyOrder": 3,
+     "releaseOrder": 5
     },
     {
      "tvmazeId": 13,
      "title": "The Flash",
      "year": 2014,
-     "storyOrder": 3,
-     "releaseOrder": 2
+     "storyOrder": 4,
+     "releaseOrder": 3
     },
     {
      "tvmazeId": 1850,
      "title": "Supergirl",
      "year": 2015,
-     "storyOrder": 4,
-     "releaseOrder": 5
+     "storyOrder": 5,
+     "releaseOrder": 6
     },
     {
      "tvmazeId": 1851,
      "title": "DC's Legends of Tomorrow",
      "year": 2016,
-     "storyOrder": 5,
-     "releaseOrder": 6
+     "storyOrder": 6,
+     "releaseOrder": 7
     },
     {
      "tvmazeId": 20683,
      "title": "Black Lightning",
      "year": 2018,
-     "storyOrder": 6,
-     "releaseOrder": 8
+     "storyOrder": 7,
+     "releaseOrder": 9
     },
     {
      "tvmazeId": 37776,
      "title": "Batwoman",
      "year": 2019,
-     "storyOrder": 7,
-     "releaseOrder": 10
+     "storyOrder": 8,
+     "releaseOrder": 11
     },
     {
      "tvmazeId": 15,
      "title": "Constantine",
      "year": 2014,
-     "storyOrder": 8,
-     "releaseOrder": 3
+     "storyOrder": 9,
+     "releaseOrder": 4
     },
     {
      "tvmazeId": 24351,
      "title": "Constantine: City of Demons",
      "year": 2018,
-     "storyOrder": 9,
-     "releaseOrder": 9
+     "storyOrder": 10,
+     "releaseOrder": 10
     },
     {
      "tvmazeId": 20003,
      "title": "Freedom Fighters: The Ray",
      "year": 2017,
-     "storyOrder": 10,
-     "releaseOrder": 7
+     "storyOrder": 11,
+     "releaseOrder": 8
     },
     {
      "tvmazeId": 37809,
      "title": "DC's Stargirl",
      "year": 2020,
-     "storyOrder": 11,
-     "releaseOrder": 11
+     "storyOrder": 12,
+     "releaseOrder": 12
     },
     {
      "tvmazeId": 44751,
      "title": "Superman & Lois",
      "year": 2021,
-     "storyOrder": 12,
-     "releaseOrder": 12
+     "storyOrder": 13,
+     "releaseOrder": 13
     }
    ]
   },
@@ -1571,21 +1585,21 @@
      "title": "Class",
      "year": 2016,
      "storyOrder": 6,
-     "releaseOrder": 8
+     "releaseOrder": 9
     },
     {
      "tvmazeId": 72724,
      "title": "Doctor Who",
      "year": 2023,
      "storyOrder": 7,
-     "releaseOrder": 9
+     "releaseOrder": 11
     },
     {
      "tvmazeId": 78640,
      "title": "The War Between the Land and the Sea",
      "year": 2025,
      "storyOrder": 8,
-     "releaseOrder": 10
+     "releaseOrder": 12
     },
     {
      "tvmazeId": 7362,
@@ -1600,6 +1614,20 @@
      "year": 2009,
      "storyOrder": 10,
      "releaseOrder": 7
+    },
+    {
+     "tvmazeId": 26765,
+     "title": "Doctor Who: Dreamland",
+     "year": 2009,
+     "storyOrder": 11,
+     "releaseOrder": 8
+    },
+    {
+     "tvmazeId": 51393,
+     "title": "Daleks!",
+     "year": 2020,
+     "storyOrder": 12,
+     "releaseOrder": 10
     }
    ]
   },
@@ -1616,14 +1644,14 @@
      "title": "Star Wars: Young Jedi Adventures",
      "year": 2023,
      "storyOrder": 1,
-     "releaseOrder": 28
+     "releaseOrder": 32
     },
     {
      "tvmazeId": 52339,
      "title": "The Acolyte",
      "year": 2024,
      "storyOrder": 2,
-     "releaseOrder": 31
+     "releaseOrder": 35
     },
     {
      "type": "movie",
@@ -1639,7 +1667,7 @@
      "title": "Star Wars: Tales of the Jedi",
      "year": 2022,
      "storyOrder": 4,
-     "releaseOrder": 25
+     "releaseOrder": 29
     },
     {
      "type": "movie",
@@ -1680,28 +1708,28 @@
      "title": "Star Wars: Tales of the Underworld",
      "year": 2025,
      "storyOrder": 9,
-     "releaseOrder": 34
+     "releaseOrder": 38
     },
     {
      "tvmazeId": 75876,
      "title": "Star Wars: Tales of the Empire",
      "year": 2024,
      "storyOrder": 10,
-     "releaseOrder": 30
+     "releaseOrder": 34
     },
     {
      "tvmazeId": 49190,
      "title": "Star Wars: The Bad Batch",
      "year": 2021,
      "storyOrder": 11,
-     "releaseOrder": 22
+     "releaseOrder": 26
     },
     {
      "tvmazeId": 84190,
      "title": "Star Wars: Maul - Shadow Lord",
      "year": 2026,
      "storyOrder": 12,
-     "releaseOrder": 36
+     "releaseOrder": 40
     },
     {
      "type": "movie",
@@ -1710,21 +1738,21 @@
      "title": "Solo: A Star Wars Story",
      "year": 2018,
      "storyOrder": 13,
-     "releaseOrder": 19
+     "releaseOrder": 22
     },
     {
      "tvmazeId": 52260,
      "title": "Obi-Wan Kenobi",
      "year": 2022,
      "storyOrder": 14,
-     "releaseOrder": 26
+     "releaseOrder": 30
     },
     {
      "tvmazeId": 52341,
      "title": "Andor",
      "year": 2022,
      "storyOrder": 15,
-     "releaseOrder": 27
+     "releaseOrder": 31
     },
     {
      "tvmazeId": 117,
@@ -1740,7 +1768,7 @@
      "title": "Rogue One: A Star Wars Story",
      "year": 2016,
      "storyOrder": 17,
-     "releaseOrder": 15
+     "releaseOrder": 16
     },
     {
      "type": "movie",
@@ -1774,21 +1802,21 @@
      "title": "The Mandalorian",
      "year": 2019,
      "storyOrder": 21,
-     "releaseOrder": 20
+     "releaseOrder": 24
     },
     {
      "tvmazeId": 52523,
      "title": "The Book of Boba Fett",
      "year": 2021,
      "storyOrder": 22,
-     "releaseOrder": 24
+     "releaseOrder": 28
     },
     {
      "tvmazeId": 52343,
      "title": "Ahsoka",
      "year": 2023,
      "storyOrder": 23,
-     "releaseOrder": 29
+     "releaseOrder": 33
     },
     {
      "type": "movie",
@@ -1797,21 +1825,21 @@
      "title": "Star Wars: The Mandalorian and Grogu",
      "year": 2026,
      "storyOrder": 24,
-     "releaseOrder": 35
+     "releaseOrder": 39
     },
     {
      "tvmazeId": 62271,
      "title": "Skeleton Crew",
      "year": 2024,
      "storyOrder": 25,
-     "releaseOrder": 33
+     "releaseOrder": 37
     },
     {
      "tvmazeId": 36483,
      "title": "Star Wars Resistance",
      "year": 2018,
      "storyOrder": 26,
-     "releaseOrder": 18
+     "releaseOrder": 21
     },
     {
      "type": "movie",
@@ -1829,7 +1857,7 @@
      "title": "Star Wars: Episode VIII - The Last Jedi",
      "year": 2017,
      "storyOrder": 28,
-     "releaseOrder": 17
+     "releaseOrder": 19
     },
     {
      "type": "movie",
@@ -1838,14 +1866,14 @@
      "title": "Star Wars: Episode IX - The Rise of Skywalker",
      "year": 2019,
      "storyOrder": 29,
-     "releaseOrder": 21
+     "releaseOrder": 25
     },
     {
      "tvmazeId": 52340,
      "title": "Star Wars: Visions",
      "year": 2021,
      "storyOrder": 30,
-     "releaseOrder": 23
+     "releaseOrder": 27
     },
     {
      "tvmazeId": 1259,
@@ -1876,18 +1904,53 @@
      "releaseOrder": 12
     },
     {
+     "tvmazeId": 2269,
+     "title": "LEGO Star Wars: Droid Tales",
+     "year": 2015,
+     "storyOrder": 35,
+     "releaseOrder": 15
+    },
+    {
+     "tvmazeId": 13045,
+     "title": "LEGO Star Wars: The Resistance Rises",
+     "year": 2016,
+     "storyOrder": 36,
+     "releaseOrder": 17
+    },
+    {
      "tvmazeId": 12929,
      "title": "LEGO Star Wars: The Freemaker Adventures",
      "year": 2016,
-     "storyOrder": 35,
-     "releaseOrder": 16
+     "storyOrder": 37,
+     "releaseOrder": 18
+    },
+    {
+     "tvmazeId": 29925,
+     "title": "Star Wars: Forces of Destiny",
+     "year": 2017,
+     "storyOrder": 38,
+     "releaseOrder": 20
+    },
+    {
+     "tvmazeId": 39408,
+     "title": "LEGO Star Wars: All-Stars",
+     "year": 2018,
+     "storyOrder": 39,
+     "releaseOrder": 23
     },
     {
      "tvmazeId": 76746,
      "title": "LEGO Star Wars: Rebuild the Galaxy",
      "year": 2024,
-     "storyOrder": 36,
-     "releaseOrder": 32
+     "storyOrder": 40,
+     "releaseOrder": 36
+    },
+    {
+     "tvmazeId": 84988,
+     "title": "Star Wars: Visions Presents - The Ninth Jedi",
+     "year": 2026,
+     "storyOrder": 41,
+     "releaseOrder": 41
     }
    ]
   },
@@ -2460,6 +2523,13 @@
      "title": "Marvel's Inhumans",
      "year": 2017,
      "storyOrder": 3,
+     "releaseOrder": 4
+    },
+    {
+     "tvmazeId": 23460,
+     "title": "Marvel's Agents of S.H.I.E.L.D.: Slingshot",
+     "year": 2016,
+     "storyOrder": 4,
      "releaseOrder": 3
     }
    ]
@@ -3289,10 +3359,17 @@
    ],
    "shows": [
     {
+     "tvmazeId": 870,
+     "title": "Battlestar Galactica: Blood & Chrome",
+     "year": 2012,
+     "storyOrder": 1,
+     "releaseOrder": 9
+    },
+    {
      "tvmazeId": 433,
      "title": "Caprica",
      "year": 2010,
-     "storyOrder": 1,
+     "storyOrder": 2,
      "releaseOrder": 7
     },
     {
@@ -3301,14 +3378,14 @@
      "tvmazeId": null,
      "title": "Battlestar Galactica: Blood & Chrome",
      "year": 2012,
-     "storyOrder": 2,
+     "storyOrder": 3,
      "releaseOrder": 8
     },
     {
      "tvmazeId": 166,
      "title": "Battlestar Galactica",
      "year": 2003,
-     "storyOrder": 3,
+     "storyOrder": 4,
      "releaseOrder": 3
     },
     {
@@ -3317,7 +3394,7 @@
      "tvmazeId": null,
      "title": "Battlestar Galactica: Razor",
      "year": 2007,
-     "storyOrder": 4,
+     "storyOrder": 5,
      "releaseOrder": 5
     },
     {
@@ -3326,28 +3403,28 @@
      "tvmazeId": null,
      "title": "Battlestar Galactica: The Plan",
      "year": 2009,
-     "storyOrder": 5,
+     "storyOrder": 6,
      "releaseOrder": 6
     },
     {
      "tvmazeId": 1059,
      "title": "Battlestar Galactica",
      "year": 1978,
-     "storyOrder": 6,
+     "storyOrder": 7,
      "releaseOrder": 1
     },
     {
      "tvmazeId": 6032,
      "title": "Galactica 1980",
      "year": 1980,
-     "storyOrder": 7,
+     "storyOrder": 8,
      "releaseOrder": 2
     },
     {
      "tvmazeId": 85808,
      "title": "Battlestar Galactica: The Miniseries",
      "year": 2003,
-     "storyOrder": 8,
+     "storyOrder": 9,
      "releaseOrder": 4
     }
    ]
@@ -4432,6 +4509,13 @@
      "title": "Attack on Titan: Junior High",
      "year": 2015,
      "storyOrder": 2,
+     "releaseOrder": 3
+    },
+    {
+     "tvmazeId": 19225,
+     "title": "Attack on Titan: Smoke Signal of Fight Back",
+     "year": 2015,
+     "storyOrder": 3,
      "releaseOrder": 2
     }
    ]
@@ -4876,7 +4960,7 @@
      "title": "Digimon Adventure tri. Chapter 2: Determination",
      "year": 2016,
      "storyOrder": 5,
-     "releaseOrder": 9
+     "releaseOrder": 10
     },
     {
      "type": "movie",
@@ -4885,7 +4969,7 @@
      "title": "Digimon Adventure tri. Chapter 3: Confession",
      "year": 2016,
      "storyOrder": 6,
-     "releaseOrder": 10
+     "releaseOrder": 11
     },
     {
      "type": "movie",
@@ -4894,7 +4978,7 @@
      "title": "Digimon Adventure tri. Chapter 4: Loss",
      "year": 2017,
      "storyOrder": 7,
-     "releaseOrder": 12
+     "releaseOrder": 13
     },
     {
      "type": "movie",
@@ -4903,7 +4987,7 @@
      "title": "Digimon Adventure tri. Chapter 5: Coexistence",
      "year": 2017,
      "storyOrder": 8,
-     "releaseOrder": 13
+     "releaseOrder": 14
     },
     {
      "type": "movie",
@@ -4912,7 +4996,7 @@
      "title": "Digimon Adventure tri. Chapter 6: Future",
      "year": 2018,
      "storyOrder": 9,
-     "releaseOrder": 14
+     "releaseOrder": 15
     },
     {
      "type": "movie",
@@ -4921,7 +5005,7 @@
      "title": "Digimon Adventure: Last Evolution Kizuna",
      "year": 2020,
      "storyOrder": 10,
-     "releaseOrder": 16
+     "releaseOrder": 17
     },
     {
      "type": "movie",
@@ -4930,14 +5014,14 @@
      "title": "Digimon Adventure 02: The Beginning",
      "year": 2023,
      "storyOrder": 11,
-     "releaseOrder": 18
+     "releaseOrder": 19
     },
     {
      "tvmazeId": 46518,
      "title": "Digimon Adventure:",
      "year": 2020,
      "storyOrder": 12,
-     "releaseOrder": 15
+     "releaseOrder": 16
     },
     {
      "tvmazeId": 60788,
@@ -4972,21 +5056,28 @@
      "title": "Digimon Universe: Appli Monsters",
      "year": 2016,
      "storyOrder": 17,
-     "releaseOrder": 11
+     "releaseOrder": 12
     },
     {
      "tvmazeId": 57957,
      "title": "Digimon Ghost Game",
      "year": 2021,
      "storyOrder": 18,
-     "releaseOrder": 17
+     "releaseOrder": 18
     },
     {
      "tvmazeId": 86361,
      "title": "Digimon Beatbreak",
      "year": 2025,
      "storyOrder": 19,
-     "releaseOrder": 19
+     "releaseOrder": 20
+    },
+    {
+     "tvmazeId": 22189,
+     "title": "Digimon Adventure Tri.",
+     "year": 2015,
+     "storyOrder": 20,
+     "releaseOrder": 9
     }
    ]
   },
@@ -5601,6 +5692,13 @@
      "year": 2022,
      "storyOrder": 2,
      "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 85731,
+     "title": "The Rookie North",
+     "year": 2027,
+     "storyOrder": 3,
+     "releaseOrder": 3
     }
    ]
   },
@@ -5845,14 +5943,14 @@
      "title": "Jurassic World: Camp Cretaceous",
      "year": 2020,
      "storyOrder": 1,
-     "releaseOrder": 3
+     "releaseOrder": 4
     },
     {
      "tvmazeId": 74883,
      "title": "Jurassic World: Chaos Theory",
      "year": 2024,
      "storyOrder": 2,
-     "releaseOrder": 4
+     "releaseOrder": 5
     },
     {
      "tvmazeId": 39928,
@@ -5866,6 +5964,13 @@
      "title": "LEGO Jurassic World: Legend of Isla Nublar",
      "year": 2019,
      "storyOrder": 4,
+     "releaseOrder": 3
+    },
+    {
+     "tvmazeId": 39694,
+     "title": "LEGO Jurassic World: The Secret Exhibit",
+     "year": 2018,
+     "storyOrder": 5,
      "releaseOrder": 2
     }
    ]
@@ -7549,60 +7654,74 @@
      "releaseOrder": 1
     },
     {
+     "tvmazeId": 24874,
+     "title": "Till Death...",
+     "year": 1981,
+     "storyOrder": 2,
+     "releaseOrder": 8
+    },
+    {
      "tvmazeId": 7825,
      "title": "In Sickness and in Health",
      "year": 1985,
-     "storyOrder": 2,
-     "releaseOrder": 9
+     "storyOrder": 3,
+     "releaseOrder": 10
     },
     {
      "tvmazeId": 1784,
      "title": "All in the Family",
      "year": 1971,
-     "storyOrder": 3,
+     "storyOrder": 4,
      "releaseOrder": 2
     },
     {
      "tvmazeId": 5538,
      "title": "Maude",
      "year": 1972,
-     "storyOrder": 4,
+     "storyOrder": 5,
      "releaseOrder": 3
     },
     {
      "tvmazeId": 1472,
      "title": "Good Times",
      "year": 1974,
-     "storyOrder": 5,
+     "storyOrder": 6,
      "releaseOrder": 4
     },
     {
      "tvmazeId": 5389,
      "title": "The Jeffersons",
      "year": 1975,
-     "storyOrder": 6,
+     "storyOrder": 7,
      "releaseOrder": 5
     },
     {
      "tvmazeId": 44492,
      "title": "Checking In",
      "year": 1981,
-     "storyOrder": 7,
+     "storyOrder": 8,
      "releaseOrder": 7
     },
     {
      "tvmazeId": 3767,
      "title": "Archie Bunker's Place",
      "year": 1979,
-     "storyOrder": 8,
+     "storyOrder": 9,
      "releaseOrder": 6
     },
     {
      "tvmazeId": 22539,
      "title": "Gloria",
      "year": 1982,
-     "storyOrder": 9,
-     "releaseOrder": 8
+     "storyOrder": 10,
+     "releaseOrder": 9
+    },
+    {
+     "tvmazeId": 22273,
+     "title": "704 Hauser",
+     "year": 1994,
+     "storyOrder": 11,
+     "releaseOrder": 11
     }
    ]
   },
@@ -7937,56 +8056,56 @@
      "title": "Space Ghost Coast to Coast",
      "year": 1994,
      "storyOrder": 1,
-     "releaseOrder": 3
+     "releaseOrder": 4
     },
     {
      "tvmazeId": 33014,
      "title": "Cartoon Planet",
      "year": 1997,
      "storyOrder": 2,
-     "releaseOrder": 4
+     "releaseOrder": 5
     },
     {
      "tvmazeId": 47137,
      "title": "Brak Presents the Brak Show Starring Brak",
      "year": 2000,
      "storyOrder": 3,
-     "releaseOrder": 5
+     "releaseOrder": 6
     },
     {
      "tvmazeId": 6234,
      "title": "The Brak Show",
      "year": 2000,
      "storyOrder": 4,
-     "releaseOrder": 6
+     "releaseOrder": 7
     },
     {
      "tvmazeId": 1810,
      "title": "Harvey Birdman, Attorney at Law",
      "year": 2000,
      "storyOrder": 5,
-     "releaseOrder": 7
+     "releaseOrder": 8
     },
     {
      "tvmazeId": 42130,
      "title": "Birdgirl",
      "year": 2021,
      "storyOrder": 6,
-     "releaseOrder": 11
+     "releaseOrder": 12
     },
     {
      "tvmazeId": 382,
      "title": "Aqua Teen Hunger Force",
      "year": 2000,
      "storyOrder": 7,
-     "releaseOrder": 8
+     "releaseOrder": 9
     },
     {
      "tvmazeId": 63337,
      "title": "Aqua Teen Hunger Force: Aquadonk Side Pieces",
      "year": 2022,
      "storyOrder": 8,
-     "releaseOrder": 12
+     "releaseOrder": 13
     },
     {
      "tvmazeId": 21960,
@@ -7996,25 +8115,32 @@
      "releaseOrder": 1
     },
     {
+     "tvmazeId": 53363,
+     "title": "Dino Boy in the Lost Valley",
+     "year": 1966,
+     "storyOrder": 10,
+     "releaseOrder": 2
+    },
+    {
      "tvmazeId": 53559,
      "title": "Space Ghost",
      "year": 1981,
-     "storyOrder": 10,
-     "releaseOrder": 2
+     "storyOrder": 11,
+     "releaseOrder": 3
     },
     {
      "tvmazeId": 27720,
      "title": "Perfect Hair Forever",
      "year": 2005,
-     "storyOrder": 11,
-     "releaseOrder": 9
+     "storyOrder": 12,
+     "releaseOrder": 10
     },
     {
      "tvmazeId": 30170,
      "title": "Soul Quest Overdrive",
      "year": 2011,
-     "storyOrder": 12,
-     "releaseOrder": 10
+     "storyOrder": 13,
+     "releaseOrder": 11
     }
    ]
   },
@@ -8537,11 +8663,18 @@
      "releaseOrder": 2
     },
     {
+     "tvmazeId": 33070,
+     "title": "Pinky, Elmyra & The Brain",
+     "year": 1998,
+     "storyOrder": 3,
+     "releaseOrder": 3
+    },
+    {
      "tvmazeId": 34286,
      "title": "Animaniacs",
      "year": 2020,
-     "storyOrder": 3,
-     "releaseOrder": 3
+     "storyOrder": 4,
+     "releaseOrder": 4
     }
    ]
   },
@@ -8570,18 +8703,25 @@
      "releaseOrder": 2
     },
     {
+     "tvmazeId": 3624,
+     "title": "Degrassi High",
+     "year": 1989,
+     "storyOrder": 3,
+     "releaseOrder": 3
+    },
+    {
      "tvmazeId": 3628,
      "title": "Degrassi",
      "year": 2001,
-     "storyOrder": 3,
-     "releaseOrder": 3
+     "storyOrder": 4,
+     "releaseOrder": 4
     },
     {
      "tvmazeId": 10987,
      "title": "Degrassi: Next Class",
      "year": 2016,
-     "storyOrder": 4,
-     "releaseOrder": 4
+     "storyOrder": 5,
+     "releaseOrder": 5
     }
    ]
   },
@@ -8668,14 +8808,14 @@
      "title": "Newsreaders",
      "year": 2013,
      "storyOrder": 2,
-     "releaseOrder": 3
+     "releaseOrder": 4
     },
     {
      "tvmazeId": 41059,
      "title": "Medical Police",
      "year": 2020,
      "storyOrder": 3,
-     "releaseOrder": 4
+     "releaseOrder": 5
     },
     {
      "tvmazeId": 34450,
@@ -8683,6 +8823,13 @@
      "year": 2008,
      "storyOrder": 4,
      "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 588,
+     "title": "NTSF:SD:SUV",
+     "year": 2011,
+     "storyOrder": 5,
+     "releaseOrder": 3
     }
    ]
   },
@@ -8886,6 +9033,13 @@
      "year": 2013,
      "storyOrder": 2,
      "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 45670,
+     "title": "H2O: Mermaid Adventures",
+     "year": 2015,
+     "storyOrder": 3,
+     "releaseOrder": 3
     }
    ]
   },
@@ -9229,32 +9383,46 @@
      "releaseOrder": 1
     },
     {
+     "tvmazeId": 12554,
+     "title": "The All-New Super Friends Hour",
+     "year": 1977,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    },
+    {
      "tvmazeId": 6009,
      "title": "Challenge of the SuperFriends",
      "year": 1978,
-     "storyOrder": 2,
-     "releaseOrder": 2
+     "storyOrder": 3,
+     "releaseOrder": 3
     },
     {
      "tvmazeId": 22104,
      "title": "The World's Greatest Super Friends!",
      "year": 1979,
-     "storyOrder": 3,
-     "releaseOrder": 3
+     "storyOrder": 4,
+     "releaseOrder": 4
+    },
+    {
+     "tvmazeId": 47272,
+     "title": "Super Friends",
+     "year": 1980,
+     "storyOrder": 5,
+     "releaseOrder": 5
     },
     {
      "tvmazeId": 12553,
      "title": "Super Friends: The Legendary Super Powers Show",
      "year": 1984,
-     "storyOrder": 4,
-     "releaseOrder": 4
+     "storyOrder": 6,
+     "releaseOrder": 6
     },
     {
      "tvmazeId": 12552,
      "title": "The Super Powers Team: Galactic Guardians",
      "year": 1985,
-     "storyOrder": 5,
-     "releaseOrder": 5
+     "storyOrder": 7,
+     "releaseOrder": 7
     }
    ]
   },
@@ -9785,7 +9953,7 @@
      "title": "Mobile Suit Gundam: The Origin - Advent of the Red Comet",
      "year": 2019,
      "storyOrder": 1,
-     "releaseOrder": 11
+     "releaseOrder": 16
     },
     {
      "tvmazeId": 5242,
@@ -9806,7 +9974,7 @@
      "title": "Gundam: Requiem for Vengeance",
      "year": 2024,
      "storyOrder": 4,
-     "releaseOrder": 12
+     "releaseOrder": 17
     },
     {
      "tvmazeId": 52775,
@@ -9841,7 +10009,7 @@
      "title": "Mobile Suit Gundam Unicorn RE:0096",
      "year": 2016,
      "storyOrder": 9,
-     "releaseOrder": 10
+     "releaseOrder": 14
     },
     {
      "tvmazeId": 5246,
@@ -9851,25 +10019,60 @@
      "releaseOrder": 6
     },
     {
+     "tvmazeId": 59127,
+     "title": "Mobile Suit Gundam MS IGLOO: The Hidden One Year War",
+     "year": 2004,
+     "storyOrder": 11,
+     "releaseOrder": 8
+    },
+    {
+     "tvmazeId": 59126,
+     "title": "Mobile Suit Gundam MS IGLOO: Apocalypse 0079",
+     "year": 2006,
+     "storyOrder": 12,
+     "releaseOrder": 9
+    },
+    {
+     "tvmazeId": 59125,
+     "title": "Mobile Suit Gundam MS IGLOO 2: Gravity Front",
+     "year": 2008,
+     "storyOrder": 13,
+     "releaseOrder": 10
+    },
+    {
+     "tvmazeId": 59122,
+     "title": "Mobile Suit Gundam Unicorn",
+     "year": 2010,
+     "storyOrder": 14,
+     "releaseOrder": 11
+    },
+    {
      "tvmazeId": 10629,
      "title": "Mobile Suit Gundam Thunderbolt",
      "year": 2015,
-     "storyOrder": 11,
-     "releaseOrder": 9
+     "storyOrder": 15,
+     "releaseOrder": 13
     },
     {
      "tvmazeId": 5369,
      "title": "Gundam: G no Reconguista",
      "year": 2014,
-     "storyOrder": 12,
-     "releaseOrder": 8
+     "storyOrder": 16,
+     "releaseOrder": 12
+    },
+    {
+     "tvmazeId": 29668,
+     "title": "Mobile Suit Gundam Twilight AXIS",
+     "year": 2017,
+     "storyOrder": 17,
+     "releaseOrder": 15
     },
     {
      "tvmazeId": 82402,
      "title": "Mobile Suit Gundam GQuuuuuuX",
      "year": 2025,
-     "storyOrder": 13,
-     "releaseOrder": 13
+     "storyOrder": 18,
+     "releaseOrder": 18
     }
    ]
   },
@@ -9936,6 +10139,13 @@
      "year": 2019,
      "storyOrder": 3,
      "releaseOrder": 3
+    },
+    {
+     "tvmazeId": 57903,
+     "title": "Gundam Breaker: Battlogue",
+     "year": 2021,
+     "storyOrder": 4,
+     "releaseOrder": 4
     }
    ]
   },
@@ -10602,11 +10812,18 @@
      "releaseOrder": 2
     },
     {
+     "tvmazeId": 73252,
+     "title": "Victor & Hugo: Bunglers in Crime",
+     "year": 1991,
+     "storyOrder": 3,
+     "releaseOrder": 3
+    },
+    {
      "tvmazeId": 5104,
      "title": "Danger Mouse",
      "year": 2015,
-     "storyOrder": 3,
-     "releaseOrder": 3
+     "storyOrder": 4,
+     "releaseOrder": 4
     }
    ]
   },
@@ -11066,6 +11283,13 @@
      "year": 2003,
      "storyOrder": 4,
      "releaseOrder": 3
+    },
+    {
+     "tvmazeId": 36823,
+     "title": "Zoids Wild",
+     "year": 2018,
+     "storyOrder": 5,
+     "releaseOrder": 5
     }
    ]
   },
@@ -12049,46 +12273,53 @@
      "releaseOrder": 3
     },
     {
-     "tvmazeId": 7073,
-     "title": "Superman",
-     "year": 1988,
+     "tvmazeId": 33326,
+     "title": "The Superman/Aquaman Hour of Adventure",
+     "year": 1967,
      "storyOrder": 4,
      "releaseOrder": 4
     },
     {
-     "tvmazeId": 4464,
-     "title": "The Adventures of Superboy",
+     "tvmazeId": 7073,
+     "title": "Superman",
      "year": 1988,
      "storyOrder": 5,
      "releaseOrder": 5
     },
     {
+     "tvmazeId": 4464,
+     "title": "The Adventures of Superboy",
+     "year": 1988,
+     "storyOrder": 6,
+     "releaseOrder": 6
+    },
+    {
      "tvmazeId": 1323,
      "title": "Lois & Clark: The New Adventures of Superman",
      "year": 1993,
-     "storyOrder": 6,
-     "releaseOrder": 6
+     "storyOrder": 7,
+     "releaseOrder": 7
     },
     {
      "tvmazeId": 435,
      "title": "Smallville",
      "year": 2001,
-     "storyOrder": 7,
-     "releaseOrder": 7
+     "storyOrder": 8,
+     "releaseOrder": 8
     },
     {
      "tvmazeId": 3082,
      "title": "Krypton",
      "year": 2018,
-     "storyOrder": 8,
-     "releaseOrder": 8
+     "storyOrder": 9,
+     "releaseOrder": 9
     },
     {
      "tvmazeId": 55414,
      "title": "My Adventures with Superman",
      "year": 2023,
-     "storyOrder": 9,
-     "releaseOrder": 9
+     "storyOrder": 10,
+     "releaseOrder": 10
     }
    ]
   },
@@ -12147,6 +12378,13 @@
      "title": "X-Men",
      "year": 2011,
      "storyOrder": 3,
+     "releaseOrder": 4
+    },
+    {
+     "tvmazeId": 671,
+     "title": "The Avengers: Earth's Mightiest Heroes!",
+     "year": 2010,
+     "storyOrder": 4,
      "releaseOrder": 3
     }
    ]
@@ -12312,7 +12550,7 @@
      "title": "Power of Hope: Precure Full Bloom",
      "year": 2023,
      "storyOrder": 5,
-     "releaseOrder": 19
+     "releaseOrder": 20
     },
     {
      "tvmazeId": 29003,
@@ -12322,116 +12560,130 @@
      "releaseOrder": 5
     },
     {
+     "tvmazeId": 9900,
+     "title": "Heartcatch PreCure",
+     "year": 2010,
+     "storyOrder": 7,
+     "releaseOrder": 6
+    },
+    {
      "tvmazeId": 26204,
      "title": "Suite Precure",
      "year": 2011,
-     "storyOrder": 7,
-     "releaseOrder": 6
+     "storyOrder": 8,
+     "releaseOrder": 7
     },
     {
      "tvmazeId": 34202,
      "title": "Smile PreCure!",
      "year": 2012,
-     "storyOrder": 8,
-     "releaseOrder": 7
+     "storyOrder": 9,
+     "releaseOrder": 8
     },
     {
      "tvmazeId": 32715,
      "title": "DokiDoki! PreCure",
      "year": 2013,
-     "storyOrder": 9,
-     "releaseOrder": 8
+     "storyOrder": 10,
+     "releaseOrder": 9
     },
     {
      "tvmazeId": 10106,
      "title": "Happiness Charge Precure!",
      "year": 2014,
-     "storyOrder": 10,
-     "releaseOrder": 9
+     "storyOrder": 11,
+     "releaseOrder": 10
     },
     {
      "tvmazeId": 26073,
      "title": "Go! Princess Precure",
      "year": 2015,
-     "storyOrder": 11,
-     "releaseOrder": 10
+     "storyOrder": 12,
+     "releaseOrder": 11
     },
     {
      "tvmazeId": 12612,
      "title": "Maho Girls Precure!",
      "year": 2016,
-     "storyOrder": 12,
-     "releaseOrder": 11
+     "storyOrder": 13,
+     "releaseOrder": 12
     },
     {
      "tvmazeId": 24380,
      "title": "Kirakira☆Precure A La Mode",
      "year": 2017,
-     "storyOrder": 13,
-     "releaseOrder": 12
+     "storyOrder": 14,
+     "releaseOrder": 13
     },
     {
      "tvmazeId": 34748,
      "title": "Hugtto! Precure",
      "year": 2018,
-     "storyOrder": 14,
-     "releaseOrder": 13
+     "storyOrder": 15,
+     "releaseOrder": 14
     },
     {
      "tvmazeId": 43470,
      "title": "Star☆Twinkle Precure",
      "year": 2019,
-     "storyOrder": 15,
-     "releaseOrder": 14
+     "storyOrder": 16,
+     "releaseOrder": 15
     },
     {
      "tvmazeId": 45204,
      "title": "Healin' Good♡Pretty Cure",
      "year": 2020,
-     "storyOrder": 16,
-     "releaseOrder": 15
+     "storyOrder": 17,
+     "releaseOrder": 16
     },
     {
      "tvmazeId": 53052,
      "title": "Tropical-Rouge! Pretty Cure",
      "year": 2021,
-     "storyOrder": 17,
-     "releaseOrder": 16
+     "storyOrder": 18,
+     "releaseOrder": 17
     },
     {
      "tvmazeId": 62634,
      "title": "Delicious Party Pretty Cure",
      "year": 2022,
-     "storyOrder": 18,
-     "releaseOrder": 17
+     "storyOrder": 19,
+     "releaseOrder": 18
     },
     {
      "tvmazeId": 68232,
      "title": "Hirogaru Sky! Precure",
      "year": 2023,
-     "storyOrder": 19,
-     "releaseOrder": 18
+     "storyOrder": 20,
+     "releaseOrder": 19
     },
     {
      "tvmazeId": 73866,
      "title": "Wonderful Precure!",
      "year": 2024,
-     "storyOrder": 20,
-     "releaseOrder": 20
+     "storyOrder": 21,
+     "releaseOrder": 21
     },
     {
      "tvmazeId": 82200,
      "title": "You and Idol Precure♪",
      "year": 2025,
-     "storyOrder": 21,
-     "releaseOrder": 21
+     "storyOrder": 22,
+     "releaseOrder": 22
     },
     {
      "tvmazeId": 89796,
      "title": "Star Detective Precure",
      "year": 2026,
-     "storyOrder": 22,
-     "releaseOrder": 22
+     "storyOrder": 23,
+     "releaseOrder": 24
+    },
+    {
+     "tvmazeId": 89757,
+     "title": "PetitCure: Precure Fairies",
+     "year": 2025,
+     "storyOrder": 24,
+     "releaseOrder": 23
     }
    ]
   },
@@ -12524,6 +12776,13 @@
      "year": 2025,
      "storyOrder": 4,
      "releaseOrder": 3
+    },
+    {
+     "tvmazeId": 79634,
+     "title": "Ghosts Australia",
+     "year": 2025,
+     "storyOrder": 5,
+     "releaseOrder": 5
     }
    ]
   },
@@ -13468,11 +13727,32 @@
      "releaseOrder": 1
     },
     {
+     "tvmazeId": 19475,
+     "title": "PopPixie",
+     "year": 2011,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 22651,
+     "title": "World of Winx",
+     "year": 2016,
+     "storyOrder": 3,
+     "releaseOrder": 3
+    },
+    {
+     "tvmazeId": 43917,
+     "title": "Fate: The Winx Saga",
+     "year": 2021,
+     "storyOrder": 4,
+     "releaseOrder": 4
+    },
+    {
      "tvmazeId": 87081,
      "title": "Winx Club: The Magic is Back",
      "year": 2025,
-     "storyOrder": 2,
-     "releaseOrder": 2
+     "storyOrder": 5,
+     "releaseOrder": 5
     }
    ]
   },
@@ -13494,11 +13774,18 @@
      "releaseOrder": 1
     },
     {
+     "tvmazeId": 2487,
+     "title": "Mighty Med",
+     "year": 2013,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    },
+    {
      "tvmazeId": 6025,
      "title": "Lab Rats: Elite Force",
      "year": 2016,
-     "storyOrder": 2,
-     "releaseOrder": 2
+     "storyOrder": 3,
+     "releaseOrder": 3
     }
    ]
   },
@@ -13769,6 +14056,13 @@
      "title": "Den som dræber - Fanget af mørket",
      "year": 2019,
      "storyOrder": 2,
+     "releaseOrder": 3
+    },
+    {
+     "tvmazeId": 1769,
+     "title": "Those Who Kill",
+     "year": 2014,
+     "storyOrder": 3,
      "releaseOrder": 2
     }
    ]
@@ -13788,7 +14082,7 @@
      "title": "A Pup Named Scooby-Doo",
      "year": 1988,
      "storyOrder": 1,
-     "releaseOrder": 6
+     "releaseOrder": 10
     },
     {
      "tvmazeId": 3358,
@@ -13805,67 +14099,95 @@
      "releaseOrder": 2
     },
     {
+     "tvmazeId": 12807,
+     "title": "The Scooby-Doo Show",
+     "year": 1976,
+     "storyOrder": 4,
+     "releaseOrder": 3
+    },
+    {
      "tvmazeId": 8715,
      "title": "Laff-a-Lympics",
      "year": 1977,
-     "storyOrder": 4,
-     "releaseOrder": 3
+     "storyOrder": 5,
+     "releaseOrder": 4
+    },
+    {
+     "tvmazeId": 53331,
+     "title": "Scooby-Doo, Where Are You!",
+     "year": 1978,
+     "storyOrder": 6,
+     "releaseOrder": 5
+    },
+    {
+     "tvmazeId": 53332,
+     "title": "Scooby-Doo and Scrappy-Doo",
+     "year": 1979,
+     "storyOrder": 7,
+     "releaseOrder": 6
+    },
+    {
+     "tvmazeId": 32036,
+     "title": "Scooby-Doo! and Scrappy-Doo!",
+     "year": 1980,
+     "storyOrder": 8,
+     "releaseOrder": 7
     },
     {
      "tvmazeId": 12836,
      "title": "The New Scooby-Doo Mysteries",
      "year": 1983,
-     "storyOrder": 5,
-     "releaseOrder": 4
+     "storyOrder": 9,
+     "releaseOrder": 8
     },
     {
      "tvmazeId": 7452,
      "title": "The 13 Ghosts of Scooby-Doo",
      "year": 1985,
-     "storyOrder": 6,
-     "releaseOrder": 5
+     "storyOrder": 10,
+     "releaseOrder": 9
     },
     {
      "tvmazeId": 7593,
      "title": "What's New Scooby-Doo?",
      "year": 2002,
-     "storyOrder": 7,
-     "releaseOrder": 7
+     "storyOrder": 11,
+     "releaseOrder": 11
     },
     {
      "tvmazeId": 12810,
      "title": "Shaggy & Scooby-Doo Get a Clue",
      "year": 2006,
-     "storyOrder": 8,
-     "releaseOrder": 8
+     "storyOrder": 12,
+     "releaseOrder": 12
     },
     {
      "tvmazeId": 2711,
      "title": "Scooby-Doo! Mystery Incorporated",
      "year": 2010,
-     "storyOrder": 9,
-     "releaseOrder": 9
+     "storyOrder": 13,
+     "releaseOrder": 13
     },
     {
      "tvmazeId": 5682,
      "title": "Be Cool Scooby-Doo!",
      "year": 2015,
-     "storyOrder": 10,
-     "releaseOrder": 10
+     "storyOrder": 14,
+     "releaseOrder": 14
     },
     {
      "tvmazeId": 36845,
      "title": "Scooby-Doo and Guess Who?",
      "year": 2019,
-     "storyOrder": 11,
-     "releaseOrder": 11
+     "storyOrder": 15,
+     "releaseOrder": 15
     },
     {
      "tvmazeId": 53473,
      "title": "Velma",
      "year": 2023,
-     "storyOrder": 12,
-     "releaseOrder": 12
+     "storyOrder": 16,
+     "releaseOrder": 16
     }
    ]
   },
@@ -13891,6 +14213,20 @@
      "title": "Bleach: Thousand-Year Blood War",
      "year": 2022,
      "storyOrder": 2,
+     "releaseOrder": 3
+    },
+    {
+     "tvmazeId": 73485,
+     "title": "Burn the Witch #0.8",
+     "year": 2023,
+     "storyOrder": 3,
+     "releaseOrder": 4
+    },
+    {
+     "tvmazeId": 50894,
+     "title": "Burn the Witch",
+     "year": 2020,
+     "storyOrder": 4,
      "releaseOrder": 2
     }
    ]
@@ -14252,32 +14588,46 @@
      "releaseOrder": 2
     },
     {
+     "tvmazeId": 18666,
+     "title": "Sonic Underground",
+     "year": 1999,
+     "storyOrder": 3,
+     "releaseOrder": 3
+    },
+    {
      "tvmazeId": 7646,
      "title": "Sonic X",
      "year": 2003,
-     "storyOrder": 3,
-     "releaseOrder": 3
+     "storyOrder": 4,
+     "releaseOrder": 4
     },
     {
      "tvmazeId": 489,
      "title": "Sonic Boom",
      "year": 2014,
-     "storyOrder": 4,
-     "releaseOrder": 4
+     "storyOrder": 5,
+     "releaseOrder": 5
     },
     {
      "tvmazeId": 55518,
      "title": "Sonic Mania Adventures",
      "year": 2018,
-     "storyOrder": 5,
-     "releaseOrder": 5
+     "storyOrder": 6,
+     "releaseOrder": 6
     },
     {
      "tvmazeId": 53242,
      "title": "Sonic Prime",
      "year": 2022,
-     "storyOrder": 6,
-     "releaseOrder": 6
+     "storyOrder": 7,
+     "releaseOrder": 7
+    },
+    {
+     "tvmazeId": 60808,
+     "title": "Knuckles",
+     "year": 2024,
+     "storyOrder": 8,
+     "releaseOrder": 8
     }
    ]
   },
@@ -14448,6 +14798,20 @@
      "year": 2007,
      "storyOrder": 3,
      "releaseOrder": 3
+    },
+    {
+     "tvmazeId": 28860,
+     "title": "Casualty 1907",
+     "year": 2008,
+     "storyOrder": 4,
+     "releaseOrder": 4
+    },
+    {
+     "tvmazeId": 27602,
+     "title": "Casualty 1909",
+     "year": 2009,
+     "storyOrder": 5,
+     "releaseOrder": 5
     }
    ]
   },
@@ -14702,18 +15066,32 @@
      "releaseOrder": 3
     },
     {
-     "tvmazeId": 66807,
-     "title": "BeyWarriors: Cyborg",
+     "tvmazeId": 40525,
+     "title": "BeyWarriors: BeyRaiderz",
      "year": 2014,
      "storyOrder": 4,
      "releaseOrder": 4
     },
     {
+     "tvmazeId": 66807,
+     "title": "BeyWarriors: Cyborg",
+     "year": 2014,
+     "storyOrder": 5,
+     "releaseOrder": 5
+    },
+    {
      "tvmazeId": 86094,
      "title": "Beyblade Burst",
      "year": 2016,
-     "storyOrder": 5,
-     "releaseOrder": 5
+     "storyOrder": 6,
+     "releaseOrder": 6
+    },
+    {
+     "tvmazeId": 71763,
+     "title": "BEYBLADE X",
+     "year": 2023,
+     "storyOrder": 7,
+     "releaseOrder": 7
     }
    ]
   },
@@ -14761,32 +15139,53 @@
    "notes": [],
    "shows": [
     {
+     "tvmazeId": 8519,
+     "title": "Peanuts",
+     "year": 1965,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
      "tvmazeId": 8206,
      "title": "The Charlie Brown and Snoopy Show",
      "year": 1983,
-     "storyOrder": 1,
-     "releaseOrder": 1
+     "storyOrder": 2,
+     "releaseOrder": 2
     },
     {
      "tvmazeId": 8521,
      "title": "This is America, Charlie Brown",
      "year": 1988,
-     "storyOrder": 2,
-     "releaseOrder": 2
+     "storyOrder": 3,
+     "releaseOrder": 3
+    },
+    {
+     "tvmazeId": 16821,
+     "title": "Peanuts",
+     "year": 2016,
+     "storyOrder": 4,
+     "releaseOrder": 4
     },
     {
      "tvmazeId": 43789,
      "title": "Snoopy in Space",
      "year": 2019,
-     "storyOrder": 3,
-     "releaseOrder": 3
+     "storyOrder": 5,
+     "releaseOrder": 5
     },
     {
      "tvmazeId": 50901,
      "title": "The Snoopy Show",
      "year": 2021,
-     "storyOrder": 4,
-     "releaseOrder": 4
+     "storyOrder": 6,
+     "releaseOrder": 6
+    },
+    {
+     "tvmazeId": 68804,
+     "title": "Camp Snoopy",
+     "year": 2024,
+     "storyOrder": 7,
+     "releaseOrder": 7
     }
    ]
   },
@@ -15062,11 +15461,18 @@
      "releaseOrder": 1
     },
     {
+     "tvmazeId": 18062,
+     "title": "Tales from the Cryptkeeper",
+     "year": 1993,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    },
+    {
      "tvmazeId": 16893,
      "title": "Perversions of Science",
      "year": 1997,
-     "storyOrder": 2,
-     "releaseOrder": 2
+     "storyOrder": 3,
+     "releaseOrder": 3
     }
    ]
   },
@@ -15281,6 +15687,13 @@
      "year": 2023,
      "storyOrder": 6,
      "releaseOrder": 6
+    },
+    {
+     "tvmazeId": 79122,
+     "title": "Barbie Mysteries",
+     "year": 2024,
+     "storyOrder": 7,
+     "releaseOrder": 7
     }
    ]
   },
@@ -15295,18 +15708,25 @@
    "notes": [],
    "shows": [
     {
+     "tvmazeId": 55628,
+     "title": "Toy Story Treats",
+     "year": 1996,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
      "tvmazeId": 9703,
      "title": "Buzz Lightyear of Star Command",
      "year": 2000,
-     "storyOrder": 1,
-     "releaseOrder": 1
+     "storyOrder": 2,
+     "releaseOrder": 2
     },
     {
      "tvmazeId": 41754,
      "title": "Forky Asks a Question",
      "year": 2019,
-     "storyOrder": 2,
-     "releaseOrder": 2
+     "storyOrder": 3,
+     "releaseOrder": 3
     }
    ]
   },
@@ -15644,6 +16064,13 @@
      "year": 2014,
      "storyOrder": 3,
      "releaseOrder": 3
+    },
+    {
+     "tvmazeId": 34281,
+     "title": "Persona 5: The Animation",
+     "year": 2018,
+     "storyOrder": 4,
+     "releaseOrder": 4
     }
    ]
   },
@@ -16049,18 +16476,32 @@
      "releaseOrder": 1
     },
     {
+     "tvmazeId": 18023,
+     "title": "Love Live! Sunshine!!",
+     "year": 2016,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    },
+    {
      "tvmazeId": 50913,
      "title": "Love Live! Nijigasaki High School Idol Club",
      "year": 2020,
-     "storyOrder": 2,
-     "releaseOrder": 2
+     "storyOrder": 3,
+     "releaseOrder": 3
     },
     {
      "tvmazeId": 56491,
      "title": "Love Live! Superstar!!",
      "year": 2021,
-     "storyOrder": 3,
-     "releaseOrder": 3
+     "storyOrder": 4,
+     "releaseOrder": 4
+    },
+    {
+     "tvmazeId": 67502,
+     "title": "YOHANE THE PARHELION -SUNSHINE in the MIRROR",
+     "year": 2023,
+     "storyOrder": 5,
+     "releaseOrder": 5
     }
    ]
   },
@@ -16089,25 +16530,53 @@
      "releaseOrder": 2
     },
     {
+     "tvmazeId": 68541,
+     "title": "Puchimas!: Petit iDOLM@STER",
+     "year": 2013,
+     "storyOrder": 3,
+     "releaseOrder": 3
+    },
+    {
      "tvmazeId": 5038,
      "title": "Idolmaster: Cinderella Girls",
      "year": 2015,
-     "storyOrder": 3,
-     "releaseOrder": 3
+     "storyOrder": 4,
+     "releaseOrder": 4
     },
     {
      "tvmazeId": 26169,
      "title": "The Idolm@ster Cinderella Girls Gekijou",
      "year": 2017,
-     "storyOrder": 4,
-     "releaseOrder": 4
+     "storyOrder": 5,
+     "releaseOrder": 5
     },
     {
      "tvmazeId": 30673,
      "title": "The iDOLM@STER SideM",
      "year": 2017,
-     "storyOrder": 5,
-     "releaseOrder": 5
+     "storyOrder": 6,
+     "releaseOrder": 6
+    },
+    {
+     "tvmazeId": 68542,
+     "title": "THE iDOLM@STER Cinderella Girls U149",
+     "year": 2023,
+     "storyOrder": 7,
+     "releaseOrder": 7
+    },
+    {
+     "tvmazeId": 71786,
+     "title": "The IDOLM@STER Million Live!",
+     "year": 2023,
+     "storyOrder": 8,
+     "releaseOrder": 8
+    },
+    {
+     "tvmazeId": 75513,
+     "title": "The iDOLM@STER Shiny Colors",
+     "year": 2024,
+     "storyOrder": 9,
+     "releaseOrder": 9
     }
    ]
   },
@@ -16188,11 +16657,25 @@
      "releaseOrder": 2
     },
     {
+     "tvmazeId": 35011,
+     "title": "Aikatsu Friends!",
+     "year": 2018,
+     "storyOrder": 3,
+     "releaseOrder": 3
+    },
+    {
+     "tvmazeId": 43608,
+     "title": "Aikatsu on Parade!",
+     "year": 2019,
+     "storyOrder": 4,
+     "releaseOrder": 4
+    },
+    {
      "tvmazeId": 50493,
      "title": "Aikatsu Planet!",
      "year": 2021,
-     "storyOrder": 3,
-     "releaseOrder": 3
+     "storyOrder": 5,
+     "releaseOrder": 5
     }
    ]
   },
@@ -16247,32 +16730,53 @@
    "notes": [],
    "shows": [
     {
+     "tvmazeId": 18610,
+     "title": "Dead Man's Walk",
+     "year": 1996,
+     "storyOrder": 1,
+     "releaseOrder": 6
+    },
+    {
      "tvmazeId": 8422,
      "title": "Comanche Moon",
      "year": 2008,
-     "storyOrder": 1,
-     "releaseOrder": 4
+     "storyOrder": 2,
+     "releaseOrder": 7
     },
     {
      "tvmazeId": 7845,
      "title": "Lonesome Dove",
      "year": 1989,
-     "storyOrder": 2,
+     "storyOrder": 3,
      "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 8426,
+     "title": "Return to Lonesome Dove",
+     "year": 1993,
+     "storyOrder": 4,
+     "releaseOrder": 2
     },
     {
      "tvmazeId": 8853,
      "title": "Lonesome Dove: The Series",
      "year": 1994,
-     "storyOrder": 3,
-     "releaseOrder": 2
+     "storyOrder": 5,
+     "releaseOrder": 3
     },
     {
      "tvmazeId": 8854,
      "title": "Lonesome Dove: The Outlaw Years",
      "year": 1995,
-     "storyOrder": 4,
-     "releaseOrder": 3
+     "storyOrder": 6,
+     "releaseOrder": 4
+    },
+    {
+     "tvmazeId": 14558,
+     "title": "Streets of Laredo",
+     "year": 1995,
+     "storyOrder": 7,
+     "releaseOrder": 5
     }
    ]
   },
@@ -16589,32 +17093,46 @@
      "releaseOrder": 1
     },
     {
+     "tvmazeId": 60636,
+     "title": "Battle Spirits: Shounen Gekiha Dan",
+     "year": 2009,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 60637,
+     "title": "Battle Spirits: Brave",
+     "year": 2010,
+     "storyOrder": 3,
+     "releaseOrder": 3
+    },
+    {
      "tvmazeId": 60638,
      "title": "Battle Spirits: Heroes",
      "year": 2011,
-     "storyOrder": 2,
-     "releaseOrder": 2
+     "storyOrder": 4,
+     "releaseOrder": 4
     },
     {
      "tvmazeId": 48607,
      "title": "Battle Spirits: Sword Eyes",
      "year": 2012,
-     "storyOrder": 3,
-     "releaseOrder": 3
+     "storyOrder": 5,
+     "releaseOrder": 5
     },
     {
      "tvmazeId": 8691,
      "title": "Battle Spirits: Burning Soul",
      "year": 2015,
-     "storyOrder": 4,
-     "releaseOrder": 4
+     "storyOrder": 6,
+     "releaseOrder": 6
     },
     {
      "tvmazeId": 94601,
      "title": "Battle Spirits [Re]: The Sky of the Absolute Realm",
      "year": 2026,
-     "storyOrder": 5,
-     "releaseOrder": 5
+     "storyOrder": 7,
+     "releaseOrder": 7
     }
    ]
   },
@@ -16721,11 +17239,18 @@
      "releaseOrder": 1
     },
     {
+     "tvmazeId": 11917,
+     "title": "Lost & Found Music Studios",
+     "year": 2015,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    },
+    {
      "tvmazeId": 87930,
      "title": "The Next Step: Cheer",
      "year": 2026,
-     "storyOrder": 2,
-     "releaseOrder": 2
+     "storyOrder": 3,
+     "releaseOrder": 3
     }
    ]
   },
@@ -16799,18 +17324,25 @@
    "notes": [],
    "shows": [
     {
+     "tvmazeId": 36114,
+     "title": "That Peter Kay Thing",
+     "year": 2000,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
      "tvmazeId": 6089,
      "title": "Phoenix Nights",
      "year": 2001,
-     "storyOrder": 1,
-     "releaseOrder": 1
+     "storyOrder": 2,
+     "releaseOrder": 2
     },
     {
      "tvmazeId": 9173,
      "title": "Max & Paddy's Road to Nowhere",
      "year": 2004,
-     "storyOrder": 2,
-     "releaseOrder": 2
+     "storyOrder": 3,
+     "releaseOrder": 3
     }
    ]
   },
@@ -17099,6 +17631,13 @@
      "year": 2014,
      "storyOrder": 2,
      "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 25336,
+     "title": "VeggieTales in the City",
+     "year": 2017,
+     "storyOrder": 3,
+     "releaseOrder": 3
     }
    ]
   },
@@ -18989,11 +19528,18 @@
      "releaseOrder": 5
     },
     {
-     "tvmazeId": 60090,
-     "title": "Monarch: Legacy of Monsters",
+     "tvmazeId": 53162,
+     "title": "Skull Island",
      "year": 2023,
      "storyOrder": 6,
      "releaseOrder": 6
+    },
+    {
+     "tvmazeId": 60090,
+     "title": "Monarch: Legacy of Monsters",
+     "year": 2023,
+     "storyOrder": 7,
+     "releaseOrder": 7
     }
    ]
   },
@@ -19553,18 +20099,25 @@
    "notes": [],
    "shows": [
     {
+     "tvmazeId": 54918,
+     "title": "Ronja Rövardotter",
+     "year": 1986,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
      "tvmazeId": 16619,
      "title": "Sanzoku no Musume Ronja",
      "year": 2014,
-     "storyOrder": 1,
-     "releaseOrder": 1
+     "storyOrder": 2,
+     "releaseOrder": 2
     },
     {
      "tvmazeId": 57425,
      "title": "Ronja Rövardotter",
      "year": 2024,
-     "storyOrder": 2,
-     "releaseOrder": 2
+     "storyOrder": 3,
+     "releaseOrder": 3
     }
    ]
   },
@@ -20186,6 +20739,13 @@
      "year": 2014,
      "storyOrder": 4,
      "releaseOrder": 4
+    },
+    {
+     "tvmazeId": 79058,
+     "title": "Taqnvac Ser",
+     "year": 2016,
+     "storyOrder": 5,
+     "releaseOrder": 5
     }
    ]
   },
@@ -20278,6 +20838,20 @@
      "year": 2006,
      "storyOrder": 3,
      "releaseOrder": 3
+    },
+    {
+     "tvmazeId": 76492,
+     "title": "El Chapulín Colorado Animado",
+     "year": 2015,
+     "storyOrder": 4,
+     "releaseOrder": 4
+    },
+    {
+     "tvmazeId": 84628,
+     "title": "Chespirito: Sin Querer Queriendo",
+     "year": 2025,
+     "storyOrder": 5,
+     "releaseOrder": 5
     }
    ]
   },
@@ -20487,39 +21061,74 @@
      "releaseOrder": 3
     },
     {
+     "tvmazeId": 66336,
+     "title": "Archie's Funhouse",
+     "year": 1970,
+     "storyOrder": 4,
+     "releaseOrder": 4
+    },
+    {
+     "tvmazeId": 72177,
+     "title": "Archie's TV Funnies",
+     "year": 1971,
+     "storyOrder": 5,
+     "releaseOrder": 5
+    },
+    {
+     "tvmazeId": 72189,
+     "title": "The U.S. of Archie",
+     "year": 1974,
+     "storyOrder": 6,
+     "releaseOrder": 6
+    },
+    {
+     "tvmazeId": 63281,
+     "title": "The New Archie and Sabrina Hour",
+     "year": 1977,
+     "storyOrder": 7,
+     "releaseOrder": 7
+    },
+    {
      "tvmazeId": 37929,
      "title": "The New Archies",
      "year": 1987,
-     "storyOrder": 4,
-     "releaseOrder": 4
+     "storyOrder": 8,
+     "releaseOrder": 8
     },
     {
      "tvmazeId": 976,
      "title": "Sabrina the Teenage Witch",
      "year": 1996,
-     "storyOrder": 5,
-     "releaseOrder": 5
+     "storyOrder": 9,
+     "releaseOrder": 9
     },
     {
      "tvmazeId": 18505,
      "title": "Sabrina: The Animated Series",
      "year": 1999,
-     "storyOrder": 6,
-     "releaseOrder": 6
+     "storyOrder": 10,
+     "releaseOrder": 10
+    },
+    {
+     "tvmazeId": 15919,
+     "title": "Archie's Weird Mysteries",
+     "year": 1999,
+     "storyOrder": 11,
+     "releaseOrder": 11
     },
     {
      "tvmazeId": 18510,
      "title": "Sabrina's Secret Life",
      "year": 2003,
-     "storyOrder": 7,
-     "releaseOrder": 7
+     "storyOrder": 12,
+     "releaseOrder": 12
     },
     {
      "tvmazeId": 12469,
      "title": "Sabrina: Secrets of a Teenage Witch",
      "year": 2013,
-     "storyOrder": 8,
-     "releaseOrder": 8
+     "storyOrder": 13,
+     "releaseOrder": 13
     }
    ]
   },
@@ -20682,14 +21291,21 @@
      "title": "Sanford Arms",
      "year": 1977,
      "storyOrder": 3,
-     "releaseOrder": 3
+     "releaseOrder": 4
     },
     {
      "tvmazeId": 7600,
      "title": "Sanford",
      "year": 1980,
      "storyOrder": 4,
-     "releaseOrder": 4
+     "releaseOrder": 5
+    },
+    {
+     "tvmazeId": 7599,
+     "title": "Grady",
+     "year": 1975,
+     "storyOrder": 5,
+     "releaseOrder": 3
     }
    ]
   },
@@ -20770,11 +21386,18 @@
      "releaseOrder": 1
     },
     {
+     "tvmazeId": 3922,
+     "title": "Señora Acero",
+     "year": 2014,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    },
+    {
      "tvmazeId": 23098,
      "title": "El Chema",
      "year": 2016,
-     "storyOrder": 2,
-     "releaseOrder": 2
+     "storyOrder": 3,
+     "releaseOrder": 3
     }
    ]
   },
@@ -21778,11 +22401,18 @@
      "releaseOrder": 1
     },
     {
+     "tvmazeId": 1901,
+     "title": "Honey West",
+     "year": 1965,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    },
+    {
      "tvmazeId": 6992,
      "title": "Burke's Law",
      "year": 1994,
-     "storyOrder": 2,
-     "releaseOrder": 2
+     "storyOrder": 3,
+     "releaseOrder": 3
     }
    ]
   },
@@ -22104,6 +22734,13 @@
      "year": 2011,
      "storyOrder": 2,
      "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 1124,
+     "title": "Becoming Human",
+     "year": 2011,
+     "storyOrder": 3,
+     "releaseOrder": 3
     }
    ]
   },
@@ -22215,6 +22852,13 @@
      "year": 2008,
      "storyOrder": 3,
      "releaseOrder": 3
+    },
+    {
+     "tvmazeId": 39906,
+     "title": "Young Wallander",
+     "year": 2020,
+     "storyOrder": 4,
+     "releaseOrder": 4
     }
    ]
   },
@@ -22373,11 +23017,18 @@
      "releaseOrder": 1
     },
     {
+     "tvmazeId": 35197,
+     "title": "Billy",
+     "year": 1992,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    },
+    {
      "tvmazeId": 48015,
      "title": "Head of the Class",
      "year": 2021,
-     "storyOrder": 2,
-     "releaseOrder": 2
+     "storyOrder": 3,
+     "releaseOrder": 3
     }
    ]
   },
@@ -22637,11 +23288,18 @@
      "releaseOrder": 1
     },
     {
+     "tvmazeId": 56598,
+     "title": "Richie Brockelman, Private Eye",
+     "year": 1978,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    },
+    {
      "tvmazeId": 90324,
      "title": "The Rockford Files",
      "year": 2027,
-     "storyOrder": 2,
-     "releaseOrder": 2
+     "storyOrder": 3,
+     "releaseOrder": 3
     }
    ]
   },
@@ -23031,11 +23689,18 @@
      "releaseOrder": 1
     },
     {
+     "tvmazeId": 44281,
+     "title": "Amy Prentiss",
+     "year": 1974,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    },
+    {
      "tvmazeId": 1245,
      "title": "Ironside",
      "year": 2013,
-     "storyOrder": 2,
-     "releaseOrder": 2
+     "storyOrder": 3,
+     "releaseOrder": 3
     }
    ]
   },
@@ -23121,6 +23786,13 @@
      "year": 2014,
      "storyOrder": 2,
      "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 8643,
+     "title": "Malaterra",
+     "year": 2015,
+     "storyOrder": 3,
+     "releaseOrder": 3
     }
    ]
   },
@@ -23451,6 +24123,13 @@
      "year": 1980,
      "storyOrder": 2,
      "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 29705,
+     "title": "The Dukes",
+     "year": 1983,
+     "storyOrder": 3,
+     "releaseOrder": 3
     }
    ]
   },
@@ -23611,11 +24290,25 @@
      "releaseOrder": 1
     },
     {
+     "tvmazeId": 41942,
+     "title": "Lassie's Rescue Rangers",
+     "year": 1973,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 6320,
+     "title": "The New Lassie",
+     "year": 1989,
+     "storyOrder": 3,
+     "releaseOrder": 3
+    },
+    {
      "tvmazeId": 56587,
      "title": "Lassie",
      "year": 1997,
-     "storyOrder": 2,
-     "releaseOrder": 2
+     "storyOrder": 4,
+     "releaseOrder": 4
     }
    ]
   },
@@ -24036,11 +24729,25 @@
      "releaseOrder": 2
     },
     {
+     "tvmazeId": 41941,
+     "title": "Mission: Magic!",
+     "year": 1973,
+     "storyOrder": 3,
+     "releaseOrder": 3
+    },
+    {
+     "tvmazeId": 41947,
+     "title": "The Brady Brides",
+     "year": 1981,
+     "storyOrder": 4,
+     "releaseOrder": 4
+    },
+    {
      "tvmazeId": 50725,
      "title": "The Bradys",
      "year": 1990,
-     "storyOrder": 3,
-     "releaseOrder": 3
+     "storyOrder": 5,
+     "releaseOrder": 5
     }
    ]
   },
@@ -24322,6 +25029,13 @@
      "year": 1971,
      "storyOrder": 4,
      "releaseOrder": 4
+    },
+    {
+     "tvmazeId": 33080,
+     "title": "Second Verdict",
+     "year": 1976,
+     "storyOrder": 5,
+     "releaseOrder": 5
     }
    ]
   },
@@ -25748,11 +26462,18 @@
      "releaseOrder": 1
     },
     {
+     "tvmazeId": 73727,
+     "title": "Conan and the Young Warriors",
+     "year": 1994,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    },
+    {
      "tvmazeId": 8962,
      "title": "Conan the Adventurer",
      "year": 1997,
-     "storyOrder": 2,
-     "releaseOrder": 2
+     "storyOrder": 3,
+     "releaseOrder": 3
     }
    ]
   },
@@ -25852,11 +26573,18 @@
      "releaseOrder": 1
     },
     {
+     "tvmazeId": 27656,
+     "title": "Family Dog",
+     "year": 1993,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    },
+    {
      "tvmazeId": 28723,
      "title": "Amazing Stories",
      "year": 2020,
-     "storyOrder": 2,
-     "releaseOrder": 2
+     "storyOrder": 3,
+     "releaseOrder": 3
     }
    ]
   },
@@ -26163,6 +26891,13 @@
      "title": "The Partridge Family, 2200 A.D.",
      "year": 1974,
      "storyOrder": 2,
+     "releaseOrder": 3
+    },
+    {
+     "tvmazeId": 64752,
+     "title": "Getting Together",
+     "year": 1971,
+     "storyOrder": 3,
      "releaseOrder": 2
     }
    ]
@@ -28138,6 +28873,13 @@
      "year": 2003,
      "storyOrder": 3,
      "releaseOrder": 3
+    },
+    {
+     "tvmazeId": 66998,
+     "title": "Pluto",
+     "year": 2023,
+     "storyOrder": 4,
+     "releaseOrder": 4
     }
    ]
   },
@@ -28578,25 +29320,46 @@
      "releaseOrder": 4
     },
     {
+     "tvmazeId": 89701,
+     "title": "Ultraman Jîdo",
+     "year": 2017,
+     "storyOrder": 5,
+     "releaseOrder": 5
+    },
+    {
      "tvmazeId": 95667,
      "title": "Ultraman Arc",
      "year": 2024,
-     "storyOrder": 5,
-     "releaseOrder": 7
+     "storyOrder": 6,
+     "releaseOrder": 10
     },
     {
      "tvmazeId": 39878,
      "title": "Ultraman",
      "year": 2019,
-     "storyOrder": 6,
-     "releaseOrder": 5
+     "storyOrder": 7,
+     "releaseOrder": 6
     },
     {
      "tvmazeId": 44449,
      "title": "Ultraman: The Kaiju Step",
      "year": 2019,
-     "storyOrder": 7,
-     "releaseOrder": 6
+     "storyOrder": 8,
+     "releaseOrder": 7
+    },
+    {
+     "tvmazeId": 52148,
+     "title": "Ultra Galaxy Fight: The Absolute Conspiracy",
+     "year": 2020,
+     "storyOrder": 9,
+     "releaseOrder": 8
+    },
+    {
+     "tvmazeId": 65811,
+     "title": "Ultra Galaxy Fight: The Destined Crossroad",
+     "year": 2022,
+     "storyOrder": 10,
+     "releaseOrder": 9
     }
    ]
   },
@@ -29668,11 +30431,18 @@
      "releaseOrder": 1
     },
     {
+     "tvmazeId": 72142,
+     "title": "The New Adventures of Speed Racer",
+     "year": 1993,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    },
+    {
      "tvmazeId": 32458,
      "title": "Speed Racer: The Next Generation",
      "year": 2008,
-     "storyOrder": 2,
-     "releaseOrder": 2
+     "storyOrder": 3,
+     "releaseOrder": 3
     }
    ]
   },
@@ -31347,53 +32117,74 @@
    "notes": [],
    "shows": [
     {
+     "tvmazeId": 18963,
+     "title": "The New Tom & Jerry Show",
+     "year": 1975,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
      "tvmazeId": 18964,
      "title": "The Tom and Jerry Comedy Show",
      "year": 1980,
-     "storyOrder": 1,
-     "releaseOrder": 1
+     "storyOrder": 2,
+     "releaseOrder": 2
     },
     {
      "tvmazeId": 4584,
      "title": "Tom & Jerry Kids Show",
      "year": 1990,
-     "storyOrder": 2,
-     "releaseOrder": 2
+     "storyOrder": 3,
+     "releaseOrder": 3
     },
     {
      "tvmazeId": 12177,
      "title": "Droopy: Master Detective",
      "year": 1993,
-     "storyOrder": 3,
-     "releaseOrder": 3
+     "storyOrder": 4,
+     "releaseOrder": 4
     },
     {
      "tvmazeId": 7358,
      "title": "Tom and Jerry Tales",
      "year": 2006,
-     "storyOrder": 4,
-     "releaseOrder": 4
+     "storyOrder": 5,
+     "releaseOrder": 5
     },
     {
      "tvmazeId": 4296,
      "title": "The Tom and Jerry Show",
      "year": 2014,
-     "storyOrder": 5,
-     "releaseOrder": 5
+     "storyOrder": 6,
+     "releaseOrder": 6
+    },
+    {
+     "tvmazeId": 53694,
+     "title": "Tom and Jerry Special Shorts",
+     "year": 2021,
+     "storyOrder": 7,
+     "releaseOrder": 7
     },
     {
      "tvmazeId": 55833,
      "title": "Tom and Jerry in New York",
      "year": 2021,
-     "storyOrder": 6,
-     "releaseOrder": 6
+     "storyOrder": 8,
+     "releaseOrder": 8
+    },
+    {
+     "tvmazeId": 65489,
+     "title": "Tom and Jerry Gokko",
+     "year": 2022,
+     "storyOrder": 9,
+     "releaseOrder": 9
     },
     {
      "tvmazeId": 72278,
      "title": "Tom and Jerry",
      "year": 2023,
-     "storyOrder": 7,
-     "releaseOrder": 7
+     "storyOrder": 10,
+     "releaseOrder": 10
     }
    ]
   },
@@ -31577,67 +32368,74 @@
      "releaseOrder": 4
     },
     {
+     "tvmazeId": 8721,
+     "title": "Dastardly & Muttley in Their Flying Machines",
+     "year": 1969,
+     "storyOrder": 5,
+     "releaseOrder": 5
+    },
+    {
      "tvmazeId": 33400,
      "title": "Wacky Races",
      "year": 2017,
-     "storyOrder": 5,
-     "releaseOrder": 12
+     "storyOrder": 6,
+     "releaseOrder": 13
     },
     {
      "tvmazeId": 8716,
      "title": "Hong Kong Phooey",
      "year": 1974,
-     "storyOrder": 6,
-     "releaseOrder": 6
+     "storyOrder": 7,
+     "releaseOrder": 7
     },
     {
      "tvmazeId": 20361,
      "title": "Yogi's Gang",
      "year": 1973,
-     "storyOrder": 7,
-     "releaseOrder": 5
+     "storyOrder": 8,
+     "releaseOrder": 6
     },
     {
      "tvmazeId": 19420,
      "title": "Yogi's Space Race",
      "year": 1978,
-     "storyOrder": 8,
-     "releaseOrder": 7
+     "storyOrder": 9,
+     "releaseOrder": 8
     },
     {
      "tvmazeId": 53600,
      "title": "Yogi's Treasure Hunt",
      "year": 1985,
-     "storyOrder": 9,
-     "releaseOrder": 8
+     "storyOrder": 10,
+     "releaseOrder": 9
     },
     {
      "tvmazeId": 48491,
      "title": "The New Yogi Bear Show",
      "year": 1988,
-     "storyOrder": 10,
-     "releaseOrder": 9
+     "storyOrder": 11,
+     "releaseOrder": 10
     },
     {
      "tvmazeId": 65417,
      "title": "Fender Bender 500",
      "year": 1990,
-     "storyOrder": 11,
-     "releaseOrder": 10
+     "storyOrder": 12,
+     "releaseOrder": 11
     },
     {
      "tvmazeId": 79605,
      "title": "Yo Yogi!",
      "year": 1991,
-     "storyOrder": 12,
-     "releaseOrder": 11
+     "storyOrder": 13,
+     "releaseOrder": 12
     },
     {
      "tvmazeId": 44788,
      "title": "Jellystone!",
      "year": 2021,
-     "storyOrder": 13,
-     "releaseOrder": 13
+     "storyOrder": 14,
+     "releaseOrder": 14
     }
    ]
   },
@@ -31744,11 +32542,18 @@
      "releaseOrder": 1
     },
     {
+     "tvmazeId": 34017,
+     "title": "The Adventures of Kid Danger",
+     "year": 2018,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    },
+    {
      "tvmazeId": 46355,
      "title": "Danger Force",
      "year": 2020,
-     "storyOrder": 2,
-     "releaseOrder": 2
+     "storyOrder": 3,
+     "releaseOrder": 3
     }
    ]
   },
@@ -31788,7 +32593,7 @@
      "title": "Lucky Luke",
      "year": 2026,
      "storyOrder": 4,
-     "releaseOrder": 5
+     "releaseOrder": 6
     },
     {
      "tvmazeId": 72689,
@@ -31796,6 +32601,13 @@
      "year": 2001,
      "storyOrder": 5,
      "releaseOrder": 3
+    },
+    {
+     "tvmazeId": 55238,
+     "title": "Kid Lucky",
+     "year": 2019,
+     "storyOrder": 6,
+     "releaseOrder": 5
     }
    ]
   },
@@ -32452,11 +33264,18 @@
      "releaseOrder": 1
     },
     {
+     "tvmazeId": 10047,
+     "title": "The New Odd Couple",
+     "year": 1982,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    },
+    {
      "tvmazeId": 739,
      "title": "The Odd Couple",
      "year": 2015,
-     "storyOrder": 2,
-     "releaseOrder": 2
+     "storyOrder": 3,
+     "releaseOrder": 3
     }
    ]
   },
@@ -32924,25 +33743,32 @@
      "releaseOrder": 6
     },
     {
+     "tvmazeId": 50402,
+     "title": "The Wonderful World of Mickey Mouse",
+     "year": 2020,
+     "storyOrder": 7,
+     "releaseOrder": 7
+    },
+    {
      "tvmazeId": 55961,
      "title": "Mickey Mouse Funhouse",
      "year": 2021,
-     "storyOrder": 7,
-     "releaseOrder": 7
+     "storyOrder": 8,
+     "releaseOrder": 8
     },
     {
      "tvmazeId": 78175,
      "title": "Minnie's Bow-Toons: Camp Minnie",
      "year": 2023,
-     "storyOrder": 8,
-     "releaseOrder": 8
+     "storyOrder": 9,
+     "releaseOrder": 9
     },
     {
      "tvmazeId": 70698,
      "title": "Mickey Mouse Clubhouse+",
      "year": 2025,
-     "storyOrder": 9,
-     "releaseOrder": 9
+     "storyOrder": 10,
+     "releaseOrder": 10
     }
    ]
   },
@@ -36926,7 +37752,7 @@
   },
   {
    "id": "steins-gate",
-   "name": "Steins;Gate",
+   "name": "Steins;Gate (Science Adventure)",
    "description": {
     "fr": "La série d'origine et celle qui la prolonge.",
     "en": "The original series and the one that continues it.",
@@ -36935,18 +37761,39 @@
    "notes": [],
    "shows": [
     {
+     "tvmazeId": 8278,
+     "title": "Chaos;HEAd",
+     "year": 2008,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
      "tvmazeId": 2051,
      "title": "Steins;Gate",
      "year": 2011,
-     "storyOrder": 1,
-     "releaseOrder": 1
+     "storyOrder": 2,
+     "releaseOrder": 2
     },
     {
      "tvmazeId": 35268,
      "title": "Steins;Gate 0",
      "year": 2018,
-     "storyOrder": 2,
-     "releaseOrder": 2
+     "storyOrder": 3,
+     "releaseOrder": 5
+    },
+    {
+     "tvmazeId": 5675,
+     "title": "Robotics;Notes",
+     "year": 2012,
+     "storyOrder": 4,
+     "releaseOrder": 3
+    },
+    {
+     "tvmazeId": 24428,
+     "title": "Chaos;Child",
+     "year": 2017,
+     "storyOrder": 5,
+     "releaseOrder": 4
     }
    ]
   },
@@ -37825,46 +38672,53 @@
      "releaseOrder": 2
     },
     {
+     "tvmazeId": 59121,
+     "title": "Gundam Wing: Endless Waltz",
+     "year": 1997,
+     "storyOrder": 3,
+     "releaseOrder": 4
+    },
+    {
      "tvmazeId": 5363,
      "title": "After War Gundam X",
      "year": 1996,
-     "storyOrder": 3,
+     "storyOrder": 4,
      "releaseOrder": 3
     },
     {
      "tvmazeId": 5364,
      "title": "Turn a Gundam",
      "year": 1999,
-     "storyOrder": 4,
-     "releaseOrder": 4
+     "storyOrder": 5,
+     "releaseOrder": 5
     },
     {
      "tvmazeId": 5366,
      "title": "Mobile Suit Gundam 00",
      "year": 2007,
-     "storyOrder": 5,
-     "releaseOrder": 5
+     "storyOrder": 6,
+     "releaseOrder": 6
     },
     {
      "tvmazeId": 5367,
      "title": "Mobile Suit Gundam AGE",
      "year": 2011,
-     "storyOrder": 6,
-     "releaseOrder": 6
+     "storyOrder": 7,
+     "releaseOrder": 7
     },
     {
      "tvmazeId": 5168,
      "title": "Mobile Suit Gundam: Tekketsu no Orphans",
      "year": 2015,
-     "storyOrder": 7,
-     "releaseOrder": 7
+     "storyOrder": 8,
+     "releaseOrder": 8
     },
     {
      "tvmazeId": 61323,
      "title": "Mobile Suit Gundam: The Witch From Mercury",
      "year": 2022,
-     "storyOrder": 8,
-     "releaseOrder": 8
+     "storyOrder": 9,
+     "releaseOrder": 9
     }
    ]
   },
@@ -38172,6 +39026,2955 @@
      "year": 2026,
      "storyOrder": 2,
      "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "tulsa-king",
+   "name": "Tulsa King",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 59344,
+     "title": "Tulsa King",
+     "year": 2022,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 85216,
+     "title": "Frisco King",
+     "year": 2026,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "private-eyes",
+   "name": "Private Eyes",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 17153,
+     "title": "Private Eyes",
+     "year": 2016,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 83333,
+     "title": "Private Eyes West Coast",
+     "year": 2026,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "the-inspector-lynley-mysteries",
+   "name": "The Inspector Lynley Mysteries",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 8517,
+     "title": "The Inspector Lynley Mysteries",
+     "year": 2001,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 80191,
+     "title": "Lynley",
+     "year": 2025,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "the-sandman",
+   "name": "The Sandman",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 42827,
+     "title": "The Sandman",
+     "year": 2022,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 57400,
+     "title": "Dead Boy Detectives",
+     "year": 2024,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "mrs-browns-boys",
+   "name": "Mrs. Brown's Boys",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 22357,
+     "title": "Mrs. Brown's Boys",
+     "year": 2002,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 1522,
+     "title": "Mrs. Brown's Boys",
+     "year": 2011,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "the-forsyte-saga",
+   "name": "The Forsyte Saga",
+   "description": {
+    "fr": "Le même univers raconté en 3 séries, de 1967 à 2025.",
+    "en": "The same world told in 3 series, from 1967 to 2025.",
+    "es": "El mismo mundo contado en 3 series, de 1967 a 2025."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 13348,
+     "title": "The Forsyte Saga",
+     "year": 1967,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 1289,
+     "title": "The Forsyte Saga",
+     "year": 2002,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 83209,
+     "title": "The Forsytes",
+     "year": 2025,
+     "storyOrder": 3,
+     "releaseOrder": 3
+    }
+   ]
+  },
+  {
+   "id": "jury-duty",
+   "name": "Jury Duty",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 67367,
+     "title": "Jury Duty",
+     "year": 2023,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 90105,
+     "title": "Jury Duty Presents: Company Retreat",
+     "year": 2026,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "the-returned",
+   "name": "The Returned",
+   "description": {
+    "fr": "La série d'origine de 2012 et sa nouvelle version de 2015.",
+    "en": "The original 2012 series and its 2015 version.",
+    "es": "La serie original de 2012 y su nueva versión de 2015."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 1168,
+     "title": "Les Revenants",
+     "year": 2012,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 1442,
+     "title": "The Returned",
+     "year": 2015,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "everybody-hates-chris",
+   "name": "Everybody Hates Chris",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 692,
+     "title": "Everybody Hates Chris",
+     "year": 2005,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 77924,
+     "title": "Everybody Still Hates Chris",
+     "year": 2024,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "modok-hit-monkey",
+   "name": "M.O.D.O.K. & Hit-Monkey",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 40957,
+     "title": "Marvel's M.O.D.O.K.",
+     "year": 2021,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 40958,
+     "title": "Marvel's Hit-Monkey",
+     "year": 2021,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "beauty-and-the-beast",
+   "name": "Beauty and the Beast",
+   "description": {
+    "fr": "La série d'origine de 1987 et sa nouvelle version de 2012.",
+    "en": "The original 1987 series and its 2012 version.",
+    "es": "La serie original de 1987 y su nueva versión de 2012."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 3746,
+     "title": "Beauty and the Beast",
+     "year": 1987,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 155,
+     "title": "Beauty & the Beast",
+     "year": 2012,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "aurora-teagarden",
+   "name": "Aurora Teagarden",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 2609,
+     "title": "The Aurora Teagarden Mysteries",
+     "year": 2015,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 78536,
+     "title": "Aurora Teagarden Mysteries",
+     "year": 2023,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "coronation-street",
+   "name": "Coronation Street",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 4139,
+     "title": "Coronation Street",
+     "year": 1960,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 60592,
+     "title": "Pardon the Expression",
+     "year": 1965,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "man-vs-bee",
+   "name": "Man vs Bee",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 52430,
+     "title": "Man vs Bee",
+     "year": 2022,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 82740,
+     "title": "Man vs Baby",
+     "year": 2025,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "liar",
+   "name": "Liar",
+   "description": {
+    "fr": "La série d'origine de 2017 et sa nouvelle version de 2020.",
+    "en": "The original 2017 series and its 2020 version.",
+    "es": "La serie original de 2017 y su nueva versión de 2020."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 21648,
+     "title": "Liar",
+     "year": 2017,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 47723,
+     "title": "Mentiras",
+     "year": 2020,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "the-fresh-prince-of-bel-air",
+   "name": "The Fresh Prince of Bel-Air",
+   "description": {
+    "fr": "La série d'origine de 1990 et sa nouvelle version de 2022.",
+    "en": "The original 1990 series and its 2022 version.",
+    "es": "La serie original de 1990 y su nueva versión de 2022."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 582,
+     "title": "The Fresh Prince of Bel-Air",
+     "year": 1990,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 50270,
+     "title": "Bel-Air",
+     "year": 2022,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "alien",
+   "name": "Alien",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 52336,
+     "title": "Alien: Earth",
+     "year": 2025,
+     "storyOrder": 1,
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 70969,
+     "title": "Alien: Isolation - The Digital Series",
+     "year": 2019,
+     "storyOrder": 2,
+     "releaseOrder": 1
+    }
+   ]
+  },
+  {
+   "id": "kung-fu-panda",
+   "name": "Kung Fu Panda",
+   "description": {
+    "fr": "La série d'origine et celles qui la prolongent.",
+    "en": "The original series and the ones that continue it.",
+    "es": "La serie original y las que la continúan."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 4039,
+     "title": "Kung Fu Panda: Legends of Awesomeness",
+     "year": 2011,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 39771,
+     "title": "Kung Fu Panda: The Paws of Destiny",
+     "year": 2018,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 61092,
+     "title": "Kung Fu Panda: The Dragon Knight",
+     "year": 2022,
+     "storyOrder": 3,
+     "releaseOrder": 3
+    }
+   ]
+  },
+  {
+   "id": "mr-pickles",
+   "name": "Mr. Pickles",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 4358,
+     "title": "Mr. Pickles",
+     "year": 2013,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 45199,
+     "title": "Momma Named Me Sheriff",
+     "year": 2019,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "bonanza",
+   "name": "Bonanza",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 57447,
+     "title": "Ponderosa",
+     "year": 2001,
+     "storyOrder": 1,
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 4378,
+     "title": "Bonanza",
+     "year": 1959,
+     "storyOrder": 2,
+     "releaseOrder": 1
+    }
+   ]
+  },
+  {
+   "id": "hot-in-cleveland",
+   "name": "Hot in Cleveland",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 346,
+     "title": "Hot in Cleveland",
+     "year": 2010,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 3944,
+     "title": "The Soul Man",
+     "year": 2012,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "we-bare-bears",
+   "name": "We Bare Bears",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 2612,
+     "title": "We Bare Bears",
+     "year": 2015,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 51025,
+     "title": "We Baby Bears",
+     "year": 2022,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "super-sentai",
+   "name": "Super Sentai",
+   "description": {
+    "fr": "La série d'origine et celles qui la prolongent.",
+    "en": "The original series and the ones that continue it.",
+    "es": "La serie original y las que la continúan."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 6160,
+     "title": "Super Sentai",
+     "year": 1975,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 32170,
+     "title": "Unofficial Sentai Akibaranger",
+     "year": 2012,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 49471,
+     "title": "Power Rangers Dino Force Brave",
+     "year": 2017,
+     "storyOrder": 3,
+     "releaseOrder": 3
+    },
+    {
+     "tvmazeId": 35382,
+     "title": "Kaitou Sentai Lupinranger VS Keisatsu Sentai Patoranger",
+     "year": 2018,
+     "storyOrder": 4,
+     "releaseOrder": 4
+    },
+    {
+     "tvmazeId": 41300,
+     "title": "Super Sentai Strongest Battle",
+     "year": 2019,
+     "storyOrder": 5,
+     "releaseOrder": 5
+    },
+    {
+     "tvmazeId": 54025,
+     "title": "Kikai Sentai Zenkaiger",
+     "year": 2021,
+     "storyOrder": 6,
+     "releaseOrder": 6
+    },
+    {
+     "tvmazeId": 67496,
+     "title": "Ohsama Sentai King-Ohger",
+     "year": 2023,
+     "storyOrder": 7,
+     "releaseOrder": 7
+    }
+   ]
+  },
+  {
+   "id": "the-boss-baby",
+   "name": "The Boss Baby",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 35181,
+     "title": "The Boss Baby: Back in Business",
+     "year": 2018,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 61910,
+     "title": "The Boss Baby: Back in the Crib",
+     "year": 2022,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "summer-heights-high",
+   "name": "Summer Heights High",
+   "description": {
+    "fr": "La série d'origine et celles qui la prolongent.",
+    "en": "The original series and the ones that continue it.",
+    "es": "La serie original y las que la continúan."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 1811,
+     "title": "We Can Be Heroes",
+     "year": 2005,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 1285,
+     "title": "Summer Heights High",
+     "year": 2007,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 1265,
+     "title": "Angry Boys",
+     "year": 2011,
+     "storyOrder": 3,
+     "releaseOrder": 3
+    },
+    {
+     "tvmazeId": 1274,
+     "title": "Ja'mie: Private School Girl",
+     "year": 2013,
+     "storyOrder": 4,
+     "releaseOrder": 4
+    },
+    {
+     "tvmazeId": 1277,
+     "title": "Jonah from Tonga",
+     "year": 2014,
+     "storyOrder": 5,
+     "releaseOrder": 5
+    }
+   ]
+  },
+  {
+   "id": "corner-gas",
+   "name": "Corner Gas",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 4641,
+     "title": "Corner Gas",
+     "year": 2004,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 34343,
+     "title": "Corner Gas Animated",
+     "year": 2018,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "the-untouchables",
+   "name": "The Untouchables",
+   "description": {
+    "fr": "La série d'origine de 1959 et sa nouvelle version de 1993.",
+    "en": "The original 1959 series and its 1993 version.",
+    "es": "La serie original de 1959 y su nueva versión de 1993."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 2130,
+     "title": "The Untouchables",
+     "year": 1959,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 11679,
+     "title": "The Untouchables",
+     "year": 1993,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "soul-land",
+   "name": "Soul Land",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 35551,
+     "title": "Soul Land",
+     "year": 2018,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 69679,
+     "title": "Soul Land 2: The Unrivaled Tang Sect",
+     "year": 2023,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "alphablocks",
+   "name": "Alphablocks",
+   "description": {
+    "fr": "La série d'origine et celles qui la prolongent.",
+    "en": "The original series and the ones that continue it.",
+    "es": "La serie original y las que la continúan."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 25243,
+     "title": "Alphablocks",
+     "year": 2010,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 25246,
+     "title": "Numberblocks",
+     "year": 2017,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 64127,
+     "title": "Colourblocks",
+     "year": 2022,
+     "storyOrder": 3,
+     "releaseOrder": 4
+    },
+    {
+     "tvmazeId": 87267,
+     "title": "Alphablocks and Numberblocks",
+     "year": 2022,
+     "storyOrder": 4,
+     "releaseOrder": 3
+    }
+   ]
+  },
+  {
+   "id": "brookside",
+   "name": "Brookside",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 4740,
+     "title": "Brookside",
+     "year": 1982,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 50958,
+     "title": "Damon and Debbie",
+     "year": 1987,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "i-love-lucy",
+   "name": "I Love Lucy",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 3824,
+     "title": "I Love Lucy",
+     "year": 1951,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 14378,
+     "title": "The Lucy-Desi Comedy Hour",
+     "year": 1957,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "cupid",
+   "name": "Cupid",
+   "description": {
+    "fr": "La série d'origine de 1998 et sa nouvelle version de 2009.",
+    "en": "The original 1998 series and its 2009 version.",
+    "es": "La serie original de 1998 y su nueva versión de 2009."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 1090,
+     "title": "Cupid",
+     "year": 1998,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 1091,
+     "title": "Cupid",
+     "year": 2009,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "the-mighty-ducks",
+   "name": "The Mighty Ducks",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 15836,
+     "title": "Mighty Ducks",
+     "year": 1996,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 46268,
+     "title": "The Mighty Ducks: Game Changers",
+     "year": 2021,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "ren-and-stimpy",
+   "name": "Ren & Stimpy",
+   "description": {
+    "fr": "La série d'origine de 1991 et ses nouvelles versions, jusqu'en 2024.",
+    "en": "The original 1991 series and its later versions, up to 2024.",
+    "es": "La serie original de 1991 y sus nuevas versiones, hasta 2024."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 6328,
+     "title": "The Ren and Stimpy Show",
+     "year": 1991,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 15097,
+     "title": "Ren and Stimpy: Adult Party Cartoon",
+     "year": 2003,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 49523,
+     "title": "The Ren & Stimpy Show",
+     "year": 2024,
+     "storyOrder": 3,
+     "releaseOrder": 3
+    }
+   ]
+  },
+  {
+   "id": "fame",
+   "name": "Fame",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 7095,
+     "title": "Fame",
+     "year": 1982,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 58750,
+     "title": "Fame L.A.",
+     "year": 1997,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "the-fbi-1965",
+   "name": "The FBI (1965)",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 3776,
+     "title": "The FBI",
+     "year": 1965,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 40320,
+     "title": "Today's FBI",
+     "year": 1981,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "iris",
+   "name": "IRIS",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 1428,
+     "title": "IRIS",
+     "year": 2009,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 1427,
+     "title": "Athena: Goddess of War",
+     "year": 2010,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "ocean-girl",
+   "name": "Ocean Girl",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 19558,
+     "title": "Ocean Girl",
+     "year": 1994,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 72551,
+     "title": "The New Adventures of Ocean Girl",
+     "year": 2000,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "the-virginian",
+   "name": "The Virginian",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 8421,
+     "title": "The Virginian",
+     "year": 1962,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 4376,
+     "title": "Laredo",
+     "year": 1965,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "canned-carrott",
+   "name": "Canned Carrott",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 10004,
+     "title": "Canned Carrott",
+     "year": 1990,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 10005,
+     "title": "The Detectives",
+     "year": 1993,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "cannon",
+   "name": "Cannon",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 3561,
+     "title": "Cannon",
+     "year": 1971,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 10066,
+     "title": "Barnaby Jones",
+     "year": 1973,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "the-fast-show",
+   "name": "The Fast Show",
+   "description": {
+    "fr": "La série d'origine et celles qui la prolongent.",
+    "en": "The original series and the ones that continue it.",
+    "es": "La serie original y las que la continúan."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 2779,
+     "title": "The Fast Show",
+     "year": 1994,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 11175,
+     "title": "Swiss Toni",
+     "year": 2003,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 33113,
+     "title": "Grass",
+     "year": 2003,
+     "storyOrder": 3,
+     "releaseOrder": 3
+    }
+   ]
+  },
+  {
+   "id": "captain-harlock",
+   "name": "Captain Harlock & Galaxy Express 999",
+   "description": {
+    "fr": "Le même univers raconté en 3 séries, de 1978 à 2003.",
+    "en": "The same world told in 3 series, from 1978 to 2003.",
+    "es": "El mismo mundo contado en 3 series, de 1978 a 2003."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 27438,
+     "title": "Space Pirate Captain Harlock",
+     "year": 1978,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 19556,
+     "title": "Galaxy Express 999",
+     "year": 1978,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 19487,
+     "title": "The Galaxy Railways",
+     "year": 2003,
+     "storyOrder": 3,
+     "releaseOrder": 3
+    }
+   ]
+  },
+  {
+   "id": "the-croods",
+   "name": "The Croods",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 6871,
+     "title": "Dawn of the Croods",
+     "year": 2015,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 57678,
+     "title": "The Croods: Family Tree",
+     "year": 2021,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "the-real-mccoys",
+   "name": "The Real McCoys",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 14947,
+     "title": "The Real McCoys",
+     "year": 1957,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 74752,
+     "title": "The Tycoon",
+     "year": 1964,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "bj-and-the-bear",
+   "name": "BJ and the Bear",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 3913,
+     "title": "BJ and the Bear",
+     "year": 1979,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 3914,
+     "title": "The Misadventures of Sheriff Lobo",
+     "year": 1979,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "felix-the-cat",
+   "name": "Felix the Cat",
+   "description": {
+    "fr": "Le même univers raconté en 3 séries, de 1958 à 2000.",
+    "en": "The same world told in 3 series, from 1958 to 2000.",
+    "es": "El mismo mundo contado en 3 series, de 1958 a 2000."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 12456,
+     "title": "Felix the Cat",
+     "year": 1958,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 27655,
+     "title": "The Twisted Tales of Felix the Cat",
+     "year": 1995,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 70283,
+     "title": "Baby Felix",
+     "year": 2000,
+     "storyOrder": 3,
+     "releaseOrder": 3
+    }
+   ]
+  },
+  {
+   "id": "cheyenne",
+   "name": "Cheyenne",
+   "description": {
+    "fr": "La série d'origine et celles qui la prolongent.",
+    "en": "The original series and the ones that continue it.",
+    "es": "La serie original y las que la continúan."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 4040,
+     "title": "Cheyenne",
+     "year": 1955,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 22146,
+     "title": "Bronco",
+     "year": 1958,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 58549,
+     "title": "The Dakotas",
+     "year": 1963,
+     "storyOrder": 3,
+     "releaseOrder": 3
+    }
+   ]
+  },
+  {
+   "id": "el-marginal",
+   "name": "El marginal",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 22557,
+     "title": "El Marginal",
+     "year": 2016,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 85817,
+     "title": "En el barro",
+     "year": 2025,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "alfred-hitchcock-presents",
+   "name": "Alfred Hitchcock Presents",
+   "description": {
+    "fr": "La série d'origine de 1955 et ses nouvelles versions, jusqu'en 1985.",
+    "en": "The original 1955 series and its later versions, up to 1985.",
+    "es": "La serie original de 1955 y sus nuevas versiones, hasta 1985."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 3738,
+     "title": "Alfred Hitchcock Presents",
+     "year": 1955,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 3739,
+     "title": "The Alfred Hitchcock Hour",
+     "year": 1962,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 18364,
+     "title": "The New Alfred Hitchcock Presents",
+     "year": 1985,
+     "storyOrder": 3,
+     "releaseOrder": 3
+    }
+   ]
+  },
+  {
+   "id": "space-academy",
+   "name": "Space Academy",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 19316,
+     "title": "Space Academy",
+     "year": 1977,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 19319,
+     "title": "Jason of Star Command",
+     "year": 1978,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "traffik",
+   "name": "Traffik",
+   "description": {
+    "fr": "La série d'origine de 1989 et sa nouvelle version de 2004.",
+    "en": "The original 1989 series and its 2004 version.",
+    "es": "La serie original de 1989 y su nueva versión de 2004."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 11251,
+     "title": "Traffik",
+     "year": 1989,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 33671,
+     "title": "Traffic",
+     "year": 2004,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "black-beauty",
+   "name": "Black Beauty",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 7762,
+     "title": "The Adventures of Black Beauty",
+     "year": 1972,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 27180,
+     "title": "The New Adventures of Black Beauty",
+     "year": 1990,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "secret-army",
+   "name": "Secret Army",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 10317,
+     "title": "Secret Army",
+     "year": 1977,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 27626,
+     "title": "Kessler",
+     "year": 1981,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "sealab",
+   "name": "Sealab",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 17699,
+     "title": "Sealab 2020",
+     "year": 1972,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 7366,
+     "title": "Sealab 2021",
+     "year": 2000,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "cow-and-chicken",
+   "name": "Cow and Chicken",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 12813,
+     "title": "Cow and Chicken",
+     "year": 1997,
+     "storyOrder": 1,
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 10006,
+     "title": "I Am Weasel",
+     "year": 1997,
+     "storyOrder": 2,
+     "releaseOrder": 1
+    }
+   ]
+  },
+  {
+   "id": "a-teen",
+   "name": "A-Teen",
+   "description": {
+    "fr": "La série d'origine et celles qui la prolongent.",
+    "en": "The original series and the ones that continue it.",
+    "es": "La serie original y las que la continúan."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 38122,
+     "title": "A-Teen",
+     "year": 2018,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 45892,
+     "title": "XX",
+     "year": 2020,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 51443,
+     "title": "Live On",
+     "year": 2020,
+     "storyOrder": 3,
+     "releaseOrder": 3
+    },
+    {
+     "tvmazeId": 52960,
+     "title": "Dear M",
+     "year": 2022,
+     "storyOrder": 4,
+     "releaseOrder": 4
+    }
+   ]
+  },
+  {
+   "id": "morph",
+   "name": "Morph",
+   "description": {
+    "fr": "Le même univers raconté en 3 séries, de 1980 à 2020.",
+    "en": "The same world told in 3 series, from 1980 to 2020.",
+    "es": "El mismo mundo contado en 3 series, de 1980 a 2020."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 8880,
+     "title": "The Amazing Adventures of Morph",
+     "year": 1980,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 8878,
+     "title": "The Morph Files",
+     "year": 1995,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 71303,
+     "title": "The Epic Adventures of Morph",
+     "year": 2020,
+     "storyOrder": 3,
+     "releaseOrder": 3
+    }
+   ]
+  },
+  {
+   "id": "bo-selecta",
+   "name": "Bo' Selecta!",
+   "description": {
+    "fr": "La série d'origine et celles qui la prolongent.",
+    "en": "The original series and the ones that continue it.",
+    "es": "La serie original y las que la continúan."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 5124,
+     "title": "Bo' Selecta!",
+     "year": 2002,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 5722,
+     "title": "A Bear's Tail",
+     "year": 2005,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 93927,
+     "title": "Bo! in the USA",
+     "year": 2006,
+     "storyOrder": 3,
+     "releaseOrder": 3
+    }
+   ]
+  },
+  {
+   "id": "craig-of-the-creek",
+   "name": "Craig of the Creek",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 26644,
+     "title": "Craig of the Creek",
+     "year": 2018,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 71363,
+     "title": "Jessica's Big Little World",
+     "year": 2023,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "barney-miller",
+   "name": "Barney Miller",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 5782,
+     "title": "Barney Miller",
+     "year": 1975,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 8032,
+     "title": "Fish",
+     "year": 1977,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "five-children-and-it",
+   "name": "Five Children and It",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 17982,
+     "title": "Five Children and It",
+     "year": 1991,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 25391,
+     "title": "The Return of the Psammead",
+     "year": 1993,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "gazette-hadleigh",
+   "name": "Gazette & Hadleigh",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 15060,
+     "title": "Gazette",
+     "year": 1968,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 15061,
+     "title": "Hadleigh",
+     "year": 1969,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "the-xyy-man",
+   "name": "The XYY Man",
+   "description": {
+    "fr": "La série d'origine et celles qui la prolongent.",
+    "en": "The original series and the ones that continue it.",
+    "es": "La serie original y las que la continúan."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 37182,
+     "title": "The XYY Man",
+     "year": 1976,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 8761,
+     "title": "Strangers",
+     "year": 1978,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 16830,
+     "title": "Bulman",
+     "year": 1985,
+     "storyOrder": 3,
+     "releaseOrder": 3
+    }
+   ]
+  },
+  {
+   "id": "genshiken",
+   "name": "Genshiken",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 12712,
+     "title": "Genshiken",
+     "year": 2004,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 32880,
+     "title": "Kujibiki Unbalance",
+     "year": 2006,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "kinnikuman",
+   "name": "Kinnikuman",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 19891,
+     "title": "Kinnikuman",
+     "year": 1983,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 77513,
+     "title": "Kinnikuman Perfect Origin Arc",
+     "year": 2024,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "make-room-for-daddy",
+   "name": "Make Room for Daddy",
+   "description": {
+    "fr": "La série d'origine et celles qui la prolongent.",
+    "en": "The original series and the ones that continue it.",
+    "es": "La serie original y las que la continúan."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 12740,
+     "title": "Make Room for Daddy",
+     "year": 1953,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 24321,
+     "title": "The Joey Bishop Show",
+     "year": 1961,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 93822,
+     "title": "The Bill Dana Show",
+     "year": 1963,
+     "storyOrder": 3,
+     "releaseOrder": 3
+    },
+    {
+     "tvmazeId": 12741,
+     "title": "Make Room for Granddaddy",
+     "year": 1970,
+     "storyOrder": 4,
+     "releaseOrder": 4
+    }
+   ]
+  },
+  {
+   "id": "romany-jones",
+   "name": "Romany Jones",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 11041,
+     "title": "Romany Jones",
+     "year": 1973,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 20966,
+     "title": "Yus, My Dear",
+     "year": 1976,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "the-rifleman",
+   "name": "The Rifleman",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 3877,
+     "title": "The Rifleman",
+     "year": 1958,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 79727,
+     "title": "Law of the Plainsman",
+     "year": 1959,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "danis-house",
+   "name": "Dani's House",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 15415,
+     "title": "Dani's House",
+     "year": 2008,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 5345,
+     "title": "Dani's Castle",
+     "year": 2013,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "the-last-don",
+   "name": "The Last Don",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 8307,
+     "title": "The Last Don",
+     "year": 1997,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 44914,
+     "title": "The Last Don II",
+     "year": 1998,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "naked-video",
+   "name": "Naked Video",
+   "description": {
+    "fr": "La série d'origine et celles qui la prolongent.",
+    "en": "The original series and the ones that continue it.",
+    "es": "La serie original y las que la continúan."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 11036,
+     "title": "Naked Video",
+     "year": 1986,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 11026,
+     "title": "Rab C Nesbitt",
+     "year": 1989,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 36108,
+     "title": "The Baldy Man",
+     "year": 1995,
+     "storyOrder": 3,
+     "releaseOrder": 3
+    }
+   ]
+  },
+  {
+   "id": "nissene-pa-laven",
+   "name": "Nissene på låven",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 27885,
+     "title": "Nissene på låven",
+     "year": 2001,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 41222,
+     "title": "Nissene over skog og hei",
+     "year": 2011,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "harlem-globetrotters",
+   "name": "Harlem Globetrotters",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 4048,
+     "title": "Harlem Globe Trotters",
+     "year": 1970,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 16748,
+     "title": "The Super Globetrotters",
+     "year": 1979,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "mr-men",
+   "name": "Mr. Men & Little Miss",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 32285,
+     "title": "Mr. Men",
+     "year": 1974,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 61721,
+     "title": "Little Miss",
+     "year": 1983,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "roy",
+   "name": "ROY",
+   "description": {
+    "fr": "La série d'origine et celles qui la prolongent.",
+    "en": "The original series and the ones that continue it.",
+    "es": "La serie original y las que la continúan."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 29209,
+     "title": "ROY",
+     "year": 2009,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 13735,
+     "title": "The Roy Files",
+     "year": 2015,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 22396,
+     "title": "Little Roy",
+     "year": 2016,
+     "storyOrder": 3,
+     "releaseOrder": 3
+    }
+   ]
+  },
+  {
+   "id": "odd-taxi",
+   "name": "Odd Taxi",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 53962,
+     "title": "Odd Taxi",
+     "year": 2021,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 75403,
+     "title": "RoOT",
+     "year": 2024,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "mchales-navy",
+   "name": "McHale's Navy",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 6269,
+     "title": "McHale's Navy",
+     "year": 1962,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 56467,
+     "title": "Broadside",
+     "year": 1964,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "charlie-chan",
+   "name": "Charlie Chan",
+   "description": {
+    "fr": "Le même univers raconté en 2 séries, de 1957 à 1972.",
+    "en": "The same world told in 2 series, from 1957 to 1972.",
+    "es": "El mismo mundo contado en 2 series, de 1957 a 1972."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 38136,
+     "title": "The New Adventures of Charlie Chan",
+     "year": 1957,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 22025,
+     "title": "The Amazing Chan and the Chan Clan",
+     "year": 1972,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "the-day-of-the-triffids",
+   "name": "The Day of the Triffids",
+   "description": {
+    "fr": "La série d'origine de 1981 et sa nouvelle version de 2009.",
+    "en": "The original 1981 series and its 2009 version.",
+    "es": "La serie original de 1981 y su nueva versión de 2009."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 6907,
+     "title": "The Day of the Triffids",
+     "year": 1981,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 3678,
+     "title": "The Day of the Triffids",
+     "year": 2009,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "duet",
+   "name": "Duet",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 58685,
+     "title": "Duet",
+     "year": 1987,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 65242,
+     "title": "Open House",
+     "year": 1989,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "osomatsu",
+   "name": "Osomatsu-kun",
+   "description": {
+    "fr": "La série d'origine et celles qui la prolongent.",
+    "en": "The original series and the ones that continue it.",
+    "es": "La serie original y las que la continúan."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 68897,
+     "title": "Osomatsu-kun",
+     "year": 1966,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 68893,
+     "title": "Osomatsu-kun",
+     "year": 1988,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 5765,
+     "title": "Mr. Osomatsu",
+     "year": 2015,
+     "storyOrder": 3,
+     "releaseOrder": 3
+    }
+   ]
+  },
+  {
+   "id": "the-beiderbecke-trilogy",
+   "name": "The Beiderbecke Trilogy",
+   "description": {
+    "fr": "La série d'origine et celles qui la prolongent.",
+    "en": "The original series and the ones that continue it.",
+    "es": "La serie original y las que la continúan."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 36269,
+     "title": "The Beiderbecke Affair",
+     "year": 1985,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 35455,
+     "title": "The Beiderbecke Tapes",
+     "year": 1987,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 36204,
+     "title": "The Beiderbecke Connection",
+     "year": 1988,
+     "storyOrder": 3,
+     "releaseOrder": 3
+    }
+   ]
+  },
+  {
+   "id": "the-gentle-touch",
+   "name": "The Gentle Touch",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 5981,
+     "title": "The Gentle Touch",
+     "year": 1980,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 5982,
+     "title": "C.A.T.S. Eyes",
+     "year": 1985,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "mary-hartman",
+   "name": "Mary Hartman, Mary Hartman",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 7099,
+     "title": "Mary Hartman, Mary Hartman",
+     "year": 1976,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 7210,
+     "title": "Forever Fernwood",
+     "year": 1977,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "the-three-musketeers-bbc",
+   "name": "The Three Musketeers (BBC)",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 29277,
+     "title": "The Three Musketeers",
+     "year": 1966,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 62725,
+     "title": "The Further Adventures of the Musketeers",
+     "year": 1967,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "una-familia-de-diez",
+   "name": "Una familia de diez",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 48459,
+     "title": "Una Familia de Diez",
+     "year": 2007,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 68631,
+     "title": "¿Tú Crees?",
+     "year": 2022,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "tekkaman",
+   "name": "Tekkaman",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 69498,
+     "title": "Tekkaman: The Space Knight",
+     "year": 1975,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 47594,
+     "title": "Tekkaman Blade",
+     "year": 1992,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "tenspeed-and-brown-shoe",
+   "name": "Tenspeed and Brown Shoe",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 3724,
+     "title": "Tenspeed and Brown Shoe",
+     "year": 1980,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 39102,
+     "title": "J.J. Starbuck",
+     "year": 1987,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "designing-women",
+   "name": "Designing Women",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 7243,
+     "title": "Designing Women",
+     "year": 1986,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 43932,
+     "title": "Women of the House",
+     "year": 1995,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "one-on-one",
+   "name": "One on One",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 7926,
+     "title": "One on One",
+     "year": 2001,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 7538,
+     "title": "Cuts",
+     "year": 2005,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "hugh-and-i",
+   "name": "Hugh and I",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 11422,
+     "title": "Hugh and I",
+     "year": 1962,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 94590,
+     "title": "Hugh and I Spy",
+     "year": 1968,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "now-look-here",
+   "name": "Now Look Here",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 33348,
+     "title": "Now Look Here",
+     "year": 1971,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 33091,
+     "title": "The Prince of Denmark",
+     "year": 1974,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "escape-from-jupiter",
+   "name": "Escape from Jupiter",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 28566,
+     "title": "Escape from Jupiter",
+     "year": 1994,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 28567,
+     "title": "Return to Jupiter",
+     "year": 1997,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "gabriels-fire",
+   "name": "Gabriel's Fire",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 15387,
+     "title": "Gabriel's Fire",
+     "year": 1990,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 95049,
+     "title": "Pros and Cons",
+     "year": 1991,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "mirror-mirror",
+   "name": "Mirror, Mirror",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 3894,
+     "title": "Mirror Mirror",
+     "year": 1995,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 28539,
+     "title": "Mirror Mirror II",
+     "year": 1997,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "lace",
+   "name": "Lace",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 20430,
+     "title": "Lace",
+     "year": 1984,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 69615,
+     "title": "Lace II",
+     "year": 1985,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "the-last-of-the-mohicans",
+   "name": "The Last of the Mohicans",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 28376,
+     "title": "The Last of the Mohicans",
+     "year": 1971,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 50634,
+     "title": "Hawkeye, the Pathfinder",
+     "year": 1973,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "girls-x-heroine",
+   "name": "Girls x Heroine",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 50332,
+     "title": "Idol x Warriors Miracle Tunes",
+     "year": 2017,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 55049,
+     "title": "Maho Senshi Majimajo Pyuazu!",
+     "year": 2018,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "bikkuriman",
+   "name": "Bikkuriman",
+   "description": {
+    "fr": "La série d'origine et celles qui la prolongent.",
+    "en": "The original series and the ones that continue it.",
+    "es": "La serie original y las que la continúan."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 68971,
+     "title": "Bikkuriman",
+     "year": 1987,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 68972,
+     "title": "Shin Bikkuriman",
+     "year": 1989,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 68970,
+     "title": "Super Bikkuriman",
+     "year": 1992,
+     "storyOrder": 3,
+     "releaseOrder": 3
+    },
+    {
+     "tvmazeId": 68973,
+     "title": "Happy Lucky Bikkuriman",
+     "year": 2006,
+     "storyOrder": 4,
+     "releaseOrder": 4
+    }
+   ]
+  },
+  {
+   "id": "shillingbury-tales",
+   "name": "Shillingbury Tales",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 39125,
+     "title": "Shillingbury Tales",
+     "year": 1981,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 79855,
+     "title": "Cuffy",
+     "year": 1983,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "kummeli",
+   "name": "Kummeli",
+   "description": {
+    "fr": "La série d'origine et celles qui la prolongent.",
+    "en": "The original series and the ones that continue it.",
+    "es": "La serie original y las que la continúan."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 32043,
+     "title": "Kummeli",
+     "year": 1991,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 32057,
+     "title": "Jurismia!",
+     "year": 2002,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 80836,
+     "title": "Kummeli esittää: Kontio & Parmas",
+     "year": 2018,
+     "storyOrder": 3,
+     "releaseOrder": 3
+    }
+   ]
+  },
+  {
+   "id": "december-bride",
+   "name": "December Bride",
+   "description": {
+    "fr": "La série d'origine et celle qui la prolonge.",
+    "en": "The original series and the one that continues it.",
+    "es": "La serie original y la que la continúa."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 42873,
+     "title": "December Bride",
+     "year": 1954,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 42874,
+     "title": "Pete and Gladys",
+     "year": 1960,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    }
+   ]
+  },
+  {
+   "id": "tensai-bakabon",
+   "name": "Tensai Bakabon",
+   "description": {
+    "fr": "La série d'origine de 1971 et ses nouvelles versions, jusqu'en 2018.",
+    "en": "The original 1971 series and its later versions, up to 2018.",
+    "es": "La serie original de 1971 y sus nuevas versiones, hasta 2018."
+   },
+   "notes": [],
+   "shows": [
+    {
+     "tvmazeId": 84012,
+     "title": "Tensai Bakabon",
+     "year": 1971,
+     "storyOrder": 1,
+     "releaseOrder": 1
+    },
+    {
+     "tvmazeId": 84015,
+     "title": "Ganso Tensai Bakabon",
+     "year": 1975,
+     "storyOrder": 2,
+     "releaseOrder": 2
+    },
+    {
+     "tvmazeId": 84013,
+     "title": "Heisei Tensai Bakabon",
+     "year": 1990,
+     "storyOrder": 3,
+     "releaseOrder": 3
+    },
+    {
+     "tvmazeId": 84054,
+     "title": "Rerere no Tensai Bakabon",
+     "year": 1999,
+     "storyOrder": 4,
+     "releaseOrder": 4
+    },
+    {
+     "tvmazeId": 37669,
+     "title": "Shinya! Tensai Bakabon",
+     "year": 2018,
+     "storyOrder": 5,
+     "releaseOrder": 5
     }
    ]
   }
